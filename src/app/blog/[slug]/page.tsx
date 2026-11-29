@@ -8,6 +8,7 @@ import { ReadingProgress, Toc } from '@/components/insights';
 import { CtaBand } from '@/components/ui';
 import { AskAuthor } from '@/components/AskAuthor';
 import { ReadNudge } from '@/components/ReadNudge';
+import { SubscribeBox } from '@/components/SubscribeBox';
 import { formatDate, getPost, getPosts } from '@/lib/blog';
 import { withLegacySeo } from '@/lib/seo';
 
@@ -206,6 +207,10 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                   </ul>
                 </nav>
               )}
+
+              <div className="mb-14">
+                <SubscribeBox where={`/blog/${p.slug}`} />
+              </div>
 
               {p.faq.length > 0 && (
                 <section className="prose-tj" id="questions">

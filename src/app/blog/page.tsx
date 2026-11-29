@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { BlogCover } from '@/components/BlogCover';
 import { PageHero } from '@/components/PageHero';
+import { SubscribeBox } from '@/components/SubscribeBox';
 import { Reveal } from '@/components/motion';
 import { CtaBand } from '@/components/ui';
 import { formatDate, getPosts } from '@/lib/blog';
@@ -87,6 +88,9 @@ export default function BlogPage() {
             ))}
           </ul>
         )}
+        <div className="mt-20">
+          <SubscribeBox where="/blog" />
+        </div>
       </section>
       <CtaBand title="Working out what AI should do in your business?" body="Describe the situation. We will tell you what we would build, what we would buy and what we would leave alone." />
     </>
