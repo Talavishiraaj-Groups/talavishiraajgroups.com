@@ -6,6 +6,7 @@ import { BlogCover } from '@/components/BlogCover';
 import { Crumbs } from '@/components/PageHero';
 import { ReadingProgress, Toc } from '@/components/insights';
 import { CtaBand } from '@/components/ui';
+import { AskAuthor } from '@/components/AskAuthor';
 import { formatDate, getPost, getPosts } from '@/lib/blog';
 import { withLegacySeo } from '@/lib/seo';
 
@@ -44,6 +45,28 @@ const closerFor = (html: string) => {
   const slug = html.match(/href="\/services\/([a-z-]+)"/)?.[1];
   const c = slug ? CLOSERS[slug] : undefined;
   return c ? { ...c, href: `/services/${slug}` } : null;
+};
+
+/** The free calculator that fits a post, shown in the mid-article box. */
+const toolFor = (html: string, tags: string[]) => {
+  const t = tags.map((x) => x.toLowerCase());
+  if (t.some((x) => x.includes('roi')) || html.includes('/resources/roi-payback-calculator'))
+    return { href: '/resources/roi-payback-calculator', label: 'ROI and payback calculator', line: 'Put in the cost and the hours saved, and see how many months it takes to pay back.' };
+  const svc = html.match(/href="\/services\/([a-z-]+)"/)?.[1];
+  if (svc === 'artificial-intelligence-and-automation')
+    return { href: '/resources/ai-integration-cost-calculator', label: 'AI integration cost calculator', line: 'Three questions: the build range for a company your size, the integration share and the three year total.' };
+  if (svc === 'technology-and-engineering' || svc === 'business-and-operating-systems' || svc === 'implementation-and-delivery' || t.includes('cost'))
+    return { href: '/resources/software-development-cost-calculator', label: 'Software development cost calculator', line: 'Three questions: the 2026 build range for your project, yearly maintenance and the three year total.' };
+  return undefined;
+};
+
+/** Splits the post body before its third section heading (or second, for short posts), where the mid-article box goes. */
+const splitBody = (html: string) => {
+  const at: number[] = [];
+  let i = -1;
+  while ((i = html.indexOf('<h2', i + 1)) >= 0) at.push(i);
+  const cut = at[2] ?? at[1];
+  return cut ? [html.slice(0, cut), html.slice(cut)] : [html, ''];
 };
 
 const ld = (o: object) => ({ __html: JSON.stringify(o).replace(/</g, '\\u003c') });
@@ -142,7 +165,16 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               </div>
             </aside>
             <div className="min-w-0 lg:col-span-7">
-              <div className="prose-tj" dangerouslySetInnerHTML={{ __html: p.html }} />
+              {(() => {
+                const [first, rest] = splitBody(p.html);
+                return (
+                  <>
+                    <div className="prose-tj" dangerouslySetInnerHTML={{ __html: first }} />
+                    {rest && <AskAuthor title={p.title} tool={toolFor(p.html, p.tags)} />}
+                    {rest && <div className="prose-tj" dangerouslySetInnerHTML={{ __html: rest }} />}
+                  </>
+                );
+              })()}
 
               <div className="my-14 rounded-3xl bg-ink p-8 text-paper md:p-10">
                 <p className="text-2xl font-medium tracking-tight">Thinking about this for your own team?</p>
