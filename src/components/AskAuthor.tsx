@@ -43,7 +43,7 @@ export function AskAuthor({ title, tool }: { title: string; tool?: { href: strin
   }
 
   return (
-    <aside className="my-12 grid gap-px overflow-hidden rounded-3xl border border-line bg-line md:grid-cols-2" aria-label="Next step">
+    <aside id="ask" className="my-12 scroll-mt-28 grid gap-px overflow-hidden rounded-3xl border border-line bg-line md:grid-cols-2" aria-label="Next step">
       {tool && (
         <a href={tool.href} className="group flex flex-col justify-between bg-white p-6 transition-colors hover:bg-paper md:p-7">
           <span className="text-[13px] text-signal">Free calculator</span>

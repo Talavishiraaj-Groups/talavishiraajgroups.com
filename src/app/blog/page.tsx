@@ -52,13 +52,21 @@ export default function BlogPage() {
           </Link>
         )}
 
-        {tags.length > 1 && (
-          <div className="mt-12 flex flex-wrap gap-2">
-            {tags.map((t) => (
-              <span key={t} className="rounded-full border border-line px-3.5 py-1.5 text-[13px] text-muted">{t}</span>
-            ))}
-          </div>
-        )}
+        {/* The topic tags here were not links, so they were a dead end; this strip gives budget-minded readers a next step instead. */}
+        <div className="mt-12 grid gap-3 md:grid-cols-3">
+          {[
+            { h: '/resources/software-development-cost-calculator', t: 'Software development cost calculator', d: 'Your 2026 build range, maintenance and three year total.' },
+            { h: '/resources/ai-integration-cost-calculator', t: 'AI integration cost calculator', d: 'What an AI project costs for a company your size.' },
+            { h: '/resources/roi-payback-calculator', t: 'ROI and payback calculator', d: 'How many months until a project pays for itself.' },
+          ].map((c) => (
+            <Link key={c.h} href={c.h} className="group rounded-2xl border border-line bg-white p-5 transition-colors hover:border-signal/40">
+              <span className="text-[12px] text-signal">Free calculator</span>
+              <span className="mt-1 block font-medium tracking-tight group-hover:text-signal">{c.t}</span>
+              <span className="mt-1 block text-[13px] text-muted">{c.d}</span>
+            </Link>
+          ))}
+        </div>
+        {tags.length === 0 && null}
 
         {rest.length > 0 && (
           <ul className="mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">

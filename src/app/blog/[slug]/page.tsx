@@ -7,6 +7,7 @@ import { Crumbs } from '@/components/PageHero';
 import { ReadingProgress, Toc } from '@/components/insights';
 import { CtaBand } from '@/components/ui';
 import { AskAuthor } from '@/components/AskAuthor';
+import { ReadNudge } from '@/components/ReadNudge';
 import { formatDate, getPost, getPosts } from '@/lib/blog';
 import { withLegacySeo } from '@/lib/seo';
 
@@ -172,6 +173,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                     <div className="prose-tj" dangerouslySetInnerHTML={{ __html: first }} />
                     {rest && <AskAuthor title={p.title} tool={toolFor(p.html, p.tags)} />}
                     {rest && <div className="prose-tj" dangerouslySetInnerHTML={{ __html: rest }} />}
+                    <ReadNudge next={(() => { const t = toolFor(p.html, p.tags); return t ? { href: t.href, label: 'Try the calculator' } : undefined; })()} ask={rest ? '#ask' : '/contact'} />
                   </>
                 );
               })()}
