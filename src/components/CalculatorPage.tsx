@@ -14,6 +14,7 @@ export function CalculatorPage({
   faq,
   related,
   children,
+  section = { name: 'Resources', path: '/resources' },
 }: {
   path: string;
   name: string;
@@ -22,6 +23,8 @@ export function CalculatorPage({
   faq: { q: string; a: string }[];
   related: { href: string; label: string }[];
   children: ReactNode;
+  /** Where the page sits in the breadcrumb: Resources (cost calculators) or Tools (business calculators). */
+  section?: { name: string; path: string };
 }) {
   return (
     <>
@@ -45,12 +48,12 @@ export function CalculatorPage({
           },
           breadcrumbLd([
             { name: 'Home', path: '/' },
-            { name: 'Resources', path: '/resources' },
+            { name: section.name, path: section.path },
             { name, path },
           ]),
         ]}
       />
-      <PageHero eyebrow="Resources · Free calculator" title={name} lead={lead} />
+      <PageHero eyebrow={`${section.name} · Free calculator`} title={name} lead={lead} />
       <section className="wrap pb-16">{children}</section>
       <section className="wrap pb-24">
         <div className="max-w-3xl">

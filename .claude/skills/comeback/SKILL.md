@@ -66,7 +66,7 @@ The owner wants one new free calculator a month under `/resources/` (pattern: `s
 - **Cost calculators that win clients** (no ads ever): next in line are hardware prototype cost, ERP implementation cost and timeline, MVP cost, healthcare software cost. Every figure comes from a source we opened (prefer figures already published on the site), the page says they are market figures not our price, and the result prefills `ContactForm` with `service` set to the calculator's name.
 - **Business calculators** (AdSense allowed once approved): break-even, SaaS metrics (churn, lifetime value, acquisition cost), contractor versus employee cost. Pure arithmetic on the visitor's numbers.
 
-If no calculator was added this calendar month, build the next one, add it to the sitemap, `/resources`, `seo-descriptions.json` and the guide's internal link list, check it on phone and desktop, publish and submit it to IndexNow. Live so far: AI integration cost (Nov 2026), software development cost (Nov 2026), ROI and payback (Nov 2026).
+Owner update 29 Nov 2026: build one business calculator every week for the AdSense goal (break-even is live at /tools/break-even-calculator; next: SaaS metrics, contractor vs employee cost, hourly rate to salary, equipment loan and lease, cloud and AI usage cost, startup runway), under `/tools/` with `section={{ name: 'Tools', path: '/tools' }}` and listed on `/tools`; keep cost calculators monthly. If no calculator was added this week, add it to the sitemap, `/resources`, `seo-descriptions.json` and the guide's internal link list, check it on phone and desktop, publish and submit it to IndexNow. Live so far: AI integration cost (Nov 2026), software development cost (Nov 2026), ROI and payback (Nov 2026).
 
 ## 4. Fix what you safely can
 

@@ -1,0 +1,48 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
+import { PageHero } from '@/components/PageHero';
+import { JsonLd, breadcrumbLd } from '@/lib/schema';
+import { withLegacySeo } from '@/lib/seo';
+
+export const metadata: Metadata = withLegacySeo('/tools', {
+  title: 'Free business calculators',
+  description: 'Free calculators for founders and operators: break-even, ROI and payback, software and AI project costs. No sign-up, and your numbers stay in your browser.',
+});
+
+/** The free tools, newest first. Business calculators live under /tools; project cost calculators under /resources. */
+const tools = [
+  { href: '/tools/break-even-calculator', name: 'Break-even calculator', d: 'Units and sales you need each month to cover costs, and to hit a profit target.', kind: 'Business' },
+  { href: '/resources/roi-payback-calculator', name: 'ROI and payback calculator', d: 'How many months a project takes to pay for itself, and its 1 and 3 year return.', kind: 'Business' },
+  { href: '/resources/software-development-cost-calculator', name: 'Software development cost calculator', d: '2026 build ranges by complexity, yearly maintenance and the three year total.', kind: 'Project cost' },
+  { href: '/resources/ai-integration-cost-calculator', name: 'AI integration cost calculator', d: 'What a first AI integration costs for a company your size, over three years.', kind: 'Project cost' },
+];
+
+export default function ToolsPage() {
+  return (
+    <>
+      <JsonLd data={[breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Tools', path: '/tools' }])]} />
+      <PageHero
+        eyebrow="Tools"
+        title="Free business calculators"
+        lead="Quick, honest answers to the numbers founders and operators work out every week. No sign-up, nothing stored: your numbers stay in your browser. New tools are added every week."
+      />
+      <section className="wrap pb-24">
+        <ul className="grid gap-4 md:grid-cols-2">
+          {tools.map((t) => (
+            <li key={t.href}>
+              <Link href={t.href} className="group flex h-full items-start justify-between gap-6 rounded-3xl border border-line bg-white p-7 transition-colors hover:border-signal/40">
+                <div>
+                  <span className="text-[12px] text-signal">{t.kind}</span>
+                  <span className="mt-1 block text-xl font-medium tracking-tight group-hover:text-signal">{t.name}</span>
+                  <span className="mt-2 block text-[15px] leading-relaxed text-muted">{t.d}</span>
+                </div>
+                <ArrowUpRight className="mt-1 h-5 w-5 shrink-0 text-ink/30 group-hover:text-signal" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
+  );
+}
