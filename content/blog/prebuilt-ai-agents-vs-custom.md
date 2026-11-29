@@ -1,8 +1,9 @@
 ---
-title: "Prebuilt AI agents or a custom build: how to choose in 2026"
-description: "Prebuilt AI agents from IBM, Microsoft and Zendesk are now easy to start with. When they beat a custom build, and how to tell for your team."
+title: "Prebuilt AI agents vs custom: when to buy, when to build"
+description: "Prebuilt AI agents vs custom builds: buy when the work is common and lives in one tool, build when it runs on your own data or crosses systems. How to decide."
 keyword: prebuilt ai agents vs custom
 date: 2026-11-14
+updated: 2026-11-29
 author: Dhiraj T H
 tags: [AI agents, Build vs buy, Cost]
 cover: { motif: network, palette: signal }

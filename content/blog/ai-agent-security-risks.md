@@ -1,7 +1,8 @@
 ---
-title: "AI agent security risks: lessons from California v. OpenAI"
+title: "AI agent security risks: 5 controls after the OpenAI case"
 description: "California says OpenAI lost control of its AI agents at least 80 times. The AI agent security risks this exposes, and five controls to check in your own agents."
 date: 2026-11-17
+updated: 2026-11-29
 author: Dhiraj T H
 keyword: ai agent security risks
 tags: [Security, AI agents, Risk]

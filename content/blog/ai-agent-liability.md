@@ -1,8 +1,8 @@
 ---
-title: "AI agent liability: who pays when an agent gets it wrong?"
-description: "AI agent liability, answered: the company that deploys the agent usually pays. What US banks, courts and California law say, and the limits to set first."
+title: "AI agent liability: why your company pays, not the vendor"
+description: "AI agent liability, answered: the company that deploys the agent usually pays, not the vendor. What US banks, courts and state law say, and limits to set."
 date: 2026-11-19
-updated: 2026-11-23
+updated: 2026-11-29
 author: Dhiraj T H
 keyword: ai agent liability
 tags: [Risk, AI agents, Payments]

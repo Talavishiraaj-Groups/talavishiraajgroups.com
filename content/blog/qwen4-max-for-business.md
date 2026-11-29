@@ -1,7 +1,8 @@
 ---
-title: "Qwen4-Max for business: cheaper, but is it the right pick?"
-description: "Alibaba's Qwen4-Max is cheap per token, but is it right for business? Real cost per task, independent scores and the data questions to ask before you use it."
+title: "Qwen4-Max for business: cheaper per token, weaker per task"
+description: "Qwen4-Max for business: cheaper per token, but it scores lower and costs more per finished task than GPT-6.1 Sol. Real cost per task and data questions."
 date: 2026-11-16
+updated: 2026-11-29
 author: Dhiraj T H
 keyword: qwen4 max for business
 tags: [AI models, Cost, Security]
