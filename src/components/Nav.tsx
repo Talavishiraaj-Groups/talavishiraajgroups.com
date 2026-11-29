@@ -18,10 +18,9 @@ const links: { label: string; href: string; menu?: MenuKey }[] = [
   { label: 'Prism', href: '/products' },
   { label: 'Work', href: '/case-studies' },
   { label: 'Sectors', href: '/sectors', menu: 'sectors' },
+  // Blog and free tools sit inside the Insights menu, and Careers in the footer and mobile menu, to keep the bar short.
   { label: 'Insights', href: '/insights', menu: 'insights' },
-  { label: 'Blog', href: '/blog' },
   { label: 'About', href: '/about' },
-  { label: 'Careers', href: '/careers' },
 ];
 
 export function Nav() {
@@ -126,7 +125,7 @@ export function Nav() {
               </button>
             </div>
             <ul className="flex-1 space-y-1 overflow-auto px-6 pt-6">
-              {[...links, { label: 'What it costs', href: '/what-it-costs' }, { label: 'Partnerships', href: '/partnerships' }, { label: 'Contact', href: '/contact' }].map((l, i) => (
+              {[...links, { label: 'Blog', href: '/blog' }, { label: 'Free calculators', href: '/tools' }, { label: 'Careers', href: '/careers' }, { label: 'What it costs', href: '/what-it-costs' }, { label: 'Partnerships', href: '/partnerships' }, { label: 'Contact', href: '/contact' }].map((l, i) => (
                 <motion.li key={l.href} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 + i * 0.04, ease }}>
                   <Link href={l.href} className="flex items-baseline justify-between border-b border-line py-4 text-3xl font-medium tracking-tight">
                     {l.label}
@@ -199,6 +198,7 @@ function InsightMenu() {
         <ul className="mt-4 space-y-2 text-[15px]">
           <li><Link className="hover:text-signal" href="/insights">All insights</Link></li>
           <li><Link className="hover:text-signal" href="/blog">Blog</Link></li>
+          <li><Link className="hover:text-signal" href="/tools">Free calculators</Link></li>
           <li><Link className="hover:text-signal" href="/build-vs-buy">Build vs buy framework</Link></li>
           <li><Link className="hover:text-signal" href="/what-it-costs">What it costs</Link></li>
           <li><Link className="hover:text-signal" href="/in-house-vs-agency">In house vs agency</Link></li>
