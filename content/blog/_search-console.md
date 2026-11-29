@@ -2,64 +2,64 @@
 
 Real numbers from Google Search Console for the domain property talavishiraajgroups.com, copied in by the owner's assistant during each catch up. The weekly review and the daily writer should trust this over estimates.
 
-Last updated: 2026-11-25 (last 28 days, the latest Google had on the evening of 25 November). Earlier readings: 261 impressions to 15 November, 334 to 17 November, 377 to 18 November, 514 to 19 November, 881 on 23 November.
+Last updated: 2026-11-29 (last 28 days, the latest Google had on the evening of 29 November). Earlier readings: 514 impressions to 19 November, 881 on 23 November, 1,860 on 25 November.
 
 ## Totals, last 28 days
 
 | Clicks | Impressions | Click rate | Average position |
 | --- | --- | --- | --- |
-| 22 | 1,860 | 1.2% | 8.5 |
+| 28 | 3,020 | 0.9% | 9.0 |
 
-Trend: impressions 514, 881, now about 1,860 in under a week; clicks 10, 13, now 22; average position 11.0, 9.1, now 8.5. 161 queries and 56 pages now earn impressions.
+Trend: impressions 881, 1,860, now about 3,020; clicks 13, 22, now 28; average position 9.1, 8.5, now 9.0. 229 queries and 62 pages now earn impressions. The click rate is falling (1.5%, 1.2%, now 0.9%) because impressions grow faster than clicks: most new impressions sit low on page one or on page two.
 
 ## By country
 
 | Country | Clicks | Impressions |
 | --- | --- | --- |
-| India | 7 | 243 |
-| United States | 6 | 541 |
-| United Kingdom | 1 | 80 |
-| United Arab Emirates | 1 | 48 |
-| Pakistan | 1 | 39 |
-| Egypt | 1 | 32 |
-| South Korea | 1 | 24 |
-| Romania | 1 | 14 |
-| Slovenia | 1 | 8 |
-| Japan | 1 | 6 |
+| India | 8 | 355 |
+| United States | 6 | 914 |
+| Pakistan | 3 | 65 |
+| United Kingdom | 1 | 129 |
+| United Arab Emirates | 1 | 73 |
+| Netherlands | 1 | 67 |
+| Malaysia | 1 | 60 |
+| Egypt | 1 | 44 |
+| South Korea | 1 | 34 |
+| Romania | 1 | 26 |
 
-The United States doubled (259 to 541 impressions, 4 to 6 clicks), the UK more than doubled (34 to 80) and the UAE tripled (16 to 48). India's clicks are still mostly searches for our own name. Judge market progress on non brand impressions and clicks, US first.
+The United States grew from 541 to 914 impressions, the UK from 80 to 129 and the UAE from 48 to 73. US clicks are flat at 6. India's clicks are still mostly searches for our own name. Judge market progress on non brand impressions and clicks, US first.
 
 ## Top queries
 
 | Query | Clicks | Impressions | Notes |
 | --- | --- | --- | --- |
-| talavishiraaj groups | 3 | 9 | Brand |
-| astra vs sol | 1 | 83 | GPT-6.2 comparison post |
-| sol vs astra | 1 | 35 | GPT-6.2 comparison post |
+| talavishiraaj groups | 2 | 8 | Brand |
+| astra vs sol | 1 | 103 | GPT-6.2 comparison post |
+| sol vs astra | 1 | 47 | GPT-6.2 comparison post |
 | 6.2 astra vs sol | 1 | 12 | GPT-6.2 comparison post |
+| sol vs astra chatgpt | 1 | 3 | GPT-6.2 comparison post |
 | gpt sol 6.2 vs astra 6.2 | 1 | 1 | GPT-6.2 comparison post |
-| sol vs astra chatgpt | 1 | 1 | GPT-6.2 comparison post |
-| ai integration cost | 0 | 38 | Best non brand buyer phrase; /insights/what-ai-integration-costs |
-| how many companies use fireworks ai? | 0 | 21 | Fireworks breach post |
+| ai integration cost | 0 | 41 | Best non brand buyer phrase; /insights/what-ai-integration-costs and the new calculator |
+| how many companies use fireworks ai? | 0 | 39 | Fireworks breach post |
+| gpt astra vs sol | 0 | 26 | GPT-6.2 comparison post |
 | 6.2 astra vs 6.2 sol | 0 | 20 | GPT-6.2 comparison post |
-| gpt astra vs sol | 0 | 19 | GPT-6.2 comparison post |
 
 ## Top pages
 
 | Page | Clicks | Impressions |
 | --- | --- | --- |
-| /blog/gpt-6-2-astra-vs-sol | 8 | 1,038 |
-| / | 6 | 62 |
-| /blog/ai-agent-liability | 2 | 261 |
-| /careers/sales-closer | 2 | 15 |
-| /insights/what-ai-integration-costs | 1 | 79 |
-| /products | 1 | 11 |
-| /case-studies/founder-operations-cockpit | 1 | 9 |
-| /services/product-engineering-and-rd | 1 | 3 |
-| /insights/how-to-evaluate-an-ai-consulting-firm | 0 | 106 |
-| /blog/fireworks-ai-breach-ai-vendor-security | 0 | 97 |
+| /blog/gpt-6-2-astra-vs-sol | 11 | 1,662 |
+| / | 6 | 65 |
+| /blog/ai-agent-liability | 3 | 434 |
+| /careers/sales-closer | 2 | 33 |
+| /insights/what-ai-integration-costs | 1 | 80 |
+| /careers | 1 | 11 |
+| /case-studies/founder-operations-cockpit | 1 | 10 |
+| /products | 1 | 8 |
+| /services/product-engineering-and-rd | 1 | 4 |
+| /careers/business-development-executive | 1 | 2 |
 
-The GPT-6.2 Astra vs Sol post now has 1,038 impressions and 8 clicks: more than half of all impressions. The AI agent liability post, improved by the weekly review on 23 November, rose from page two to 261 impressions and its first 2 clicks. The AI integration cost page earned its first click. Blog clicks overall are up from 3 to 10.
+The GPT-6.2 post (1,662 impressions, 11 clicks) is still more than half of everything, with a click rate under 1%: its title and description should promise a direct verdict. The AI agent liability post keeps rising (261 to 434 impressions, 3 clicks) since its 23 November update. Careers pages now earn clicks too.
 
 ## Indexing
 
