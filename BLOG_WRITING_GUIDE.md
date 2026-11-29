@@ -203,6 +203,19 @@ Put the first visual within the first third of the post.
 - If sources disagree, say so. If something is unconfirmed, say it is unconfirmed or leave it out.
 - Dates: write "on 12 November" rather than "yesterday" or "this week", because the post will be read later.
 
+## Persuasion and trust
+
+What wins readers' trust, from the books in the owner's library (Sheridan's *They Ask You Answer*, Miller's *Building a StoryBrand*, Handley's *Everybody Writes*, Maslen's *Seductive Web Copy*, Krug and Ash on conversion) and from the pages that rank first for our buyers. Persuasion here means making a true case clearly, never inventing one.
+
+1. **Answer the five things buyers want and firms avoid** (Sheridan): what it costs, what goes wrong (including the downsides of what we sell and when not to hire anyone), how options compare, what independent reviews and data say, and who is good at this, competitors included. Being open about weaknesses is the fastest way to be believed.
+2. **The reader is the hero, we are the guide** (Miller): open with the reader's situation and what is at stake for them, in their words. Keep "we" for the "How we would approach this" section and for opinions; never boast.
+3. **Specific beats impressive** (Handley, Maslen): a named source, a dollar figure, a date, a worked example or a real public case does more than any adjective. If a sentence could appear on any agency's blog, rewrite it with something only this post contains.
+4. **Answer first, then earn the scroll**: the short answer settles the question; each section opens with its answer; tables and worked examples reward readers who keep going.
+5. **Show the cost of getting it wrong, honestly**: overruns, failed go-lives and fines, from sources we opened. Stakes make a reader act; invented fear destroys trust.
+6. **Proof without client names**: independent surveys, public filings, official reports, price lists and our own clearly labelled calculations. Never a testimonial, client or result we cannot point to.
+7. **One small next step at a time** (Krug, Ash): the page offers a calculator and a one-line question before it asks for a call. Do not add extra calls to action inside the text; the page template places them where readers are.
+8. **It should feel true because it is true**: confident where the evidence is strong, plain about what is uncertain, and every number traceable to its source.
+
 ## Voice
 
 Write as the firm, in the first person plural, like a senior engineer who has shipped these systems explaining it to a smart client over coffee. Plain, specific, a little dry, confident about what we know and honest about what we do not.
