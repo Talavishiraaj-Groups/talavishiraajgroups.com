@@ -166,6 +166,18 @@ Rankings move every week. Treat each pattern below as a known risk with a set re
 | Thin or generic draft | No primary source, no worked example, no opinion | Do not publish it. A post needs at least one thing a reader cannot get from the first three results: our own model, a worked example, a primary document read in full, or a clear judgement with reasons |
 | Measurement tool fails (SerpApi rate limit, Exa off topic, Bing off topic) | Plan limits or a bad query | Run SerpApi searches in batches of about 10 with a short pause, put US and UK first so they are measured before any limit, and mark anything not measured as "not measured" rather than guessing. Search Console figures in `_search-console.md` outrank SerpApi checks when they disagree |
 
+The same loop (real questions from Search Console, diagnose, fix with something original, publish and ping, wait, judge) runs for every post, but the fix and the waiting time depend on the type:
+
+| Type | What to fix first when it stalls | What original thing it must carry | Judge after |
+| --- | --- | --- | --- |
+| Buyer (Mon, Wed, Fri) | Title promising the number or verdict; the buyer's exact questions as H3s; US figures if it ranks only in the UK; "How we would approach this" and the matching calculator link | Real price ranges from named sources, a worked example, the questions to ask a vendor | 21 days, then every 14 days |
+| Trending (Tue, Thu) | Nothing for the head news phrase; answer the follow up questions people still search a week later; link it from the next post on the theme | The primary document behind the news (filing, terms, official report) and what a business should do about it | 7 days for impressions; then leave it unless the story returns |
+| Evergreen (Sat) | Missing subtopic or People also ask question; links out to the buyer posts it feeds | A checklist, mistakes list or method drawn from documented cases | 3 months |
+| Signature (Sun) | Fresh numbers, a clearer chart or table, and a pitch to the trade outlet it names | Our own model or teardown that nobody else has published | 30 days for links and impressions |
+| Calculators (/resources, /tools) | Title and FAQ around the exact phrase people search ("... calculator"), links from related posts | Working arithmetic with sourced figures; cost calculators end in a prefilled enquiry | 30 days |
+
+Across all types, the mix rules stay: about half the posts outside AI, services and sectors spread over the week, markets in the order US, UK, UAE, Europe, India, Dhiraj T H as the only author, no client names.
+
 What makes Google and AI assistants choose our page over a generic one, in order of weight: it answers the exact question in the first sentence under the heading, it names and links the primary document (a regulation, a contract, a price page, an official report), it adds something original (our cost model, a worked example, a judgement with reasons), and it reads like one experienced person wrote it. Use the real questions from Search Console as headings, in the searcher's own words, before inventing any.
 
 ## Shape of a post
