@@ -3,7 +3,7 @@ import { insights, legalNav, sectors } from '@/content';
 import { capabilities } from '@/content/capabilities';
 import { cases } from '@/content/cases';
 import { roles } from '@/content/careers';
-import { getPosts } from '@/lib/blog';
+import { LOCAL_LANGS, getPosts } from '@/lib/blog';
 
 const BASE = 'https://www.talavishiraajgroups.com';
 
@@ -24,17 +24,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE + '/blog', lastModified: posts[0] ? new Date(posts[0].date) : now, changeFrequency: 'daily', priority: 0.8 },
     ...posts.map((p) => ({ url: `${BASE}/blog/${p.slug}`, lastModified: new Date(p.updated || p.date), changeFrequency: 'monthly' as const, priority: 0.7 })),
   ];
-  // German posts, paired with their English version when they are a local version of one.
-  const de = getPosts('de');
-  if (de.length) {
-    blog.push({ url: BASE + '/de/blog', lastModified: new Date(de[0].date), changeFrequency: 'weekly', priority: 0.6, alternates: { languages: { en: BASE + '/blog', de: BASE + '/de/blog' } } });
-    for (const p of de)
+  // Local-language posts (German, Spanish), paired with their English version when they are a local version of one.
+  for (const lang of LOCAL_LANGS) {
+    const local = getPosts(lang);
+    if (!local.length) continue;
+    blog.push({ url: `${BASE}/${lang}/blog`, lastModified: new Date(local[0].date), changeFrequency: 'weekly', priority: 0.6, alternates: { languages: { en: BASE + '/blog', [lang]: `${BASE}/${lang}/blog` } } });
+    for (const p of local)
       blog.push({
-        url: `${BASE}/de/blog/${p.slug}`,
+        url: `${BASE}/${lang}/blog/${p.slug}`,
         lastModified: new Date(p.updated || p.date),
         changeFrequency: 'monthly',
         priority: 0.6,
-        ...(p.translationOf ? { alternates: { languages: { en: `${BASE}/blog/${p.translationOf}`, de: `${BASE}/de/blog/${p.slug}` } } } : {}),
+        ...(p.translationOf ? { alternates: { languages: { en: `${BASE}/blog/${p.translationOf}`, [lang]: `${BASE}/${lang}/blog/${p.slug}` } } } : {}),
       });
   }
   const pages: MetadataRoute.Sitemap = urls.map((u) => ({

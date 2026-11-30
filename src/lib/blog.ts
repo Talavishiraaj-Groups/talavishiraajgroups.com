@@ -13,16 +13,19 @@ marked.use({
 });
 
 /**
- * Blog posts are Markdown files in content/blog (English) and content/blog-de (German). Files starting with "_" are ignored.
- * A German post that is a local version of an English one names it in `translationOf`, which links the two for search engines (hreflang).
+ * Blog posts are Markdown files in content/blog (English), content/blog-de (German) and content/blog-es (Spanish). Files starting with "_" are ignored.
+ * A local-language post that is a version of an English one names it in `translationOf`, which links the two for search engines (hreflang).
  * See BLOG_WRITING_GUIDE.md for the frontmatter fields and the writing rules.
  */
-export type Lang = 'en' | 'de';
+export type Lang = 'en' | 'de' | 'es';
+/** Languages other than English, each published under /<lang>/blog. */
+export const LOCAL_LANGS = ['de', 'es'] as const;
+export type LocalLang = (typeof LOCAL_LANGS)[number];
 
 export type Post = {
   slug: string;
   lang: Lang;
-  /** For a German post: the English slug it is a local version of, if any. */
+  /** For a local-language post: the English slug it is a version of, if any. */
   translationOf?: string;
   title: string;
   description: string;
@@ -42,9 +45,13 @@ export type Post = {
   readTime: string;
 };
 
-const DIRS: Record<Lang, string> = { en: path.join(process.cwd(), 'content', 'blog'), de: path.join(process.cwd(), 'content', 'blog-de') };
+const DIRS: Record<Lang, string> = {
+  en: path.join(process.cwd(), 'content', 'blog'),
+  de: path.join(process.cwd(), 'content', 'blog-de'),
+  es: path.join(process.cwd(), 'content', 'blog-es'),
+};
 const slugify = (s: string) =>
-  s.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-z#0-9]+;/g, '').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  s.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-z#0-9]+;/g, '').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
 function load(file: string, lang: Lang): Post {
   const raw = fs.readFileSync(path.join(DIRS[lang], file), 'utf8');
@@ -80,7 +87,12 @@ function load(file: string, lang: Lang): Post {
     markdown: content.trim(),
     toc,
     words,
-    readTime: lang === 'de' ? `${Math.max(3, Math.round(words / 200))} Min. Lesezeit` : `${Math.max(3, Math.round(words / 220))} min read`,
+    readTime:
+      lang === 'de'
+        ? `${Math.max(3, Math.round(words / 200))} Min. Lesezeit`
+        : lang === 'es'
+          ? `${Math.max(3, Math.round(words / 210))} min de lectura`
+          : `${Math.max(3, Math.round(words / 220))} min read`,
   };
 }
 
@@ -102,11 +114,12 @@ export function getPosts(lang: Lang = 'en'): Post[] {
 
 export const getPost = (slug: string, lang: Lang = 'en') => getPosts(lang).find((p) => p.slug === slug);
 
-/** The German version of an English post, if one exists. */
-export const germanVersionOf = (enSlug: string) => getPosts('de').find((p) => p.translationOf === enSlug);
+/** Local-language versions of an English post (German, Spanish), where they exist. */
+export const localVersionsOf = (enSlug: string) =>
+  LOCAL_LANGS.flatMap((l) => getPosts(l).filter((p) => p.translationOf === enSlug));
 
 export const formatDate = (d: string, lang: Lang = 'en') =>
-  new Date(d + 'T00:00:00Z').toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  new Date(d + 'T00:00:00Z').toLocaleDateString(lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 const BASE = 'https://www.talavishiraajgroups.com';
 

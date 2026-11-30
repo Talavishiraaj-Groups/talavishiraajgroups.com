@@ -51,7 +51,7 @@ Research on firms whose blogs actually win clients (River Pools, Yalantis, Codin
 | Monday, Wednesday, Friday | **Buyer** | Answers a question someone asks right before they hire: what it costs, which option to pick, how to choose a vendor, how long it takes. These are the posts that bring enquiries. |
 | Tuesday and Thursday | **Trending** | Catches a story while it is new, earns links and AI assistant citations, and shows the firm is current. |
 | Sunday | **Signature** | The week's flagship: a deep teardown or cost model with numbers nobody else has published, built from public sources we open and our own calculation. It earns links, gets shared and is the piece Dhiraj pitches to trade outlets. Every trending post that week links to it. |
-| Saturday | **Evergreen** (German post on the 2nd, 4th and 5th Saturday, see below) | Answers a question people search for every month a step earlier in the journey (how something works for a business, common mistakes, what good looks like). Builds authority and feeds readers toward the buyer posts. |
+| Saturday | **Evergreen**, rotating by language through the month (see "The month at a glance") | Answers a question people search for every month a step earlier in the journey (how something works for a business, common mistakes, what good looks like). Builds authority and feeds readers toward the buyer posts. |
 
 ## The month at a glance
 
@@ -60,7 +60,7 @@ The weekly rhythm above repeats every week. On top of it, each month carries a f
 | When | What | Who does it |
 | --- | --- | --- |
 | Every Sunday | Signature post, rotating by week of the month: week 1 (day 1 to 7) a teardown of a recent public failure from its official reports; week 2 (day 8 to 14) a full cost model for a Buyer backlog item; week 3 (day 15 to 21) a benchmark or research piece built from public data; week 4 and 5 whichever of the three the weekly review's Signature ideas rate strongest | Daily routine |
-| 2nd and 4th Saturday (day 8 to 14 and 22 to 28), and the 5th Saturday (day 29 to 31) when the month has one | German post instead of the evergreen post (see "Local-language posts") | Daily routine |
+| Saturdays, by day of the month | 1st (day 1 to 7): English evergreen. 2nd (day 8 to 14): German. 3rd (day 15 to 21): Spanish. 4th (day 22 to 28): English evergreen. 5th (day 29 to 31): German. So each month has two English evergreen posts, one or two German and one Spanish (see "Local-language posts") | Daily routine |
 | Every week | One new business calculator under /tools | Owner's assistant at comeback |
 | Once a month | One cost calculator under /resources that leads to an enquiry | Owner's assistant at comeback |
 | Once a month | One trade outlet pitch built from the month's best signature post, sent only by Dhiraj | Drafted on request; Dhiraj sends |
@@ -68,9 +68,9 @@ The weekly rhythm above repeats every week. On top of it, each month carries a f
 
 ## Local-language posts
 
-We publish in other languages only where our English pages already show demand and the market is on our list. Search Console decides, not taste. On 30 November 2026 the language groups with the most impressions on our English pages were German (Germany, Switzerland, Austria: 65), Arabic speaking countries (Egypt, Saudi Arabia, Morocco: about 95, with the UAE searching mostly in English) and French (France, Belgium, Switzerland, Morocco: about 70). Spanish (about 25), Italian and Portuguese were too small, and Dutch and Nordic readers search in English, so our English pages already serve them.
+We publish in other languages only where our English pages already show demand and the market is on our list. Search Console decides, not taste. On 30 November 2026 the language groups with the most impressions on our English pages were German (Germany, Switzerland, Austria: 65), Arabic speaking countries (Egypt, Saudi Arabia, Morocco: about 95, with the UAE searching mostly in English) and French (France, Belgium, Switzerland, Morocco: about 70). Spanish was smaller (Spain and Mexico about 22), Italian and Portuguese too small, and Dutch and Nordic readers search in English, so our English pages already serve them.
 
-Order: German now (live from 30 November 2026). Arabic is added only after German's 60 day check on 29 January 2027 shows German speaking impressions growing; Arabic needs right to left layout work first. French after that, by the same test. Each language is judged at 60 days on impressions and clicks from its countries; a language that shows nothing is stopped.
+Order: German and Spanish now (both from 30 November 2026). German has the stronger evidence; Spanish runs as a test at the owner's request, one post a month, covering Spain (Europe) and Mexico and Latin America. Both are checked at 60 days on 29 January 2027 on impressions and clicks from their countries. A language that shows growth keeps its Saturday; one that shows nothing hands its Saturday back to English evergreen. Arabic is the next candidate (it needs right to left layout work first), then French, by the same test. Local blogs live under `/<lang>/blog` and share one template (`src/components/LocalBlog.tsx`); a new language needs its labels there, an entry in `LOCAL_LANGS` in `src/lib/blog.ts`, a route folder `src/app/<lang>/blog`, a `content/blog-<lang>` folder and its rules in `scripts/blog-check.mjs`.
 
 ### German words and how people search
 
@@ -97,6 +97,32 @@ How the words are used:
 - Address the reader with "Sie". Short sentences; one idea per sentence. Prefer plain verbs ("einführen", "prüfen", "kosten") over noun chains ("die Durchführung der Einführung").
 - Avoid the German empty phrases the checker lists (nahtlos, ganzheitlich, Mehrwert schaffen, von entscheidender Bedeutung, darüber hinaus, in der heutigen Zeit and others).
 - Do not target phrases where autocomplete is led by "kostenlos": those searchers want free tools.
+
+### Spanish words and how people search
+
+From Google autocomplete for Spain and Mexico on 30 November 2026 (the full list and the Spanish backlog are in `content/blog/_spanish-keywords.md`).
+
+| Use | Not | Why |
+| --- | --- | --- |
+| IA, inteligencia artificial, agentes de IA, chatbot para empresas | AI | "ia para empresas", "agentes de ia", "inteligencia artificial para empresas" |
+| cuánto cuesta + the task + en + country (en México, en España) | precio de, presupuesto (as the main phrase) | "cuánto cuesta desarrollar una app en méxico", "cuánto cuesta implementar un erp" |
+| coste (Spain), costo (Mexico and Latin America), precio por hora | the other country's word | Spain and Mexico use different words; pick by the post's target country |
+| a medida (software a medida, ERP a medida) | personalizado, custom | "desarrollo de software a medida para empresas" |
+| para empresas, para pymes, para mi negocio, para pequeñas empresas | para SMB | Audience words that follow most buyer searches |
+| implementar, implementación, fases, pasos | desplegar | "pasos para implementar ia en una empresa", "fases implementación erp" |
+| WhatsApp (chatbot whatsapp para empresas) | web chat only | WhatsApp is how Spanish speaking customers message businesses |
+| facturación electrónica, Kit Digital, reglamento de IA, responsabilidad civil | | Local concerns buyers search: e-invoicing, Spain's Kit Digital funding, the AI Act, liability |
+| IA para empresas de logística, construcción, transporte | generic "IA para empresas" only | Sector phrases are common and fit our sector pages |
+
+How the words are used:
+
+- Write for one target country per post (Spain or Mexico) and say so in the title or first line when cost matters; use euros for Spain and dollars (with pesos where a source gives them) for Mexico and Latin America.
+- Address the reader as "usted", short sentences, plain verbs. Money: "25.000 euros" or "25.000 €" in Spain; "25,000 dólares" in Mexico (Mexico uses a comma for thousands). Dates: "9 de diciembre de 2026".
+- Accents are part of the keyword people read, even when they type without them; write "cuánto", "implementación" correctly. Slugs drop accents (á to a, ñ to n).
+- Avoid phrases led by "gratis", "curso", "pdf" or "tesis": free tool seekers and students.
+- Avoid the Spanish filler the checker lists (hoy en día, de vanguardia, sin fisuras, valor añadido, cabe destacar, en conclusión and others).
+
+How a Spanish post is written: the same seven steps as a German post below, with these differences: pick from `content/blog/_spanish-keywords.md` and the weekly review's Spanish ideas; Spanish sources first (BOE, ministries, red.es, INE, Mexico's SAT and INEGI, Spanish and Mexican trade press); say once near the end that "Nuestras reuniones son en inglés"; file `content/blog-es/<ascii-slug>.md`; it goes live at `/es/blog/<slug>`.
 
 How a German post is written:
 
