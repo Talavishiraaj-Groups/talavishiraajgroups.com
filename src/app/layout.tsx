@@ -38,6 +38,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {/* Animated sections ship their starting state as inline styles; without JavaScript, show them finished. */}
           <style>{`[data-reveal],[style*="opacity:0"],[style*="opacity: 0"]{opacity:1!important;transform:none!important}`}</style>
         </noscript>
+        {/* Google Consent Mode v2: every ad and analytics signal starts denied, then follows the visitor's saved banner answer. Must run before any Google ad code. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});try{if(localStorage.getItem('tg-consent-ads')==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'})}}catch(e){}`,
+          }}
+        />
       </head>
       <body className="font-sans">
         {/* Who we are, in a form search engines and AI assistants can read without guessing. */}

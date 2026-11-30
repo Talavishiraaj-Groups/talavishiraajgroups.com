@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { ChangeCookieChoices } from '@/components/consent';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import clsx from 'clsx';
@@ -60,6 +61,11 @@ export default async function LegalPage({ params }: { params: Promise<{ legalSlu
           {updated && 'x' in updated && <div className="mt-4 text-xs text-muted">{updated.x}</div>}
           <div className="prose-tj mt-10 rounded-3xl border border-line bg-white p-6 md:p-12 [&>h2:first-child]:mt-0">
             <Blocks blocks={blocks} />
+            {(slug === 'cookies' || slug === 'privacy-policy') && (
+              <p className="mt-8">
+                <ChangeCookieChoices />
+              </p>
+            )}
           </div>
         </article>
       </div>

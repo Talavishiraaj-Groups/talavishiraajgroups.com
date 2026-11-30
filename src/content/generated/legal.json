@@ -4,7 +4,7 @@
   "blocks": [
    {
     "t": "p",
-    "x": "Last Updated: June 2026"
+    "x": "Last Updated: 30 November 2026"
    },
    {
     "t": "p",
@@ -116,7 +116,7 @@
    },
    {
     "t": "p",
-    "x": "This information is collected through server logs and basic analytics at the infrastructure level, not through third‑party tracking pixels or marketing cookies."
+    "x": "This information is collected through server logs and basic analytics at the infrastructure level, not through third‑party tracking pixels."
    },
    {
     "t": "h3",
@@ -288,7 +288,7 @@
    },
    {
     "t": "p",
-    "x": "We use no advertising pixels, no remarketing tags and no social network trackers, and we do not sell or share this information. Separately from any of the above, our hosting provider records ordinary request information as described in Section 2.2 for security and reliability, and our page view counting is cookieless."
+    "x": "Once Google approves the site, Google AdSense may show ads on trending and evergreen blog posts and on the free business calculators. Google may set cookies to serve and measure those ads; it personalises them only if you allow Advertising in our cookie banner, and visitors in the UK, the European Economic Area and Switzerland may see Google's own consent message there. Google's use of this data is described in its own privacy policy. We use no remarketing tags and no social network trackers, and we do not sell or share this information. Separately from any of the above, our hosting provider records ordinary request information as described in Section 2.2 for security and reliability, and our page view counting is cookieless."
    },
    {
     "t": "p",
@@ -1671,7 +1671,7 @@
   "blocks": [
    {
     "t": "p",
-    "x": "Nothing is set in your browser while you read the site, and declining the banner keeps it that way. Accepting permits one thing: measuring how the site is used. The booking calendar is separate: it loads only on the booking pages, when you go to book a call."
+    "x": "Nothing is set in your browser while you read the site, and declining the banner keeps it that way. Accepting can permit two things, each of which you can choose separately: measuring how the site is used, and personalising the Google ads that may appear on some blog posts and free tools. The booking calendar is separate: it loads only on the booking pages, when you go to book a call."
    },
    {
     "t": "p",
@@ -1687,23 +1687,23 @@
    },
    {
     "t": "p",
-    "x": "This domain sets no cookies of its own, for any purpose. The cookies that can appear if you accept belong to the two third parties named below and are set under their own terms."
+    "x": "This domain sets no cookies of its own, for any purpose. The cookies that can appear belong to the third parties named below and are set under their own terms."
    },
    {
     "t": "p",
-    "x": "Data stored in your browser by usYour answer, and nothing else."
+    "x": "Data stored in your browser by usYour answers, and nothing else."
    },
    {
     "t": "p",
-    "x": "One entry holding one word, recording whether you accepted or declined, so you are not asked again. Nothing else is written to local storage or session storage. Clear site data and it goes, along with the record of your answer."
+    "x": "Two entries holding one word each, recording whether you allowed measurement and whether you allowed personalised ads, so you are not asked again. Nothing else is written to local storage or session storage. Clear site data and they go, along with the record of your answers."
    },
    {
     "t": "p",
-    "x": "Advertising and cross site trackingNone."
+    "x": "AdvertisingGoogle ads on some pages, personalised only if you allow it."
    },
    {
     "t": "p",
-    "x": "There are no advertising pixels, no remarketing tags and no social network trackers anywhere on the site."
+    "x": "Once Google approves the site, Google AdSense may show ads on trending and evergreen blog posts and on the free business calculators under /tools. Never on cost guides, service pages, the contact or booking pages. Unless you allow Advertising in the banner, those ads are not personalised, and Google is told so through its consent signals, which start as denied for every visitor. There are no remarketing tags and no social network trackers anywhere on the site. Until ads go live, no Google ad code loads at all."
    },
    {
     "t": "p",
@@ -1743,11 +1743,11 @@
    },
    {
     "t": "p",
-    "x": "Two. Microsoft Clarity measures how the site is used, and loads only if you accept; decline and no request reaches it, ever: the script is not inserted rather than inserted and idle. Cal.com provides the booking calendar, and loads only on the booking pages, because there you have asked to pick a time and the calendar is the service you came for. It never loads anywhere else."
+    "x": "Three. Microsoft Clarity measures how the site is used, and loads only if you allow Analytics; decline and no request reaches it, ever: the script is not inserted rather than inserted and idle. Google AdSense serves ads on the pages named above once ads are live; it uses cookies for personalised ads only if you allow Advertising, and visitors in the UK, the European Economic Area and Switzerland may also see Google's own consent message on those pages, as Google requires there. Cal.com provides the booking calendar, and loads only on the booking pages, because there you have asked to pick a time and the calendar is the service you came for. It never loads anywhere else."
    },
    {
     "t": "p",
-    "x": "Both set their own cookies under their own terms once loaded. We do not control those and we do not read them. Declining costs you nothing that matters: the contact form reaches us identically and involves nobody else."
+    "x": "Each sets its own cookies under its own terms once loaded. We do not control those and we do not read them. Declining costs you nothing that matters: every page reads the same, and the contact form reaches us identically and involves nobody else."
    },
    {
     "t": "h2",
@@ -1755,11 +1755,11 @@
    },
    {
     "t": "p",
-    "x": "One thing: measurement, whether we may see which pages held your attention, how far you read and where you gave up, so the site can be made less annoying than it is. Decline and it never loads. You can read every page, book a call, and the contact form reaches us just as well. The booking calendar is not part of the question: it belongs to Cal.com and loads only on the booking pages, when you have come to pick a time."
+    "x": "Two things, which you can answer together or one by one under \"Choose\". Analytics: whether we may see which pages held your attention, how far you read and where you gave up, so the site can be made less annoying than it is. Advertising: whether the Google ads on some blog posts and tools may be personalised. Necessary storage, which only remembers your answer, is always on and cannot be switched off. Decline and neither loads in its personalised form. You can read every page, book a call, and the contact form reaches us just as well."
    },
    {
     "t": "p",
-    "x": "There is an irony in it worth stating rather than hiding. A banner you can dismiss has to remember that you dismissed it, so your answer is the one thing this site does write to your browser. It is a single entry holding a single word, it is readable only by this site, and remembering a consent decision is permitted without asking permission for it. If you clear site data it comes back, because the record of your answer went with it."
+    "x": "There is an irony in it worth stating rather than hiding. A banner you can dismiss has to remember that you dismissed it, so your answers are the one thing this site does write to your browser. They are two entries holding one word each, readable only by this site, and remembering a consent decision is permitted without asking permission for it. If you clear site data the banner comes back, because the record of your answers went with it. You can change your answers at any time with the link at the end of this page."
    },
    {
     "t": "p",

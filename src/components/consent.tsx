@@ -5,28 +5,55 @@ import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 
 /**
- * Consent, ported from the previous site so a visitor's existing choice carries
- * over: same storage key and values ("tg-consent": granted | declined) and the
- * same change event. Absence of a choice is not consent.
+ * Cookie consent with three groups: necessary (always on, locked), analytics (Microsoft Clarity)
+ * and advertising (personalised Google ads). The analytics answer keeps the previous site's
+ * storage key and values ("tg-consent": granted | declined) so earlier choices carry over;
+ * advertising is stored separately ("tg-consent-ads"). Absence of a choice is not consent.
  */
 const KEY = 'tg-consent';
+const ADS_KEY = 'tg-consent-ads';
 type Choice = 'granted' | 'declined' | null;
 
-export function readConsent(): Choice {
+const read = (k: string): Choice => {
   if (typeof window === 'undefined') return null;
   try {
-    const v = window.localStorage.getItem(KEY);
+    const v = window.localStorage.getItem(k);
     return v === 'granted' || v === 'declined' ? v : null;
   } catch {
     return null;
   }
+};
+
+/** Analytics (Microsoft Clarity) answer. */
+export function readConsent(): Choice {
+  return read(KEY);
 }
 
-export function writeConsent(v: 'granted' | 'declined') {
+/** Advertising answer: personalised Google ads. Without a yes, any ads are non-personalised. */
+export function readAdsConsent(): Choice {
+  return read(ADS_KEY);
+}
+
+export function writeConsent(analytics: 'granted' | 'declined', ads: 'granted' | 'declined' = analytics) {
   try {
-    window.localStorage.setItem(KEY, v);
+    window.localStorage.setItem(KEY, analytics);
+    window.localStorage.setItem(ADS_KEY, ads);
   } catch {}
-  window.dispatchEvent(new CustomEvent('tg-consent-change', { detail: v }));
+  updateGoogleConsent();
+  window.dispatchEvent(new CustomEvent('tg-consent-change', { detail: analytics }));
+}
+
+/** Passes the visitor's answers to Google tags (Consent Mode v2). Defaults are "denied" until a yes. */
+function updateGoogleConsent() {
+  const w = window as any;
+  if (typeof w.gtag !== 'function') return;
+  const ads = readAdsConsent() === 'granted' ? 'granted' : 'denied';
+  w.gtag('consent', 'update', { ad_storage: ads, ad_user_data: ads, ad_personalization: ads, analytics_storage: 'denied' });
+}
+
+/** Opens the banner again (used by the "Change cookie choices" link on the cookie notice). */
+export function reopenConsent() {
+  window.dispatchEvent(new CustomEvent('tg-consent-open'));
 }
 
 export function useConsent() {
@@ -40,12 +67,55 @@ export function useConsent() {
   return c;
 }
 
-/** Bottom banner. Both answers carry equal weight and declining breaks nothing. */
+function Toggle({ on, locked, onChange, label }: { on: boolean; locked?: boolean; onChange?: () => void; label: string }) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      aria-label={label}
+      disabled={locked}
+      onClick={onChange}
+      className={`relative h-6 w-11 shrink-0 rounded-full transition-colors ${on ? 'bg-signal' : 'bg-ink/20'} ${locked ? 'cursor-not-allowed opacity-60' : ''}`}
+    >
+      <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-all ${on ? 'left-[22px]' : 'left-0.5'}`} />
+    </button>
+  );
+}
+
+const btn = 'min-h-[36px] rounded-full border border-ink/20 px-4 text-sm font-medium hover:border-ink md:min-h-[40px] md:px-5';
+
+/** Bottom banner. "Decline" and "Allow all" carry equal weight; "Choose" opens the three groups. Declining breaks nothing. */
 export function CookieConsent() {
   const c = useConsent();
+  const [open, setOpen] = useState(false);
+  const [forced, setForced] = useState(false);
+  const [analytics, setAnalytics] = useState(false);
+  const [ads, setAds] = useState(false);
+  useEffect(() => {
+    const o = () => {
+      setAnalytics(readConsent() === 'granted');
+      setAds(readAdsConsent() === 'granted');
+      setForced(true);
+      setOpen(true);
+    };
+    window.addEventListener('tg-consent-open', o);
+    return () => window.removeEventListener('tg-consent-open', o);
+  }, []);
+  const show = c === null || forced;
+  const done = (a: 'granted' | 'declined', d: 'granted' | 'declined') => {
+    writeConsent(a, d);
+    setForced(false);
+    setOpen(false);
+  };
+  const rows: { t: string; d: string; on: boolean; locked?: boolean; set?: () => void }[] = [
+    { t: 'Necessary', d: 'Remembers this choice. Always on.', on: true, locked: true },
+    { t: 'Analytics', d: 'Microsoft Clarity shows us how pages are read. Sets cookies.', on: analytics, set: () => setAnalytics((v) => !v) },
+    { t: 'Advertising', d: 'Personalised Google ads on some blog posts and free tools. Without it, any ads are not personalised.', on: ads, set: () => setAds((v) => !v) },
+  ];
   return (
     <AnimatePresence>
-      {c === null && (
+      {show && (
         <motion.div
           role="dialog"
           aria-modal="false"
@@ -56,24 +126,63 @@ export function CookieConsent() {
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-x-3 bottom-3 z-[80] mx-auto max-w-3xl rounded-2xl border border-line bg-white px-4 py-3 shadow-[0_20px_60px_-20px_rgba(10,11,13,0.35)] md:p-5"
         >
-          {/* Kept short so it covers little of the page on a phone. */}
-          <div className="flex items-center gap-3 md:gap-4">
-            <p className="flex-1 text-[12.5px] leading-snug text-ink/75 md:text-[13px] md:leading-relaxed">
-              May we measure how the site is used (Microsoft Clarity, sets cookies)? Everything works either way.{' '}
-              <Link href="/cookies" className="font-medium text-ink underline underline-offset-4">Details</Link>
-            </p>
-            <div className="flex shrink-0 flex-col gap-1.5 sm:flex-row sm:gap-2">
-              <button type="button" onClick={() => writeConsent('declined')} className="min-h-[36px] rounded-full border border-ink/20 px-4 text-sm font-medium hover:border-ink md:min-h-[40px] md:px-5">
-                Decline
-              </button>
-              <button type="button" onClick={() => writeConsent('granted')} className="min-h-[36px] rounded-full border border-ink/20 px-4 text-sm font-medium hover:border-ink md:min-h-[40px] md:px-5">
-                Allow
-              </button>
+          {open ? (
+            <div>
+              <p className="text-[13px] font-medium">Cookie choices</p>
+              <ul className="mt-2 divide-y divide-line">
+                {rows.map((r) => (
+                  <li key={r.t} className="flex items-center gap-4 py-2.5">
+                    <div className="flex-1">
+                      <p className="text-[13px] font-medium">{r.t}</p>
+                      <p className="text-[12px] leading-snug text-ink/65">{r.d}</p>
+                    </div>
+                    <Toggle on={r.on} locked={r.locked} onChange={r.set} label={r.t} />
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-3 flex flex-wrap items-center justify-end gap-2">
+                <Link href="/cookies" className="mr-auto text-[12.5px] font-medium text-ink underline underline-offset-4">
+                  Details
+                </Link>
+                <button type="button" onClick={() => done(analytics ? 'granted' : 'declined', ads ? 'granted' : 'declined')} className={btn}>
+                  Save choices
+                </button>
+                <button type="button" onClick={() => done('granted', 'granted')} className={btn}>
+                  Allow all
+                </button>
+              </div>
             </div>
-          </div>
+          ) : (
+            <div className="flex items-center gap-3 md:gap-4">
+              {/* Kept short so it covers little of the page on a phone. */}
+              <p className="flex-1 text-[12.5px] leading-snug text-ink/75 md:text-[13px] md:leading-relaxed">
+                May we measure how the site is used and personalise ads on some blog pages? Everything works either way.{' '}
+                <button type="button" onClick={() => setOpen(true)} className="font-medium text-ink underline underline-offset-4">
+                  Choose
+                </button>
+              </p>
+              <div className="flex shrink-0 flex-col gap-1.5 sm:flex-row sm:gap-2">
+                <button type="button" onClick={() => done('declined', 'declined')} className={btn}>
+                  Decline
+                </button>
+                <button type="button" onClick={() => done('granted', 'granted')} className={btn}>
+                  Allow all
+                </button>
+              </div>
+            </div>
+          )}
         </motion.div>
       )}
     </AnimatePresence>
+  );
+}
+
+/** Link that reopens the banner, for the cookie notice. */
+export function ChangeCookieChoices() {
+  return (
+    <button type="button" onClick={reopenConsent} className="font-medium text-signal underline underline-offset-4">
+      Change cookie choices
+    </button>
   );
 }
 
