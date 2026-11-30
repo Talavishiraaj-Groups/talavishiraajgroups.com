@@ -7,6 +7,7 @@ import { SubscribeBox } from '@/components/SubscribeBox';
 import { Reveal } from '@/components/motion';
 import { CtaBand } from '@/components/ui';
 import { formatDate, getPosts } from '@/lib/blog';
+import { coverSpec } from '@/lib/cover';
 import { withLegacySeo } from '@/lib/seo';
 import { blogIndexLanguages } from '@/components/LocalBlog';
 
@@ -34,8 +35,9 @@ export default function BlogPage() {
 
         {feat && (
           <Link href={`/blog/${feat.slug}`} className="group grid overflow-hidden rounded-[28px] border border-line bg-white transition-shadow duration-500 hover:shadow-2xl lg:grid-cols-12">
-            <div className="overflow-hidden lg:col-span-7">
-              <BlogCover post={feat} className="transition-transform duration-700 group-hover:scale-[1.02]" />
+            {/* The space around the cover takes the cover's own background colour, so no white strip shows when the text side is taller, and nothing is cropped. */}
+            <div className="flex items-center overflow-hidden lg:col-span-7" style={{ background: coverSpec(feat).palette.bg }}>
+              <BlogCover post={feat} className="w-full transition-transform duration-700 group-hover:scale-[1.02]" />
             </div>
             <div className="flex flex-col justify-between gap-8 p-8 md:p-10 lg:col-span-5">
               <div>
