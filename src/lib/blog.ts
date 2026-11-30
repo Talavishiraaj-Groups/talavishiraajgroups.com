@@ -13,11 +13,17 @@ marked.use({
 });
 
 /**
- * Blog posts are Markdown files in content/blog. Files starting with "_" are ignored.
+ * Blog posts are Markdown files in content/blog (English) and content/blog-de (German). Files starting with "_" are ignored.
+ * A German post that is a local version of an English one names it in `translationOf`, which links the two for search engines (hreflang).
  * See BLOG_WRITING_GUIDE.md for the frontmatter fields and the writing rules.
  */
+export type Lang = 'en' | 'de';
+
 export type Post = {
   slug: string;
+  lang: Lang;
+  /** For a German post: the English slug it is a local version of, if any. */
+  translationOf?: string;
   title: string;
   description: string;
   date: string;
@@ -36,11 +42,12 @@ export type Post = {
   readTime: string;
 };
 
-const DIR = path.join(process.cwd(), 'content', 'blog');
-const slugify = (s: string) => s.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-z#0-9]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+const DIRS: Record<Lang, string> = { en: path.join(process.cwd(), 'content', 'blog'), de: path.join(process.cwd(), 'content', 'blog-de') };
+const slugify = (s: string) =>
+  s.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-z#0-9]+;/g, '').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
-function load(file: string): Post {
-  const raw = fs.readFileSync(path.join(DIR, file), 'utf8');
+function load(file: string, lang: Lang): Post {
+  const raw = fs.readFileSync(path.join(DIRS[lang], file), 'utf8');
   const { data, content } = matter(raw);
   const toc: Post['toc'] = [];
   let html = marked.parse(content, { async: false, gfm: true }) as string;
@@ -56,6 +63,8 @@ function load(file: string): Post {
   const updated = data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : data.updated ? String(data.updated) : undefined;
   return {
     slug: file.replace(/\.md$/, ''),
+    lang,
+    translationOf: data.translationOf ? String(data.translationOf) : undefined,
     title: String(data.title),
     description: String(data.description),
     date,
@@ -71,27 +80,33 @@ function load(file: string): Post {
     markdown: content.trim(),
     toc,
     words,
-    readTime: `${Math.max(3, Math.round(words / 220))} min read`,
+    readTime: lang === 'de' ? `${Math.max(3, Math.round(words / 200))} Min. Lesezeit` : `${Math.max(3, Math.round(words / 220))} min read`,
   };
 }
 
-let cache: Post[] | null = null;
-export function getPosts(): Post[] {
-  if (cache && process.env.NODE_ENV === 'production') return cache;
-  if (!fs.existsSync(DIR)) return [];
+const cache: Partial<Record<Lang, Post[]>> = {};
+export function getPosts(lang: Lang = 'en'): Post[] {
+  const hit = cache[lang];
+  if (hit && process.env.NODE_ENV === 'production') return hit;
+  if (!fs.existsSync(DIRS[lang])) return [];
   const today = new Date().toISOString().slice(0, 10);
-  cache = fs
-    .readdirSync(DIR)
+  const posts = fs
+    .readdirSync(DIRS[lang])
     .filter((f) => f.endsWith('.md') && !f.startsWith('_'))
-    .map(load)
+    .map((f) => load(f, lang))
     .filter((p) => p.date <= today)
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title)));
-  return cache;
+  cache[lang] = posts;
+  return posts;
 }
 
-export const getPost = (slug: string) => getPosts().find((p) => p.slug === slug);
+export const getPost = (slug: string, lang: Lang = 'en') => getPosts(lang).find((p) => p.slug === slug);
 
-export const formatDate = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+/** The German version of an English post, if one exists. */
+export const germanVersionOf = (enSlug: string) => getPosts('de').find((p) => p.translationOf === enSlug);
+
+export const formatDate = (d: string, lang: Lang = 'en') =>
+  new Date(d + 'T00:00:00Z').toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 const BASE = 'https://www.talavishiraajgroups.com';
 

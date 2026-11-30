@@ -9,7 +9,7 @@ import { CtaBand } from '@/components/ui';
 import { AskAuthor } from '@/components/AskAuthor';
 import { ReadNudge } from '@/components/ReadNudge';
 import { SubscribeBox } from '@/components/SubscribeBox';
-import { formatDate, getPost, getPosts } from '@/lib/blog';
+import { formatDate, germanVersionOf, getPost, getPosts } from '@/lib/blog';
 import { withLegacySeo } from '@/lib/seo';
 
 const BASE = 'https://www.talavishiraajgroups.com';
@@ -22,11 +22,17 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getPost((await params).slug);
   if (!p) return {};
+  const de = germanVersionOf(p.slug);
   return withLegacySeo(`/blog/${p.slug}`, {
     // Search results cut titles at about 60 characters; drop the brand suffix when it would push past that.
     title: `${p.title} | Talavishiraaj Groups`.length > 60 ? { absolute: p.title } : p.title,
     description: p.description,
-    alternates: { canonical: `/blog/${p.slug}`, types: { 'text/markdown': `/blog/${p.slug}.md` } },
+    alternates: {
+      canonical: `/blog/${p.slug}`,
+      types: { 'text/markdown': `/blog/${p.slug}.md` },
+      // When a German version exists, tell search engines which one to show in which language.
+      ...(de ? { languages: { en: `/blog/${p.slug}`, de: `/de/blog/${de.slug}`, 'x-default': `/blog/${p.slug}` } } : {}),
+    },
     authors: [{ name: p.author }],
     keywords: p.keyword ? [p.keyword, ...p.tags] : p.tags,
     openGraph: { type: 'article', publishedTime: p.date, modifiedTime: p.updated || p.date, tags: p.tags, images: [{ url: `${BASE}/blog/${p.slug}/opengraph-image`, width: 1200, height: 630, alt: p.title }] },
@@ -78,6 +84,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   if (!p) notFound();
   const url = `${BASE}/blog/${p.slug}`;
   const closer = closerFor(p.html);
+  const de = germanVersionOf(p.slug);
   const all = getPosts();
   const related = all
     .filter((x) => x.slug !== p.slug)
@@ -143,6 +150,11 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               <time dateTime={p.date}>{formatDate(p.date)}</time>
               {p.updated && <span>Updated {formatDate(p.updated)}</span>}
               <span>{p.readTime}</span>
+              {de && (
+                <Link href={`/de/blog/${de.slug}`} hrefLang="de" lang="de" className="text-signal hover:underline">
+                  Auf Deutsch lesen
+                </Link>
+              )}
             </div>
             {p.answer && (
               <div className="mt-8 max-w-3xl rounded-3xl border border-line bg-white p-6 md:mt-10 md:p-8">

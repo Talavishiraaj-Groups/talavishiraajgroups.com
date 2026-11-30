@@ -1,13 +1,21 @@
 // Quality gate for blog posts. Usage: node scripts/blog-check.mjs [file ...]
-// With no arguments it checks every post in content/blog. Exits 1 on any error.
+// With no arguments it checks every post in content/blog and content/blog-de (German). Exits 1 on any error.
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 
-const DIR = 'content/blog';
+const DIRS = ['content/blog', 'content/blog-de'];
 const files = process.argv.slice(2).length
   ? process.argv.slice(2)
-  : fs.readdirSync(DIR).filter((f) => f.endsWith('.md') && !f.startsWith('_')).map((f) => path.join(DIR, f));
+  : DIRS.filter((d) => fs.existsSync(d)).flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.md') && !f.startsWith('_')).map((f) => path.join(d, f)));
+
+// German posts: the phrases that make German copy read as machine written or as empty marketing.
+const BANNED_DE = [
+  'in der heutigen', 'heutzutage', 'schnelllebig', 'sich ständig wandelnd', 'nahtlos', 'bahnbrechend', 'revolutionär', 'revolutionieren', 'gamechanger', 'game changer',
+  'synergie', 'ganzheitlich', 'zusammenfassend', 'abschließend lässt sich', 'es ist wichtig zu beachten', 'es sei darauf hingewiesen', 'tauchen wir ein', 'werfen wir einen blick',
+  'in diesem artikel', 'in diesem beitrag erfahren sie', 'die zukunft sieht', 'nur die zeit wird', 'auf dem nächsten level', 'next level', 'mehrwert schaffen', 'zielführend',
+  'state of the art', 'best practice', 'leverage', 'potenziale heben', 'spielt eine entscheidende rolle', 'von entscheidender bedeutung', 'darüber hinaus', 'des weiteren', 'ferner',
+];
 
 // Words and phrases that read as machine written (from blader/humanizer and Wikipedia's "Signs of AI writing").
 const BANNED = [
@@ -26,14 +34,14 @@ const BANNED = [
   'stakeholder alignment', 'thought leadership', 'circle back', 'deep learning journey', 'digital transformation journey', 'ecosystem play',
 ];
 // Acronyms most readers know. Anything else must be spelled out the first time it is used.
-const KNOWN = new Set(['AI', 'IT', 'HR', 'US', 'UK', 'EU', 'UAE', 'CEO', 'CTO', 'COO', 'CFO', 'CRM', 'ERP', 'API', 'APIs', 'SaaS', 'FAQ', 'PDF', 'IBM', 'GPU', 'GPUs', 'CPU', 'USD', 'INR', 'SEO', 'ROI', 'KPI', 'OK', 'Q1', 'Q2', 'Q3', 'Q4', 'B2B', 'SMB', 'SMBs', 'AWS', 'GPT', 'LLM', 'LLMs', 'TV', 'PC', 'URL', 'ID', 'MVP', 'NASA', 'SAP']);
+const KNOWN = new Set(['KI', 'BGB', 'DSGVO', 'GmbH', 'AG', 'ProdHaftG', 'EUR', 'AI', 'IT', 'HR', 'US', 'UK', 'EU', 'UAE', 'CEO', 'CTO', 'COO', 'CFO', 'CRM', 'ERP', 'API', 'APIs', 'SaaS', 'FAQ', 'PDF', 'IBM', 'GPU', 'GPUs', 'CPU', 'USD', 'INR', 'SEO', 'ROI', 'KPI', 'OK', 'Q1', 'Q2', 'Q3', 'Q4', 'B2B', 'SMB', 'SMBs', 'AWS', 'GPT', 'LLM', 'LLMs', 'TV', 'PC', 'URL', 'ID', 'MVP', 'NASA', 'SAP']);
 const syllables = (w) => {
   w = w.toLowerCase().replace(/[^a-z]/g, '');
   if (w.length <= 3) return 1;
   w = w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, '').replace(/^y/, '');
   return Math.max(1, (w.match(/[aeiouy]{1,2}/g) || []).length);
 };
-const INTERNAL = /\]\(\/(services|insights|what-it-costs|build-vs-buy|in-house-vs-agency|products|case-studies|sectors|resources|blog|contact|book)[^)]*\)/g;
+const INTERNAL = /\]\(\/(de\/blog|services|insights|what-it-costs|build-vs-buy|in-house-vs-agency|products|case-studies|sectors|resources|blog|contact|book)[^)]*\)/g;
 
 let failed = 0;
 const slugs = new Set();
@@ -51,13 +59,15 @@ for (const file of files) {
   }
   const { data, content } = parsed;
   const slug = path.basename(file, '.md');
+  const de = file.replace(/\\/g, '/').includes('blog-de/');
   const all = raw.replace(/^---[\s\S]*?---/, '') + '\n' + [data.title, data.description, data.answer, ...(data.faq || []).flatMap((f) => [f.q, f.a])].join('\n');
   const lower = all.toLowerCase();
   const words = content.replace(/```[\s\S]*?```/g, '').split(/\s+/).filter(Boolean).length;
 
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 70) errors.push('file name must be a short lowercase-hyphen slug (max 70 chars)');
-  if (slugs.has(slug)) errors.push('duplicate slug');
-  slugs.add(slug);
+  if (slugs.has((de ? 'de:' : '') + slug)) errors.push('duplicate slug');
+  slugs.add((de ? 'de:' : '') + slug);
+  if (de && data.translationOf && !fs.existsSync(path.join('content/blog', `${data.translationOf}.md`))) errors.push(`translationOf names an English post that does not exist: ${data.translationOf}`);
   for (const k of ['title', 'description', 'date', 'tags', 'answer', 'faq', 'sources']) if (!data[k]) errors.push(`missing frontmatter: ${k}`);
   if (data.updated && !/^\d{4}-\d{2}-\d{2}$/.test(data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : String(data.updated))) errors.push('updated must be YYYY-MM-DD');
   const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date || '');
@@ -69,19 +79,20 @@ for (const file of files) {
   if (!Array.isArray(data.tags) || data.tags.length < 2 || data.tags.length > 5) errors.push('tags: 2 to 5');
   else if (String(data.tags[0]).length > 22) errors.push('first tag is printed on the cover; keep it to 22 characters');
   // Target search phrase: must appear where search engines weigh it most.
-  const STOP = new Set(['the', 'and', 'for', 'with', 'how', 'what', 'why', 'when', 'are', 'you', 'your', 'from', 'into', 'does', 'that', 'this', 'than', 'vs', 'or', 'a', 'an', 'to', 'of', 'in', 'is', 'on']);
+  const STOP = new Set(['der', 'die', 'das', 'und', 'für', 'mit', 'von', 'bei', 'ein', 'eine', 'den', 'dem', 'des', 'wie', 'was', 'ist', 'auf', 'zu', 'ab', 'im', 'the', 'and', 'for', 'with', 'how', 'what', 'why', 'when', 'are', 'you', 'your', 'from', 'into', 'does', 'that', 'this', 'than', 'vs', 'or', 'a', 'an', 'to', 'of', 'in', 'is', 'on']);
   const kw = String(data.keyword || '').toLowerCase().trim();
   if (!kw) errors.push('missing frontmatter: keyword (the one search phrase this post targets)');
   else {
     const n = kw.split(/\s+/).length;
     if (n < 2 || n > 8) errors.push(`keyword should be 2 to 8 words, got ${n}`);
-    const words = kw.split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
+    const words = kw.split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2 && !STOP.has(w));
     const has = (s) => words.every((w) => String(s || '').toLowerCase().includes(w.replace(/s$/, '')));
     if (!has(data.title)) errors.push(`title must contain the keyword words: ${words.join(', ')}`);
     if (!has(data.description)) errors.push(`description must contain the keyword words: ${words.join(', ')}`);
     if (!has(content.split(/\s+/).slice(0, 120).join(' '))) errors.push('the keyword words must appear in the first 120 words of the body');
     if (!(content.match(/^##+ .+$/gm) || []).some((h) => words.filter((w) => h.toLowerCase().includes(w.replace(/s$/, ''))).length >= Math.min(2, words.length))) warn.push('no heading mentions the keyword; consider phrasing one H2 around it');
-    if (!words.some((w) => slug.includes(w.replace(/s$/, '')))) warn.push('the slug does not contain the keyword');
+    const ascii = (w) => w.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
+    if (!words.some((w) => slug.includes(ascii(w).replace(/s$/, '')))) warn.push('the slug does not contain the keyword');
   }
   if (data.cover) {
     const motifs = ['network', 'bars', 'shield', 'layers', 'wave', 'flow', 'grid', 'chip', 'orbit'];
@@ -104,12 +115,12 @@ for (const file of files) {
   if ((content.match(/\*\*/g) || []).length > 8) errors.push('too much bold; use it for at most four phrases');
   if ((all.match(/!/g) || []).length > 1) errors.push('exclamation marks; keep at most one');
   if (/[\u{1F300}-\u{1FAFF}]/u.test(all)) errors.push('emoji found');
-  for (const b of BANNED) {
+  for (const b of de ? BANNED_DE : BANNED) {
     const re = new RegExp(`(^|[^a-z])${b.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z]|$)`, 'i');
     if (re.test(lower)) errors.push(`banned phrase: "${b}"`);
   }
   const notBut = (all.match(/\b(isn't|is not|not just|not only)\b[^.]{0,80}\b(but|it's|it is)\b/gi) || []).length;
-  if (notBut > 1) errors.push(`${notBut} "not X but Y" contrasts; keep at most one`);
+  if (!de && notBut > 1) errors.push(`${notBut} "not X but Y" contrasts; keep at most one`);
   // Visuals: every post needs at least one table, chart, stats or steps block, and visual blocks must be valid JSON.
   const blocks = [...content.matchAll(/```(chart|stats|steps)\n([\s\S]*?)```/g)];
   for (const [, kind, json] of blocks) {
@@ -130,12 +141,16 @@ for (const file of files) {
   const sw = proseSentences.map((s) => s.split(/\s+/).length);
   const avg = sw.reduce((a, b) => a + b, 0) / (sw.length || 1);
   const veryLong = sw.filter((n) => n > 38).length;
-  if (avg > 22) errors.push(`average sentence is ${avg.toFixed(1)} words; keep it under 22`);
+  // German packs more meaning into fewer, longer words, so its sentence limit is a little higher.
+  if (avg > (de ? 20 : 22)) errors.push(`average sentence is ${avg.toFixed(1)} words; keep it under ${de ? 20 : 22}`);
   if (veryLong > 2) errors.push(`${veryLong} sentences over 38 words; break them up`);
   const allWords = prose.split(/\s+/).filter((w) => /[a-z]/i.test(w));
   const syl = allWords.reduce((a, w) => a + syllables(w), 0);
   const ease = 206.835 - 1.015 * (allWords.length / (proseSentences.length || 1)) - 84.6 * (syl / (allWords.length || 1));
-  if (ease < 35) errors.push(`reading ease ${ease.toFixed(0)} is too hard (aim for 50+); use shorter words and sentences`);
+  // The reading ease formula is built for English; German posts rely on the sentence limits instead.
+  if (de) {
+    /* no English reading ease score for German */
+  } else if (ease < 35) errors.push(`reading ease ${ease.toFixed(0)} is too hard (aim for 50+); use shorter words and sentences`);
   else if (ease < 50) warn.push(`reading ease ${ease.toFixed(0)}; aim for 50 or more`);
   const seen = new Set();
   for (const m of prose.matchAll(/\b([A-Z][A-Z0-9]{1,5}s?)\b/g)) {

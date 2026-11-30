@@ -24,6 +24,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE + '/blog', lastModified: posts[0] ? new Date(posts[0].date) : now, changeFrequency: 'daily', priority: 0.8 },
     ...posts.map((p) => ({ url: `${BASE}/blog/${p.slug}`, lastModified: new Date(p.updated || p.date), changeFrequency: 'monthly' as const, priority: 0.7 })),
   ];
+  // German posts, paired with their English version when they are a local version of one.
+  const de = getPosts('de');
+  if (de.length) {
+    blog.push({ url: BASE + '/de/blog', lastModified: new Date(de[0].date), changeFrequency: 'weekly', priority: 0.6, alternates: { languages: { en: BASE + '/blog', de: BASE + '/de/blog' } } });
+    for (const p of de)
+      blog.push({
+        url: `${BASE}/de/blog/${p.slug}`,
+        lastModified: new Date(p.updated || p.date),
+        changeFrequency: 'monthly',
+        priority: 0.6,
+        ...(p.translationOf ? { alternates: { languages: { en: `${BASE}/blog/${p.translationOf}`, de: `${BASE}/de/blog/${p.slug}` } } } : {}),
+      });
+  }
   const pages: MetadataRoute.Sitemap = urls.map((u) => ({
     url: BASE + u,
     lastModified: now,

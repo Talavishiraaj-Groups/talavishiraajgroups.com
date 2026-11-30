@@ -99,7 +99,7 @@ California has written the same rule into law. According to [Montague Law](https
 
 ## Who pays in six situations readers ask about
 
-Readers arrive with specific cases. Here is our reading of each, with its source. It is not legal advice.
+Here is our reading of each case readers ask about, with its source. It is not legal advice.
 
 ### Who is liable when an AI agent makes an unauthorized purchase?
 
@@ -131,7 +131,7 @@ What it controls, and little else unless your contract says more. Veronica Glick
 
 In practice that means your instructions and settings are the evidence. When an agent overspends and your setup allowed it, the vendor will point at your setup. Glick also warned that large companies may have little room to negotiate with the major AI providers, so she suggests putting effort into the riskiest uses and pushing for better terms at renewal.
 
-The EU is moving faster. The European Commission says its [new Product Liability Directive](https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en) covers software, including AI systems, and applies to products placed on the market after 8 December 2026. A manufacturer can be liable for defects that appear later through updates or machine learning. Any company selling an AI product into the EU now carries that exposure too.
+The EU is moving faster. The European Commission says its [new Product Liability Directive](https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en) covers software, including AI systems, and applies to products placed on the market after 8 December 2026. A manufacturer can be liable for defects that appear later through updates or machine learning. Any company selling an AI product into the EU now carries that exposure too. German readers: see our [German post on the new law](/de/blog/produkthaftung-ki-software).
 
 ## How do you limit AI agent liability before an agent touches money?
 

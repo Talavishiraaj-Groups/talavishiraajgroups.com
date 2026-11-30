@@ -51,7 +51,36 @@ Research on firms whose blogs actually win clients (River Pools, Yalantis, Codin
 | Monday, Wednesday, Friday | **Buyer** | Answers a question someone asks right before they hire: what it costs, which option to pick, how to choose a vendor, how long it takes. These are the posts that bring enquiries. |
 | Tuesday and Thursday | **Trending** | Catches a story while it is new, earns links and AI assistant citations, and shows the firm is current. |
 | Sunday | **Signature** | The week's flagship: a deep teardown or cost model with numbers nobody else has published, built from public sources we open and our own calculation. It earns links, gets shared and is the piece Dhiraj pitches to trade outlets. Every trending post that week links to it. |
-| Saturday | **Evergreen** | Answers a question people search for every month a step earlier in the journey (how something works for a business, common mistakes, what good looks like). Builds authority and feeds readers toward the buyer posts. |
+| Saturday | **Evergreen** (German post on the 2nd, 4th and 5th Saturday, see below) | Answers a question people search for every month a step earlier in the journey (how something works for a business, common mistakes, what good looks like). Builds authority and feeds readers toward the buyer posts. |
+
+## The month at a glance
+
+The weekly rhythm above repeats every week. On top of it, each month carries a few fixed pieces, so the work is the same every month and nobody has to plan it from scratch:
+
+| When | What | Who does it |
+| --- | --- | --- |
+| Every Sunday | Signature post, rotating by week of the month: week 1 (day 1 to 7) a teardown of a recent public failure from its official reports; week 2 (day 8 to 14) a full cost model for a Buyer backlog item; week 3 (day 15 to 21) a benchmark or research piece built from public data; week 4 and 5 whichever of the three the weekly review's Signature ideas rate strongest | Daily routine |
+| 2nd and 4th Saturday (day 8 to 14 and 22 to 28), and the 5th Saturday (day 29 to 31) when the month has one | German post instead of the evergreen post (see "Local-language posts") | Daily routine |
+| Every week | One new business calculator under /tools | Owner's assistant at comeback |
+| Once a month | One cost calculator under /resources that leads to an enquiry | Owner's assistant at comeback |
+| Once a month | One trade outlet pitch built from the month's best signature post, sent only by Dhiraj | Drafted on request; Dhiraj sends |
+| Every Monday | Weekly review: rankings by market (now including German posts in Germany, Austria and Switzerland), backlogs, one post improved | Weekly routine |
+
+## Local-language posts
+
+We publish in other languages only where our English pages already show demand and the market is on our list. Search Console decides, not taste. On 30 November 2026 the language groups with the most impressions on our English pages were German (Germany, Switzerland, Austria: 65), Arabic speaking countries (Egypt, Saudi Arabia, Morocco: about 95, with the UAE searching mostly in English) and French (France, Belgium, Switzerland, Morocco: about 70). Spanish (about 25), Italian and Portuguese were too small, and Dutch and Nordic readers search in English, so our English pages already serve them.
+
+Order: German now (live from 30 November 2026). Arabic is added only after German's 60 day check on 29 January 2027 shows German speaking impressions growing; Arabic needs right to left layout work first. French after that, by the same test. Each language is judged at 60 days on impressions and clicks from its countries; a language that shows nothing is stopped.
+
+How a German post is written:
+
+1. Pick the source. Prefer a local version of an English post that already earns impressions or enquiries (`_search-console.md`, `_performance.md`). Or, when a German or EU rule, court decision or market fact makes a timely German angle, write that instead (the first post covered the new Produkthaftungsgesetz in force from 9 December 2026). Never translate word for word.
+2. Write it for a German buyer: formal "Sie", short sentences (the checker allows an average of 20 words), euros, German and EU rules, German sources first (Bundesgesetzblatt, ministries, Destatis, Bitkom, IHK, German trade press), and the German search phrase as people actually type it.
+3. Same rules as English: answer first, sourced facts only, at least one table or visual, FAQ, at least two internal links (service pages and `/contact` are fine; link the English twin if there is one), Dhiraj T H as author, no client names, no dashes.
+4. Say once near the end that "Unsere Gespräche führen wir auf Englisch". The German page template says it too.
+5. File: `content/blog-de/<ascii-slug>.md` (ä to ae, ö to oe, ü to ue, ß to ss). Set `translationOf: <english-slug>` only when it is a true local version of that English post; this pairs the two for search engines. A German-only topic has no `translationOf`.
+6. Check with `npm run blog:check -- content/blog-de/<slug>.md`. It applies German banned phrases instead of the English list and skips the English reading ease score.
+7. It goes live at `/de/blog/<slug>`; ping IndexNow with that path.
 
 ### What each post is for, and how it is judged
 

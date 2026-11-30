@@ -12,7 +12,7 @@ import { withLegacySeo } from '@/lib/seo';
 export const metadata: Metadata = withLegacySeo('/blog', {
   title: 'Blog',
   description: 'Plain reading on what is changing in AI and what it means for teams deciding what to build, buy or automate.',
-  alternates: { canonical: '/blog', types: { 'application/rss+xml': '/blog/rss.xml' } },
+  alternates: { canonical: '/blog', types: { 'application/rss+xml': '/blog/rss.xml' }, languages: { en: '/blog', de: '/de/blog', 'x-default': '/blog' } },
 });
 
 export default function BlogPage() {
@@ -91,6 +91,12 @@ export default function BlogPage() {
         <div className="mt-20">
           <SubscribeBox where="/blog" />
         </div>
+        <p className="mt-10 text-[15px] text-muted">
+          For readers in Germany, Austria and Switzerland:{' '}
+          <Link href="/de/blog" hrefLang="de" lang="de" className="text-signal">
+            Beiträge auf Deutsch
+          </Link>
+        </p>
       </section>
       <CtaBand title="Working out what AI should do in your business?" body="Describe the situation. We will tell you what we would build, what we would buy and what we would leave alone." />
     </>
