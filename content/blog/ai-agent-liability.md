@@ -1,8 +1,8 @@
 ---
 title: "AI agent liability: why your company pays, not the vendor"
-description: "AI agent liability, answered: the company that deploys the agent usually pays, not the vendor. What US banks, courts and state law say, and limits to set."
+description: "AI agent liability, answered: who pays for agent purchases, trades, wrong fees and payments, per banks, PayPal, exchanges and US law. Plus insurance."
 date: 2026-11-19
-updated: 2026-11-29
+updated: 2026-11-30
 author: Dhiraj T H
 keyword: ai agent liability
 tags: [Risk, AI agents, Payments]
@@ -17,6 +17,8 @@ faq:
     a: "If you gave the agent your login, most likely you do. Citi's updated terms make customers responsible for activity through third party agents, even if the tool is hacked. Regulation E, which caps consumer losses on unauthorized transfers, does not count transfers by someone you gave your access device to as unauthorized."
   - q: "Could an AI agent itself be held liable, even criminally?"
     a: "No. An AI agent has no legal identity of its own that could absorb the blame, and no US court has held that an AI system is itself an agent. Courts and regulators reach the people and companies that built, deployed or supervised it, which is why the controls you set and can prove matter so much."
+  - q: "Can you insure against AI agent mistakes?"
+    a: "Yes. Armilla, a Lloyd's coverholder, sells standalone AI liability cover with limits up to $25 million to US and Canadian companies with at least $2 million in revenue, and Munich Re's aiSure pays when a model misses an agreed performance level. Expect the insurer to ask about your limits, approvals and logs."
   - q: "Can an AI vendor be held liable for a defective agent?"
     a: "In the EU, more often from 8 December 2026. The new Product Liability Directive covers software and AI systems and applies to products placed on the market after 8 December 2026. In the US it depends mostly on your contract, so negotiate liability caps, indemnities and audit rights before rollout."
 sources:
@@ -34,6 +36,22 @@ sources:
     url: "https://www.consumerfinance.gov/rules-policy/regulations/1005/2/"
   - title: "European Commission: Liability for defective products"
     url: "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en"
+  - title: "CFPB: Chatbots in consumer finance"
+    url: "https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/"
+  - title: "CFPB: Regulation Z, 1026.12 Special credit card provisions"
+    url: "https://www.consumerfinance.gov/rules-policy/regulations/1026/12/"
+  - title: "OKX API Agreement"
+    url: "https://www.okx.com/en-us/help/okx-api-agreement"
+  - title: "Cornell LII: UCC 4A-202 Authorized and verified payment orders"
+    url: "https://www.law.cornell.edu/ucc/4A/4A-202"
+  - title: "ARC: What card issuers, lenders, wallets and Visa say about AI agents"
+    url: "https://www.arcreport.ai/agent-payment-rules"
+  - title: "USAA: How we protect each other and your finances in an AI world"
+    url: "https://usaa-newsroom.prgloo.com/blog/how-we-protect-each-other-and-your-finances-in-an-ai-world"
+  - title: "Tech Times: PayPal excludes AI agent virtual card payments from Seller Protection"
+    url: "https://www.techtimes.com/articles/331383/20261123/paypal-excludes-ai-agent-virtual-card-payments-seller-protection-before-black-friday.htm"
+  - title: "Armilla AI: AI liability insurance"
+    url: "https://www.armilla.ai/ai-insurance"
   - title: "Montague Law: AI agent law, authority and liability"
     url: "https://montague.law/ai-agent-law/"
   - title: "Mayflower Specialty: Agentic AI liability explained"
@@ -79,6 +97,34 @@ California has written the same rule into law. According to [Montague Law](https
 | Agent makes an unapproved payment inside your systems | Your company | Whether you set limits and approvals, and can prove it |
 | Defective AI product sold in the EU after 8 December 2026 | The manufacturer, under rules that now cover software and AI | The EU Product Liability Directive and national law |
 
+## Who pays in six situations readers ask about
+
+Readers arrive with specific cases. Here is our reading of each, with its source. It is not legal advice.
+
+### Who is liable when an AI agent makes an unauthorized purchase?
+
+Often you. Regulation Z caps a US cardholder's loss from unauthorized use at $50, but the [rule](https://www.consumerfinance.gov/rules-policy/regulations/1026/12/) only counts use by someone without "actual, implied, or apparent authority" for it. An agent you set up with your card will usually look authorized. ARC read the terms of 23 US card issuers, lenders and wallets in November and found [10 treat an agent's actions as the customer's](https://www.arcreport.ai/agent-payment-rules). A criminal hijacking the agent is a stronger dispute than your own agent choosing badly.
+
+### Who is liable if an AI assistant quotes customers the wrong fees?
+
+The lender or seller that deployed it. The CFPB's [report on chatbots in consumer finance](https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/) says chatbots "must comply with all applicable federal consumer financial laws," and firms "may be liable" when they do not. Air Canada lost the same argument in Moffatt. Feed the assistant from the fee schedule your disclosures use, and keep every answer it gives.
+
+### If an AI trading agent loses money, can you blame the exchange or the AI company?
+
+Usually neither. The [OKX API agreement](https://www.okx.com/en-us/help/okx-api-agreement) says an AI agent you configure is "deemed your authorized delegate," and that you answer for its actions "as if you had taken those actions manually" yourself. It also tells users to set their own pre-trade limits. The AI company answers only under its own terms, which rarely promise results. In the UAE, read your platform's terms and its regulator's rules (for virtual assets in Dubai, VARA); we found no UAE rule that moves this loss elsewhere.
+
+### What happens if a treasury AI agent sends the wrong payment?
+
+The company usually carries it. For US wire transfers, [UCC 4A-202](https://www.law.cornell.edu/ucc/4A/4A-202) makes a payment order "effective as the order of the customer, whether or not authorized," when the bank followed a commercially reasonable security procedure the customer agreed to. An agent holding valid credentials passes that procedure. A second person approving payments above a set amount is the control that counts.
+
+### What do PayPal, Navy Federal and USAA say?
+
+Navy Federal's November 2026 terms say a member who shares access is "deemed to expressly authorize that third party to transact," [ARC quotes them] as saying(https://www.arcreport.ai/agent-payment-rules). USAA's [20 November post](https://usaa-newsroom.prgloo.com/blog/how-we-protect-each-other-and-your-finances-in-an-ai-world) tells members never to share their login with "an AI assistant or agent" of any kind. PayPal moved risk to sellers: from 23 November some agent purchases are paid with a one time virtual card that is excluded from Seller Protection, [Tech Times reported](https://www.techtimes.com/articles/331383/20261123/paypal-excludes-ai-agent-virtual-card-payments-seller-protection-before-black-friday.htm).
+
+### Can you insure against AI agent mistakes?
+
+Yes. Armilla, a Lloyd's coverholder, sells [standalone AI liability cover](https://www.armilla.ai/ai-insurance) that names agent failures, with limits up to $25 million, to US and Canadian companies with at least $2 million in revenue. Munich Re's aiSure pays when a model misses an agreed performance level. Underwriters ask what limits, approvals and logs you run, so set those first.
+
 ## What does the AI vendor answer for?
 
 What it controls, and little else unless your contract says more. Veronica Glick, a partner at Mayer Brown, told [TechTarget](https://www.techtarget.com/news/ai-agents-execute-transactions-but-who-authorizes-them/874828/) that responsibility should follow control: vendors for the model, guardrails and tools, customers for their instructions, configuration and approvals.
@@ -103,7 +149,7 @@ Many of those agents had their own credentials, and audit trails often ended at 
 ["List every agent that can spend, pay, order or book, including ones staff connected on their own", "Remove shared logins: give each agent its own account, never an employee's or the bank password", "Set hard limits per agent: amount, recipients, systems, and block anything outside them", "Require a person to approve payments that are large or cannot be reversed", "Keep one record linking who delegated the task, the limits, the approval and the transaction", "Agree with each vendor who can stop the agent, how fast you get logs, and who covers a failed safeguard"]
 ```
 
-TechTarget's checklist for IT leaders asks five questions before an agent pays anything. Who delegated the task, what can the agent do, and when must a person approve? What evidence is kept, and who handles a mistake? An agent you cannot answer all five for should not have payment access yet. Our [AI production readiness checklist](/resources/ai-production-readiness-checklist) covers the same ground for agents more broadly.
+An agent you cannot answer for on each of those six points should not have payment access yet. Our [AI production readiness checklist](/resources/ai-production-readiness-checklist) covers the same ground more broadly.
 
 ## What should go in the vendor contract?
 
@@ -115,7 +161,7 @@ The terms that decide who pays after the deployer has paid. The Mayer Brown advi
 - Who covers losses when an agreed safeguard fails, and whether a payment cap applies.
 - Which records you get (instructions, configuration changes, approvals, transactions) and how fast.
 
-The same advisory recommends running a simulated incident with the vendor before launch: can you stop the agent, rebuild what happened, and answer a regulator? An hour spent on that is cheaper than learning it during a real dispute.
+Before launch, run a simulated incident with the vendor: can you stop the agent, rebuild what happened, and answer a regulator?
 
 ## What changes in the UK, UAE and EU?
 

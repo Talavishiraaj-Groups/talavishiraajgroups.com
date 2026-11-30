@@ -151,6 +151,23 @@ Every post targets one search phrase (`keyword` in the frontmatter) that a buyer
 
 Good post titles promise a specific answer: "What an AI chatbot costs a 50 person company in 2026", not "The future of AI chatbots".
 
+## When a post stalls or drops: risks and what to do
+
+Rankings move every week. Treat each pattern below as a known risk with a set response, so nobody guesses. The weekly review names the pattern in `Close to page one` or `Post goals`, and the improvement it makes follows the matching row.
+
+| What we see | Likely cause | What to do |
+| --- | --- | --- |
+| Position falls for the head keyword, but impressions keep rising | Google has filled the top 10 with a different kind of source (law firms, journals, official sites) for the short phrase, while it still shows our page for longer questions | Do not fight for the head term. Read the page's queries in `_search-console.md` under "Queries by page" and answer the four to six most frequent real questions as H3 questions, each with a direct first sentence and a named source. This is what we did for `ai-agent-liability` on 30 Nov 2026 |
+| Many impressions, click rate under 1% | The title does not promise a verdict, or an AI Overview already answers the short query | Rewrite the title and description to promise the specific answer or number the searcher wants, then wait 14 days before judging. Never change the same title twice inside 14 days, because each change restarts Google's test |
+| Ranks in the UK but not in the US | The US results reward US specifics | Add US figures, US rules and US examples where they are true and sourced. Do not add a US section padded with generic text |
+| New post not ranking after 7 days | Too early, or not indexed | Check indexing with a `site:` search, but trust Search Console's URL Inspection over `site:` (it lagged a week on 30 Nov 2026). Link to the post from two related posts. Judge rankings after 21 days, not before |
+| Trending post fades after a week | News phrases die | Expected. Leave it, link it from the next post on the same theme, and refresh only if the story returns |
+| Post loses ground to a newer competitor page | Fresher figures or a better table | Refresh the numbers from primary sources, set `updated:`, add the missing table or worked example. Never copy their structure line by line |
+| Thin or generic draft | No primary source, no worked example, no opinion | Do not publish it. A post needs at least one thing a reader cannot get from the first three results: our own model, a worked example, a primary document read in full, or a clear judgement with reasons |
+| Measurement tool fails (SerpApi rate limit, Exa off topic, Bing off topic) | Plan limits or a bad query | Run SerpApi searches in batches of about 10 with a short pause, put US and UK first so they are measured before any limit, and mark anything not measured as "not measured" rather than guessing. Search Console figures in `_search-console.md` outrank SerpApi checks when they disagree |
+
+What makes Google and AI assistants choose our page over a generic one, in order of weight: it answers the exact question in the first sentence under the heading, it names and links the primary document (a regulation, a contract, a price page, an official report), it adds something original (our cost model, a worked example, a judgement with reasons), and it reads like one experienced person wrote it. Use the real questions from Search Console as headings, in the searcher's own words, before inventing any.
+
 ## Shape of a post
 
 - **Angle**: what happened, whether it matters for the reader, and what we would do about it. Have an opinion. Say when the honest answer is "ignore this for now".

@@ -61,6 +61,31 @@ The United States grew from 541 to 914 impressions, the UK from 80 to 129 and th
 
 The GPT-6.2 post (1,662 impressions, 11 clicks) is still more than half of everything, with a click rate under 1%: its title and description should promise a direct verdict. The AI agent liability post keeps rising (261 to 434 impressions, 3 clicks) since its 23 November update. Careers pages now earn clicks too.
 
+## Queries by page
+
+Read 30 November 2026 from Search Console (last 28 days, data to 28 Nov). Use these real questions as H3 headings when improving the page.
+
+/blog/ai-agent-liability (464 impressions, 3 clicks, average position 8.6). Long questions rank far better than the head term:
+
+| Query | Impressions | Position |
+| --- | --- | --- |
+| who is liable if an ai assistant tells customers the wrong fees or charges for our loan products? | 15 | 6.0 |
+| ai agent liability | 15 | 22.3 |
+| should exchanges be liable for ai agent mistakes? | 8 | 6.0 |
+| who is liable when an ai agent makes an unauthorized purchase? | 7 | 2.7 |
+| who is responsible when an ai agent trades badly in the uae? | 7 | 8.4 |
+| what brand and liability risks do we face when a third-party ai agent talks to our customers, and which tools reduce them? | 6 | 4.2 |
+| what happens if a treasury ai agent makes a mistake | 6 | 17.8 |
+| agentic payment liability | 2 | 6.0 |
+| ai agent liability insurance | 2 | 19.5 |
+| follow ups: navy federal, paypal, usaa, other countries | 1 each | 4 to 16 |
+
+All of these were answered as H3 questions on 30 Nov 2026. Judge the result from 14 Dec.
+
+/blog/gpt-6-2-astra-vs-sol (1,740 impressions, 11 clicks, position 7): readers in 84 countries, mostly consumers comparing the two ChatGPT models; US position 15.1 (34 impressions). Title changed 29 Nov; do not change again before 13 Dec.
+
+/blog/hardware-prototype-cost (27 impressions, 1 click, position 9.9): queries "cost of prototype" and "cost of a prototype" at 20 to 21. Too little data; recheck after 13 Dec.
+
 ## Indexing
 
 Unchanged at the last reading (23 November): 52 pages indexed, 32 not. Google's indexing report had last refreshed on 16 November, so the posts from 21 November onward are not reflected yet. Bing: 35 URLs indexed on 22 November; 4 referring domains, unchanged on 25 November.
