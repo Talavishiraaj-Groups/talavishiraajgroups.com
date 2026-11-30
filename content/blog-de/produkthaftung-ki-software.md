@@ -1,9 +1,10 @@
 ---
-title: "Produkthaftung für KI und Software ab 9. Dezember 2026"
-description: "Produkthaftung für KI und Software: Ab 9. Dezember 2026 haften Hersteller auch für Code und KI-Systeme. Was das neue Gesetz regelt und was jetzt zu tun ist."
+title: "Produkthaftungsgesetz 2026: Was für KI und Software gilt"
+description: "Das neue Produkthaftungsgesetz 2026 gilt ab 9. Dezember auch für Software und KI. Wer haftet, welche Schäden zählen und was Hersteller jetzt tun sollten."
 date: 2026-11-30
+updated: 2026-11-30
 author: Dhiraj T H
-keyword: produkthaftung ki software
+keyword: produkthaftungsgesetz 2026 software
 tags: [Haftung, KI, Software]
 cover: { motif: shield, palette: sand }
 answer: "Ab dem 9. Dezember 2026 gilt in Deutschland ein neues Produkthaftungsgesetz. Software und KI-Systeme zählen dann ausdrücklich als Produkte. Wer sie entwickelt oder unter eigenem Namen anbietet, haftet ohne Verschulden für Schäden an Leben, Gesundheit, privaten Sachen und privaten Daten. Reine Vermögensschäden von Firmenkunden deckt das Gesetz nicht ab. Dafür bleiben Ihre Verträge entscheidend."
@@ -16,6 +17,8 @@ faq:
     a: "Nein. Das neue Gesetz enthält einen eigenen Paragrafen zur Unabdingbarkeit (§ 18). Gegenüber Geschädigten lässt sich die Haftung nicht wegverhandeln. Verträge regeln aber, wer intern am Ende zahlt, etwa zwischen Ihnen und dem Anbieter eines KI-Modells."
   - q: "Haftet der Anbieter des KI-Modells mit, wenn ich es in mein Produkt einbaue?"
     a: "Möglicherweise. Verursacht eine fehlerhafte Komponente den Fehler des Produkts, haften nach § 4 sowohl der Hersteller des Produkts als auch der Hersteller der Komponente. Als Komponente zählen auch verbundene digitale Dienste. Gegenüber dem Kunden stehen Sie aber in jedem Fall in der Pflicht."
+  - q: "Was ist aus der KI-Haftungsrichtlinie geworden?"
+    a: "Die EU-Kommission hat ihren Vorschlag zurückgezogen. Die Rücknahme wurde am 6. Oktober 2025 im Amtsblatt veröffentlicht. Eine eigene EU-Haftungsrichtlinie für KI gibt es also nicht. Für KI-Schäden gelten das neue Produkthaftungsgesetz, das Vertragsrecht und das allgemeine Deliktsrecht."
   - q: "Sind Open-Source-Bibliotheken betroffen?"
     a: "Freie und quelloffene Software, die außerhalb einer Geschäftstätigkeit entwickelt oder bereitgestellt wird, ist ausgenommen. Bauen Sie sie in ein kommerzielles Produkt ein, haften Sie als Hersteller dieses Produkts trotzdem für das Ganze."
 sources:
@@ -25,6 +28,8 @@ sources:
     url: "https://www.bmjv.de/SharedDocs/Gesetzgebungsverfahren/DE/2025_Produkthaftung.html"
   - title: "EUR-Lex: Richtlinie (EU) 2024/2853 über die Haftung für fehlerhafte Produkte"
     url: "https://eur-lex.europa.eu/eli/dir/2024/2853/oj?eliuri=eli%3Adir%3A2024%3A2853%3Aoj&locale=de"
+  - title: "EUR-Lex: Verfahren 2022/0303/COD, Richtlinie über KI-Haftung (zurückgezogen)"
+    url: "https://eur-lex.europa.eu/procedure/DE/2022_303"
   - title: "Bundestakt: Stand und Werdegang des Gesetzes"
     url: "https://www.bundestakt.de/gesetze/gesetz-zur-modernisierung-des-produkthaftungsrechts-329483"
   - title: "datenschutzticker.de: Bundestag reformiert Produkthaftung"
@@ -37,7 +42,7 @@ Die Produkthaftung für KI und Software ändert sich in wenigen Tagen grundlegen
 
 Wir lesen das Gesetz hier als Technikfirma, nicht als Kanzlei. Für Ihren Einzelfall brauchen Sie eine Rechtsberatung. Was sich für Entwicklung und Betrieb ändert, lässt sich aber klar sagen.
 
-## Was ändert sich an der Produkthaftung für Software am 9. Dezember?
+## Was ändert das Produkthaftungsgesetz 2026 für Software?
 
 Software wird ausdrücklich zum Produkt. Bisher galt das Gesetz für körperliche Dinge wie den Staubsauger oder das Auto. Nun nennt § 2 auch Software, mit Ausnahme von freier Open-Source-Software außerhalb einer Geschäftstätigkeit.
 
@@ -68,6 +73,10 @@ Hier liegt der Punkt, den viele Zusammenfassungen übergehen. § 1 nennt drei Ar
 Für B2B-Software heißt das: Der Umsatzausfall Ihres Firmenkunden fällt nicht unter dieses Gesetz. Auch kaputte Firmendaten nicht. Dafür bleiben Ihre Verträge und das allgemeine Vertragsrecht maßgeblich.
 
 Anders sieht es aus, sobald Ihre Software Menschen erreicht. Ein KI-Assistent in einer Gesundheits-App, eine Steuerung in einem Gerät, eine Anwendung für Verbraucher: Hier greift die verschuldensunabhängige Haftung voll.
+
+## Was ist aus der KI-Haftungsrichtlinie geworden?
+
+Viele suchen noch nach der KI-Haftungsrichtlinie. Sie kommt nicht. Die Kommission hatte die Rücknahme im Arbeitsprogramm 2025 angekündigt, und laut [EUR-Lex](https://eur-lex.europa.eu/procedure/DE/2022_303) wurde der Vorschlag am 6. Oktober 2025 zurückgezogen. Damit trägt das neue Produkthaftungsgesetz den größten Teil der Last. Für Schäden außerhalb seines Rahmens bleiben Vertrag und allgemeines Deliktsrecht.
 
 ## Warum Updates und Lernfähigkeit das Risiko verlängern
 

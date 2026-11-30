@@ -72,9 +72,35 @@ We publish in other languages only where our English pages already show demand a
 
 Order: German now (live from 30 November 2026). Arabic is added only after German's 60 day check on 29 January 2027 shows German speaking impressions growing; Arabic needs right to left layout work first. French after that, by the same test. Each language is judged at 60 days on impressions and clicks from its countries; a language that shows nothing is stopped.
 
+### German words and how people search
+
+From Google autocomplete for Germany on 30 November 2026 (the full list and the German backlog are in `content/blog/_german-keywords.md`). Use the words German buyers type, not translations of our English keywords.
+
+| Use | Not | Why |
+| --- | --- | --- |
+| KI, KI-System, KI-Agent, KI-Chatbot | AI (except in quoted names such as "AI Act" when needed once) | Searches are "ki im unternehmen", "ki agenten", "ki chatbot für unternehmen" |
+| KI-Verordnung | AI Act | "ki verordnung artikel 50", "ki verordnung schulungspflicht" |
+| Software entwickeln lassen, App entwickeln lassen | Softwareentwicklung beauftragen, Software outsourcen | The buyer phrase is "… entwickeln lassen", usually with "kosten" |
+| Individualsoftware versus Standardsoftware | Custom Software | "individualsoftware vs standardsoftware", "individualsoftware kosten" |
+| Kosten, was kostet, pro Monat, pro User, Tagessatz, Festpreis | Preisgestaltung, Investition (as the main word) | "chatbot kosten pro monat", "erp kosten pro user", "tagessatz entwickler" |
+| für Unternehmen, für den Mittelstand, für KMU, für kleine Unternehmen | for SMB, für Firmen | These audience words follow most buyer searches |
+| Einführung (ERP-Einführung, KI einführen), Phasen, Checkliste | Implementierung (as the headline word) | "erp einführung phasen", "erp einführung checkliste" |
+| Datenschutz, DSGVO, Betriebsrat, Schulung, Förderung, Abschreibung | (no English equivalent needed) | German buyers ask these before buying; answer them where they apply |
+| Make-or-Buy-Entscheidung | build vs buy | "make or buy entscheidung software" |
+| Produkthaftungsgesetz, Haftung | Liability | "produkthaftungsgesetz 2026", "ki haftung" |
+
+How the words are used:
+
+- Order varies ("kosten softwareentwicklung" and "softwareentwicklung kosten" are both common). Put the noun first in the title and use the other order once in the text.
+- German compounds are one word or hyphenated: KI-Chatbot, ERP-Einführung, Make-or-Buy-Entscheidung. A hyphen inside a word is correct German and is not the dash the house rules ban.
+- Money: "25.000 Euro" in running text, "25.000 €" in tables (full stop for thousands, comma for decimals, space before €). Dates: "9. Dezember 2026". Percent: "30 %".
+- Address the reader with "Sie". Short sentences; one idea per sentence. Prefer plain verbs ("einführen", "prüfen", "kosten") over noun chains ("die Durchführung der Einführung").
+- Avoid the German empty phrases the checker lists (nahtlos, ganzheitlich, Mehrwert schaffen, von entscheidender Bedeutung, darüber hinaus, in der heutigen Zeit and others).
+- Do not target phrases where autocomplete is led by "kostenlos": those searchers want free tools.
+
 How a German post is written:
 
-1. Pick the source. Prefer a local version of an English post that already earns impressions or enquiries (`_search-console.md`, `_performance.md`). Or, when a German or EU rule, court decision or market fact makes a timely German angle, write that instead (the first post covered the new Produkthaftungsgesetz in force from 9 December 2026). Never translate word for word.
+1. Pick the source from `content/blog/_german-keywords.md` and the weekly review's German ideas. Prefer a local version of an English post that already earns impressions or enquiries (`_search-console.md`, `_performance.md`). Or, when a German or EU rule, court decision or market fact makes a timely German angle, write that instead (the first post covered the new Produkthaftungsgesetz in force from 9 December 2026). Never translate word for word.
 2. Write it for a German buyer: formal "Sie", short sentences (the checker allows an average of 20 words), euros, German and EU rules, German sources first (Bundesgesetzblatt, ministries, Destatis, Bitkom, IHK, German trade press), and the German search phrase as people actually type it.
 3. Same rules as English: answer first, sourced facts only, at least one table or visual, FAQ, at least two internal links (service pages and `/contact` are fine; link the English twin if there is one), Dhiraj T H as author, no client names, no dashes.
 4. Say once near the end that "Unsere Gespräche führen wir auf Englisch". The German page template says it too.
