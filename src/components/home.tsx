@@ -8,7 +8,7 @@ import clsx from 'clsx';
 import { capabilities } from '@/content/capabilities';
 import { cases } from '@/content/cases';
 import { Convergence, CapVisual, PrismVisual } from './visuals';
-import { Marquee, Reveal, ScrollText, Stagger, StaggerItem, ease } from './motion';
+import { Reveal, ScrollText, Stagger, StaggerItem, ease } from './motion';
 import { Button, Eyebrow, SectionHead } from './ui';
 
 export function HomeHero() {
@@ -35,14 +35,21 @@ export function HomeHero() {
           <Convergence />
         </div>
       </div>
-      <div className="absolute inset-x-0 bottom-0 border-t border-line bg-paper/95 py-5">
-        <Marquee>
-          {['Software engineering', 'Data infrastructure', 'Applied AI', 'Embedded & hardware', 'Operating design', 'Growth systems', 'Delivery & handover', 'Applied research'].map((t) => (
-            <span key={t} className="flex items-center gap-8 px-8 text-[12px] text-ink/50">
-              {t} <span className="text-ink/20">/</span>
-            </span>
+      {/* Start here: most homepage visitors arrive with no referrer (LinkedIn, Wellfound, email) and left after one page, so the first screen offers concrete next pages instead of a decorative ticker. */}
+      <div className="absolute inset-x-0 bottom-0 border-t border-line bg-paper/95 py-4">
+        <div className="wrap flex gap-3 overflow-x-auto text-[14px] [scrollbar-width:none]">
+          <span className="shrink-0 self-center text-ink/50">Start here:</span>
+          {[
+            { href: '/tools', t: 'Free cost and business calculators' },
+            { href: '/what-it-costs', t: 'What a project costs' },
+            { href: '/case-studies', t: 'Work we have done' },
+            { href: '/blog', t: 'Latest from the blog' },
+          ].map((l) => (
+            <Link key={l.href} href={l.href} className="inline-flex shrink-0 items-center gap-1 rounded-full border border-line bg-white px-4 py-2 text-ink/80 transition-colors hover:border-signal/40 hover:text-signal">
+              {l.t} <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
           ))}
-        </Marquee>
+        </div>
       </div>
     </section>
   );
