@@ -7,23 +7,22 @@ import { formatDate, type Post } from '@/lib/blog';
 export const ogSize = { width: 1200, height: 630 };
 
 const read = (...p: string[]) => fs.readFileSync(path.join(process.cwd(), ...p));
-let assets: { semibold: Buffer; regular: Buffer; face: string } | null = null;
+let assets: { semibold: Buffer; regular: Buffer } | null = null;
 const load = () =>
   (assets ??= {
     semibold: read('src', 'assets', 'fonts', 'InterTight-600.ttf'),
     regular: read('src', 'assets', 'fonts', 'InterTight-400.ttf'),
-    face: `data:image/jpeg;base64,${read('public', 'dhiraj-th-founder.jpg').toString('base64')}`,
   });
 
-const BYLINE: Record<Post['lang'], string> = { en: 'Dhiraj T H, Founder', de: 'Dhiraj T H, Gründer', es: 'Dhiraj T H, fundador' };
+/** Writer's name only (owner's choice, 30 Nov 2026: no photo, no job title on the card). */
+const BYLINE: Record<Post['lang'], string> = { en: 'By Dhiraj T H', de: 'Von Dhiraj T H', es: 'Por Dhiraj T H' };
 
 /**
  * The image shown when a post is shared (LinkedIn, WhatsApp, X, Slack): the post's own generative cover,
- * with the title in bold on a paper panel, the author's face and name, the topic and the site address.
- * A real face and a clear source get more clicks in social feeds than an abstract graphic alone.
+ * with the title in bold on a paper panel, the writer's name, the date, the topic and the site address.
  */
 export function postShareImage(p: Post) {
-  const { semibold, regular, face } = load();
+  const { semibold, regular } = load();
   const { palette } = coverSpec(p);
   const dot = ['#F4F3EE', '#EAE8E1', '#DCE3FF'].includes(palette.bg) ? '#2B55FF' : palette.bg;
   const long = p.title.length > 58;
@@ -58,13 +57,9 @@ export function postShareImage(p: Post) {
           </div>
           <div style={{ display: 'flex', fontSize: long ? 48 : 56, lineHeight: 1.06, letterSpacing: -1.6, fontWeight: 600 }}>{p.title}</div>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={face} width={56} height={56} alt="" style={{ borderRadius: 999, border: '3px solid #FFFFFF' }} />
-              <div style={{ display: 'flex', flexDirection: 'column' }}>
-                <span style={{ fontSize: 21, fontWeight: 600 }}>{BYLINE[p.lang]}</span>
-                <span style={{ fontSize: 18, color: '#5C6068' }}>{formatDate(p.updated || p.date, p.lang)}</span>
-              </div>
+            <div style={{ display: 'flex', flexDirection: 'column' }}>
+              <span style={{ fontSize: 21, fontWeight: 600 }}>{BYLINE[p.lang]}</span>
+              <span style={{ fontSize: 18, color: '#5C6068' }}>{formatDate(p.updated || p.date, p.lang)}</span>
             </div>
             <span style={{ fontSize: 18, color: '#5C6068' }}>talavishiraajgroups.com</span>
           </div>
