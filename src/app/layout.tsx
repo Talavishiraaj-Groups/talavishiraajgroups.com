@@ -26,6 +26,8 @@ export const metadata: Metadata = {
     ...(process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : {}),
     ...(process.env.BING_SITE_VERIFICATION ? { other: { 'msvalidate.01': process.env.BING_SITE_VERIFICATION } } : {}),
   },
+  // Google AdSense site ownership check. Only this tag: no ad code loads for visitors until ads are approved and placed (see outreach/adsense-plan.md).
+  other: { 'google-adsense-account': 'ca-pub-2751772378675566' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
