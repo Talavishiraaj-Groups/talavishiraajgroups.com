@@ -68,6 +68,10 @@ The owner wants one new free calculator a month under `/resources/` (pattern: `s
 
 Owner update 29 Nov 2026: build one business calculator every week for the AdSense goal (break-even is live at /tools/break-even-calculator; next: SaaS metrics, contractor vs employee cost, hourly rate to salary, equipment loan and lease, cloud and AI usage cost, startup runway), under `/tools/` with `section={{ name: 'Tools', path: '/tools' }}` and listed on `/tools`; keep cost calculators monthly. If no calculator was added this week, add it to the sitemap, `/resources`, `seo-descriptions.json` and the guide's internal link list, check it on phone and desktop, publish and submit it to IndexNow. Live so far: AI integration cost (Nov 2026), software development cost (Nov 2026), ROI and payback (Nov 2026).
 
+### Language test (from 30 November 2026)
+
+German (2nd and 5th Saturday) and Spanish (3rd Saturday) run as tests; see "Local-language posts" in BLOG_WRITING_GUIDE.md. At each comeback, note in the report how many German and Spanish posts are live and their Search Console impressions from Germany, Austria and Switzerland, and from Spain, Mexico and Latin America (Performance, filter by page containing `/de/blog/` or `/es/blog/`). At the first comeback on or after 29 January 2027, make the call with the owner: a language whose countries show growing impressions keeps its Saturday; Spanish without growth hands its Saturday to Arabic (build right to left support first: `dir="rtl"` on the local template, an `ar` entry in `LOCAL_LANGS`, labels in `src/components/LocalBlog.tsx`, Arabic checker rules and keyword research from Google autocomplete for Saudi Arabia, the UAE and Egypt). French is the next candidate after that.
+
 ## 4. Fix what you safely can
 
 - A post that broke the build or does not load: fix the post, run `npm run blog:check`, build if needed (`NODE_OPTIONS=--max-old-space-size=3072 npm run build` with the preview server stopped), push with `git push origin HEAD:main`, and confirm it is live.
