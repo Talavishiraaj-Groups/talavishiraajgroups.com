@@ -25,7 +25,7 @@ const BYLINE: Record<Post['lang'], string> = { en: 'Dhiraj T H, Founder', de: 'D
 export function postShareImage(p: Post) {
   const { semibold, regular, face } = load();
   const { palette } = coverSpec(p);
-  const dot = palette.bg === '#F4F3EE' || palette.bg === '#EAE8E1' ? '#2B55FF' : palette.bg;
+  const dot = ['#F4F3EE', '#EAE8E1', '#DCE3FF'].includes(palette.bg) ? '#2B55FF' : palette.bg;
   const long = p.title.length > 58;
   return new ImageResponse(
     (
