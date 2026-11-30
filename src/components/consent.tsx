@@ -110,8 +110,10 @@ export function CookieConsent() {
   };
   const rows: { t: string; d: string; on: boolean; locked?: boolean; set?: () => void }[] = [
     { t: 'Necessary', d: 'Remembers this choice. Always on.', on: true, locked: true },
+    { t: 'Ads', d: 'Google ads on some blog posts and free tools keep the site free. Always on; without your yes below they are not personalised.', on: true, locked: true },
     { t: 'Analytics', d: 'Microsoft Clarity shows us how pages are read. Sets cookies.', on: analytics, set: () => setAnalytics((v) => !v) },
-    { t: 'Advertising', d: 'Personalised Google ads on some blog posts and free tools. Without it, any ads are not personalised.', on: ads, set: () => setAds((v) => !v) },
+    // Personalisation must stay a choice: UK, EU and Swiss law and Google's own AdSense policy require consent for it.
+    { t: 'Personalised ads', d: 'Lets Google tailor those ads to you using cookies.', on: ads, set: () => setAds((v) => !v) },
   ];
   return (
     <AnimatePresence>

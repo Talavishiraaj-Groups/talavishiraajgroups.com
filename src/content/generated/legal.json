@@ -288,7 +288,7 @@
    },
    {
     "t": "p",
-    "x": "Once Google approves the site, Google AdSense may show ads on trending and evergreen blog posts and on the free business calculators. Google may set cookies to serve and measure those ads; it personalises them only if you allow Advertising in our cookie banner, and visitors in the UK, the European Economic Area and Switzerland may see Google's own consent message there. Google's use of this data is described in its own privacy policy. We use no remarketing tags and no social network trackers, and we do not sell or share this information. Separately from any of the above, our hosting provider records ordinary request information as described in Section 2.2 for security and reliability, and our page view counting is cookieless."
+    "x": "Once Google approves the site, Google AdSense may show ads on trending and evergreen blog posts and on the free business calculators. Google may set cookies to serve and measure those ads; it personalises them only if you allow Personalised ads in our cookie banner, and visitors in the UK, the European Economic Area and Switzerland may see Google's own consent message there. Google's use of this data is described in its own privacy policy. We use no remarketing tags and no social network trackers, and we do not sell or share this information. Separately from any of the above, our hosting provider records ordinary request information as described in Section 2.2 for security and reliability, and our page view counting is cookieless."
    },
    {
     "t": "p",
@@ -1703,7 +1703,7 @@
    },
    {
     "t": "p",
-    "x": "Once Google approves the site, Google AdSense may show ads on trending and evergreen blog posts and on the free business calculators under /tools. Never on cost guides, service pages, the contact or booking pages. Unless you allow Advertising in the banner, those ads are not personalised, and Google is told so through its consent signals, which start as denied for every visitor. There are no remarketing tags and no social network trackers anywhere on the site. Until ads go live, no Google ad code loads at all."
+    "x": "Once Google approves the site, Google AdSense may show ads on trending and evergreen blog posts and on the free business calculators under /tools. Never on cost guides, service pages, the contact or booking pages. Unless you allow Personalised ads in the banner, those ads are not personalised, and Google is told so through its consent signals, which start as denied for every visitor. There are no remarketing tags and no social network trackers anywhere on the site. Until ads go live, no Google ad code loads at all."
    },
    {
     "t": "p",
@@ -1743,7 +1743,7 @@
    },
    {
     "t": "p",
-    "x": "Three. Microsoft Clarity measures how the site is used, and loads only if you allow Analytics; decline and no request reaches it, ever: the script is not inserted rather than inserted and idle. Google AdSense serves ads on the pages named above once ads are live; it uses cookies for personalised ads only if you allow Advertising, and visitors in the UK, the European Economic Area and Switzerland may also see Google's own consent message on those pages, as Google requires there. Cal.com provides the booking calendar, and loads only on the booking pages, because there you have asked to pick a time and the calendar is the service you came for. It never loads anywhere else."
+    "x": "Three. Microsoft Clarity measures how the site is used, and loads only if you allow Analytics; decline and no request reaches it, ever: the script is not inserted rather than inserted and idle. Google AdSense serves ads on the pages named above once ads are live; it uses cookies for personalised ads only if you allow Personalised ads, and visitors in the UK, the European Economic Area and Switzerland may also see Google's own consent message on those pages, as Google requires there. Cal.com provides the booking calendar, and loads only on the booking pages, because there you have asked to pick a time and the calendar is the service you came for. It never loads anywhere else."
    },
    {
     "t": "p",
@@ -1755,7 +1755,7 @@
    },
    {
     "t": "p",
-    "x": "Two things, which you can answer together or one by one under \"Choose\". Analytics: whether we may see which pages held your attention, how far you read and where you gave up, so the site can be made less annoying than it is. Advertising: whether the Google ads on some blog posts and tools may be personalised. Necessary storage, which only remembers your answer, is always on and cannot be switched off. Decline and neither loads in its personalised form. You can read every page, book a call, and the contact form reaches us just as well."
+    "x": "Two things, which you can answer together or one by one under \"Choose\". Analytics: whether we may see which pages held your attention, how far you read and where you gave up, so the site can be made less annoying than it is. Personalised ads: whether the Google ads on some blog posts and tools may be tailored to you. Two things are always on and cannot be switched off: necessary storage, which only remembers your answers, and the ads themselves, which keep the site free; without your yes they are not personalised. Decline and neither loads in its personalised form. You can read every page, book a call, and the contact form reaches us just as well."
    },
    {
     "t": "p",
