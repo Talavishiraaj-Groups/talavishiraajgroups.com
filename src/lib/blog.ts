@@ -125,11 +125,22 @@ const BASE = 'https://www.talavishiraajgroups.com';
 
 /** A post as clean Markdown for AI assistants and agents: answer first, then the article, FAQ and sources. */
 export function postMarkdown(p: Post) {
-  const plainVisuals = p.markdown.replace(/```(chart|stats|steps)\n([\s\S]*?)```/g, (_, kind: string, json: string) => {
+  const plainVisuals = p.markdown.replace(/```(chart|stats|steps|flow|compare|timeline)\n([\s\S]*?)```/g, (_, kind: string, json: string) => {
     try {
       const d = JSON.parse(json);
       if (kind === 'chart') return [d.title && `${d.title}:`, ...(d.data || []).map((r: { label: string; value: number }) => `- ${r.label}: ${d.unit ?? ''}${r.value}${d.suffix ?? ''}`), d.note && `(${d.note})`].filter(Boolean).join('\n');
       if (kind === 'stats') return (d as { value: string; label: string }[]).map((x) => `- ${x.value}: ${x.label}`).join('\n');
+      if (kind === 'flow')
+        return [d.title && `${d.title}:`, (d.nodes || []).map((n: { label: string; note?: string }) => n.label + (n.note ? ` (${n.note})` : '')).join(' -> '), d.note && `(${d.note})`].filter(Boolean).join('\n');
+      if (kind === 'compare')
+        return [
+          d.title && `${d.title}:`,
+          ...(d.options || []).map((o: { name: string; points?: string[]; best?: boolean }) => `- ${o.name}${o.best ? ' (our pick)' : ''}: ${(o.points || []).join('; ')}`),
+          d.verdict && `Verdict: ${d.verdict}`,
+        ]
+          .filter(Boolean)
+          .join('\n');
+      if (kind === 'timeline') return [d.title && `${d.title}:`, ...(d.items || []).map((t: { when: string; what: string }) => `- ${t.when}: ${t.what}`), d.note && `(${d.note})`].filter(Boolean).join('\n');
       return (d as string[]).map((x, i) => `${i + 1}. ${x}`).join('\n');
     } catch {
       return '';

@@ -133,7 +133,7 @@ for (const file of files) {
   const notBut = (all.match(/\b(isn't|is not|not just|not only)\b[^.]{0,80}\b(but|it's|it is)\b/gi) || []).length;
   if (!local && notBut > 1) errors.push(`${notBut} "not X but Y" contrasts; keep at most one`);
   // Visuals: every post needs at least one table, chart, stats or steps block, and visual blocks must be valid JSON.
-  const blocks = [...content.matchAll(/```(chart|stats|steps)\n([\s\S]*?)```/g)];
+  const blocks = [...content.matchAll(/```(chart|stats|steps|flow|compare|timeline)\n([\s\S]*?)```/g)];
   for (const [, kind, json] of blocks) {
     try {
       JSON.parse(json);
@@ -141,7 +141,7 @@ for (const file of files) {
       errors.push(`the ${kind} block is not valid JSON`);
     }
   }
-  if (!blocks.length && !/^\|.*\|\s*\n\|\s*-/m.test(content)) errors.push('add at least one visual: a table, or a chart, stats or steps block (see the guide)');
+  if (!blocks.length && !/^\|.*\|\s*\n\|\s*-/m.test(content)) errors.push('add at least one visual: a table, or a chart, stats, steps, flow, compare or timeline block (see the guide)');
 
   // Plain language: short sentences and paragraphs, readable words, no unexplained acronyms.
   const prose = content.replace(/```[\s\S]*?```/g, '').replace(/^\|.*$/gm, '').replace(/^#.*$/gm, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');

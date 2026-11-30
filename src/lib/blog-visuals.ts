@@ -11,6 +11,16 @@
  * ```steps
  * [ "Pick two repetitive request types", "Trial a prebuilt agent for a month", "Scope the one process that is yours" ]
  * ```
+ * ```flow
+ * { "title": "How a payment by an AI agent gets approved", "nodes": [ { "label": "Agent proposes payment", "note": "within its limit" }, { "label": "Rule check" }, { "label": "Person approves", "note": "above $5,000" } ], "highlight": 2, "note": "Source: ..." }
+ * ```
+ * ```compare
+ * { "title": "Build, buy or hybrid", "options": [ { "name": "Buy", "points": ["Live in weeks", "Vendor limits"] }, { "name": "Hybrid", "points": ["..."], "best": true } ], "verdict": "Hybrid for most mid-size teams" }
+ * ```
+ * ```timeline
+ * { "title": "How the outage unfolded", "items": [ { "when": "25 Nov, 09:10", "what": "Update pushed" }, { "when": "25 Nov, 11:40", "what": "Rollback starts" } ], "note": "Source: ..." }
+ * ```
+ * All of these are drawn with HTML and CSS (charts with inline SVG), so they cost no image downloads and reflow on phones.
  * Everything is escaped; invalid JSON falls back to a normal code block.
  */
 const esc = (s: unknown) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -52,12 +62,46 @@ function steps(items: string[]) {
   return `<ol class="viz-steps not-prose">${list.map((s, i) => `<li><span class="viz-step-n">${String(i + 1).padStart(2, '0')}</span><span>${esc(s)}</span></li>`).join('')}</ol>`;
 }
 
+type Node = { label: string; note?: string };
+function flow(cfg: { title?: string; nodes: Node[]; highlight?: number; note?: string }) {
+  const list = (cfg.nodes || []).slice(0, 7).filter((n) => n && n.label);
+  if (list.length < 2) return null;
+  const items = list
+    .map((n, i) => `<li class="viz-flow-node${cfg.highlight === i ? ' is-hi' : ''}"><span class="viz-flow-n">${String(i + 1).padStart(2, '0')}</span><span class="viz-flow-l">${esc(n.label)}</span>${n.note ? `<span class="viz-flow-note">${esc(n.note)}</span>` : ''}</li>`)
+    .join('<li class="viz-flow-arrow" aria-hidden="true"></li>');
+  return `<figure class="viz not-prose">${cfg.title ? `<figcaption class="viz-title">${esc(cfg.title)}</figcaption>` : ''}<ol class="viz-flow" aria-label="${esc(cfg.title || 'Process')}">${items}</ol>${cfg.note ? `<p class="viz-note">${esc(cfg.note)}</p>` : ''}</figure>`;
+}
+
+type Option = { name: string; points?: string[]; best?: boolean; tag?: string };
+function compare(cfg: { title?: string; options: Option[]; verdict?: string; note?: string }) {
+  const list = (cfg.options || []).slice(0, 4).filter((o) => o && o.name);
+  if (list.length < 2) return null;
+  const cards = list
+    .map(
+      (o) =>
+        `<div class="viz-cmp-card${o.best ? ' is-best' : ''}">${o.best ? '<span class="viz-cmp-badge">Our pick</span>' : o.tag ? `<span class="viz-cmp-tag">${esc(o.tag)}</span>` : ''}<p class="viz-cmp-name">${esc(o.name)}</p><ul>${(o.points || []).slice(0, 5).map((pt) => `<li>${esc(pt)}</li>`).join('')}</ul></div>`,
+    )
+    .join('');
+  return `<figure class="viz not-prose">${cfg.title ? `<figcaption class="viz-title">${esc(cfg.title)}</figcaption>` : ''}<div class="viz-cmp" style="--cols:${list.length}">${cards}</div>${cfg.verdict ? `<p class="viz-verdict"><strong>Verdict:</strong> ${esc(cfg.verdict)}</p>` : ''}${cfg.note ? `<p class="viz-note">${esc(cfg.note)}</p>` : ''}</figure>`;
+}
+
+function timeline(cfg: { title?: string; items: { when: string; what: string }[]; highlight?: number; note?: string }) {
+  const list = (cfg.items || []).slice(0, 10).filter((t) => t && t.when && t.what);
+  if (list.length < 2) return null;
+  return `<figure class="viz not-prose">${cfg.title ? `<figcaption class="viz-title">${esc(cfg.title)}</figcaption>` : ''}<ol class="viz-tl">${list.map((t, i) => `<li class="${cfg.highlight === i ? 'is-hi' : ''}"><span class="viz-tl-when">${esc(t.when)}</span><span class="viz-tl-what">${esc(t.what)}</span></li>`).join('')}</ol>${cfg.note ? `<p class="viz-note">${esc(cfg.note)}</p>` : ''}</figure>`;
+}
+
+export const VISUAL_KINDS = ['chart', 'stats', 'steps', 'flow', 'compare', 'timeline'] as const;
+
 export function renderVisual(lang: string, text: string): string | null {
-  if (!['chart', 'stats', 'steps'].includes(lang)) return null;
+  if (!(VISUAL_KINDS as readonly string[]).includes(lang)) return null;
   try {
     const data = JSON.parse(text);
     if (lang === 'chart') return chart(data);
     if (lang === 'stats') return stats(data);
+    if (lang === 'flow') return flow(data);
+    if (lang === 'compare') return compare(data);
+    if (lang === 'timeline') return timeline(data);
     return steps(data);
   } catch {
     return null;

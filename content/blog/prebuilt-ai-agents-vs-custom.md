@@ -54,6 +54,14 @@ Build when the job depends on knowledge only you have, when it has to move acros
 
 There is a middle path that suits a lot of mid-size teams: buy the platform, build the part that is yours. Copilot Studio, Zendesk and similar tools let you add your own data, actions and rules on top of their agent. You get the vendor's hosting, security reviews and updates, and you keep the logic that differentiates you in something you control and can move. We go through this trade off in more depth in our [build vs buy framework](/build-vs-buy).
 
+```compare
+{ "title": "Prebuilt, custom or both", "options": [
+  { "name": "Buy prebuilt", "tag": "Common jobs", "points": ["The job looks the same at every company", "It lives inside one product you already pay for", "Priced in a unit you can forecast"] },
+  { "name": "Buy the platform, build your part", "best": true, "points": ["Vendor hosting, security reviews and updates", "Your own data, actions and rules on top", "The logic that sets you apart stays yours and can move"] },
+  { "name": "Build custom", "tag": "Your edge", "points": ["Depends on knowledge only you have", "Moves across several of your systems in one go", "Doing it well is why customers pick you"] }
+], "verdict": "Buy the platform and build the part that is yours, unless the job is generic enough to buy outright." }
+```
+
 ## What does per resolution pricing cost a 200 person company?
 
 Here is a rough worked example using Zendesk's published numbers. It is an illustration, not a quote.

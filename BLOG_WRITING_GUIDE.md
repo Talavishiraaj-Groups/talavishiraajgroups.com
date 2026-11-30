@@ -303,6 +303,33 @@ Every post needs at least one visual so the main point lands at a glance. Use wh
   ```
   ````
 - A `steps` block for a short process or plan: `["First step", "Second step", "Third step"]`.
+- A `flow` block for how something works or gets decided, as boxes joined by arrows (a row on desktop, a column on phones). Highlight the step that matters:
+
+  ````
+  ```flow
+  { "title": "How a payment by an AI agent gets approved", "nodes": [ { "label": "Agent proposes payment", "note": "within its limit" }, { "label": "Rule check" }, { "label": "Person approves", "note": "above the set amount" } ], "highlight": 2 }
+  ```
+  ````
+- A `compare` block for two to four options side by side, marking our pick and ending with a verdict (the format buyers act on):
+
+  ````
+  ```compare
+  { "title": "Build, buy or hybrid", "options": [ { "name": "Buy", "tag": "Common jobs", "points": ["Live in weeks"] }, { "name": "Hybrid", "best": true, "points": ["Your logic stays yours"] } ], "verdict": "Hybrid for most mid-size teams" }
+  ```
+  ````
+- A `timeline` block for dated events, mainly in teardowns: `{ "title": "How the outage unfolded", "items": [ { "when": "25 Nov, 09:10", "what": "Update pushed" } ], "highlight": 0, "note": "Source: the official incident report" }`.
+
+All of these are drawn in code inside the page, not as image files: they load instantly, stay sharp, cost no downloads and are ours. Do not add photos or images taken from other sites; for a picture, use our own diagrams, Unsplash or Pexels photos, or a company's press kit under its rules.
+
+Which visuals each post type should carry:
+
+| Post type | At least |
+| --- | --- |
+| Buyer | One `compare` (the options and our pick) or one `flow` (how the process runs), plus a table or chart of the real numbers |
+| Signature | Two different kinds; a teardown includes a `timeline` from the official reports; a cost model includes a `chart` |
+| Trending | One `flow`, `timeline` or `stats` that explains the news at a glance |
+| Evergreen | One `steps` or `flow`, plus a table where things are compared |
+| German and Spanish | The same as their type, with labels in that language |
 
 Put the first visual within the first third of the post.
 
