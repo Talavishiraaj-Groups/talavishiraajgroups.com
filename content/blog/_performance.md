@@ -1,232 +1,262 @@
-# Blog performance review: 2026-11-23
+# Blog performance review: 2026-11-30
 
-Weekly search and AI visibility review. All positions below are what SerpApi (Google and Bing) and Exa returned on 23 November 2026 (India time). Search Console figures come from `_search-console.md` (last 28 days to the morning of 23 November).
+Weekly search and AI visibility review. Positions are what SerpApi (Google, Bing) and Exa returned on 30 November 2026 (India time). Search Console figures come from `_search-console.md` (last 28 days, updated 29 November).
 
-How to read the positions: Google now returns about 7 to 10 results per request, so "not in top 30" means not found in the first three pages for the US or UK, "not in top 20" means only two pages were checked, and "not in top 10" means only the first page was checked (UAE, Germany, India). Page one for "ai agent liability" had 9 organic results in both the US and the UK, so a first result on page two is position 10 or 11; we count it as 11 in the US and 12 in the UK (second result on page two).
+How to read the positions: Google returns about 7 to 10 organic results per page. "Not in top 29" means we saw 29 organic results over three pages and none was ours. UK figures are first page only this week (see Tool notes), so "not in top 9" means only page one was checked.
 
 ## Summary
 
-The blog now has nine posts and one is close to page one: "AI agent liability" is 11th on Google in the US, 12th in the UK and 7th in Germany, four days after it went live. No other post shows up in Google's top 30 for its target phrase in the US or the UK, but that is mostly age: the two buyer posts (ERP implementation mistakes, hardware prototype cost) are one and two days old and Google has not indexed them yet. Search Console tells a better story than the rank checks: 881 impressions and 13 clicks in 28 days, average position 9.1, with almost half the impressions on the GPT-6.2 Astra vs Sol post through shorter phrases such as "astra vs sol". Bing, which ChatGPT search draws on, shows none of our posts, and only the Astra vs Sol post is returned by Exa. Seven of the nine posts are about AI, so next week should lean hard toward software, operations and sector buyer posts.
+The two newest sector cost posts are the first buyer posts to reach Google's page one: "logistics software development cost" is 8th in the US and 7th in the UK three days after it went live, and "healthcare software development cost" is 9th in the UK. "Hardware prototype cost" is now 7th in the UK, although it is still outside the US top 28. The bad news is "AI agent liability", last week's best post (US 11, UK 12): it is no longer in the US top 29 or on UK page one, even though Search Console shows its impressions still rising (434, 3 clicks). Search Console overall is up to 3,020 impressions and 28 clicks in 28 days, but the click rate is falling (0.9%) and the GPT-6.2 comparison still earns more than half of all impressions. No post was cited by Exa this week. The Bing check failed and SerpApi hit its rate limit, so UAE, Germany and India positions were not measured.
+
+## Post goals
+
+Type comes from the weekday of the post's date (India time) and the post's content. Search Console page figures exist only for the pages in its top 10 list.
+
+| Post | Date | Type | Its job | Verdict | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| /blog/ai-chatbot-cost-for-business | 29 Nov | Signature (Sunday cost model) | Links, impressions, enquiries | Too early to tell | One day old. Not in US top 29, not on UK page one, not returned by Exa, not in the site: list yet |
+| /blog/logistics-software-development-cost | 27 Nov | Buyer | Enquiries; position and clicks for its keyword | On track | Google US 8, UK 7 after three days. No Search Console data yet. Improved this run |
+| /blog/1password-breach | 26 Nov | Trending | Impressions, new queries, citations | Too early to tell | Not in US top 26 or UK top 7 (1password.com, Reddit and SecurityWeek own it). Not cited by Exa or Google's AI Overview |
+| /blog/healthcare-software-development-cost | 25 Nov | Buyer | Enquiries; position and clicks | On track (UK), off track (US) | UK 9. US not in top 28, where Space-O, AppMaisters and Codesclue lead with "Healthcare App Development Cost in 2026" titles |
+| /blog/data-migration-risks | 24 Nov | Trending | Impressions, citations | Too early to tell | Indexed. Not in US top 29 or UK top 9. Not cited by Exa |
+| /blog/how-to-choose-a-product-development-firm | 23 Nov | Buyer | Enquiries; position and clicks | Off track | Not in US top 29 or UK top 9, not in the site: list after a week. Reason: the US page one is design studios (Nectar, Bravo) and PAA asks about stages of product development, which the post does not answer. Fix: link to it from the hardware prototype post and add a short "7 stages" answer |
+| /blog/hardware-prototype-cost | 22 Nov | Signature | Links, impressions | On track (UK), too early (US) | UK 7 (was not in top 30). US not in top 28. Now indexed |
+| /blog/erp-implementation-mistakes | 21 Nov | Evergreen | Position over months, links to buyer posts | Too early to tell | Now indexed. Not in US top 29 or UK top 8. Panorama, Reddit r/Netsuite and NetSuite lead |
+| /blog/how-to-measure-ai-roi | 20 Nov | Buyer | Enquiries; position and clicks | Off track | Not in US or UK top 30 last week, not rechecked. Reason: "how to measure ai roi" is crowded by consultancies and PAA asks "What is the 30% rule for AI?", which we cannot yet answer from a primary source. Fix: make sure it links to /resources/roi-payback-calculator, link to it from the next AI cost post, and target a narrower phrase ("ai roi for small business") on its next refresh |
+| /blog/ai-agent-liability | 19 Nov | Trending | Impressions, citations | On track for impressions, off track for position | Search Console 434 impressions, 3 clicks (up from 261). Google US dropped from 11 to not in top 29; UK from 12 to not on page one. The US top 10 is now all law firms and journals (Duke, UNC, Just Security, BakerHostetler (bakerlaw.com), Baker McKenzie) |
+| /blog/gpt-6-2-astra-vs-sol | 18 Nov | Buyer (comparison) | Enquiries; position and clicks | On track for impressions, off track for clicks | Search Console 1,662 impressions, 11 clicks, under 1% click rate. Its title should promise a verdict |
+| /blog/ai-agent-security-risks | 17 Nov | Trending | Impressions, citations | Off track | Indexed, not in US top 30 last week, not in Search Console's top pages. Reason: generic phrase. Fix: link it from the next AI security trending post (AI assisted attacks, below) |
+| /blog/qwen4-max-for-business | 16 Nov | Trending | Impressions | Off track | Indexed, no ranking or Search Console impressions recorded. News phrases fade within days |
+| /blog/fireworks-ai-breach-ai-vendor-security | 15 Nov | Trending | Impressions, citations | On track for impressions | 39 impressions for "how many companies use fireworks ai?" in Search Console. No ranking |
+| /blog/prebuilt-ai-agents-vs-custom | 14 Nov | Evergreen | Position over months | Too early to tell | Indexed. Not rechecked this week (UAE 2 two weeks ago) |
+
+No post was published on Saturday 28 November (an evergreen day).
 
 ## Rankings
 
 | Post | Keyword | US | UK | UAE | Germany | India | Bing (US) | Exa | Change since last week |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| /blog/hardware-prototype-cost (22 Nov) | hardware prototype cost | not in top 30 | not in top 30 | not in top 10 | not in top 10 | not in top 10 | not in top 10 | not returned | first check |
-| /blog/erp-implementation-mistakes (21 Nov) | erp implementation mistakes | not in top 30 | not in top 30 | not in top 10 | not in top 10 | not in top 10 | not in top 4 (Bing showed 4) | not returned | first check |
-| /blog/how-to-measure-ai-roi (20 Nov) | how to measure ai roi | not in top 30 | not in top 30 | not in top 10 | not in top 10 | not in top 10 | not in top 10 | not returned | first check |
-| /blog/ai-agent-liability (19 Nov) | ai agent liability | 11 (/blog/ai-agent-liability) | 12 (/blog/ai-agent-liability) | not in top 10 | 7 (/blog/ai-agent-liability) | not in top 10 | not in top 10 | not returned | first check |
-| /blog/gpt-6-2-astra-vs-sol (18 Nov) | gpt 6.2 astra vs sol | not in top 30 | not in top 30 | not checked | not checked | not checked | not in top 7 (Bing showed 7) | returned (4th result) | first check |
-| /blog/ai-agent-security-risks (17 Nov) | ai agent security risks | not in top 30 | not in top 20 | not checked | not checked | not checked | not in top 10 | not returned | first check |
-| /blog/qwen4-max-for-business (16 Nov) | qwen4 max for business | not in top 20 | not in top 20 | not checked | not checked | not checked | not checked | not checked | first check |
-| /blog/fireworks-ai-breach-ai-vendor-security (15 Nov) | fireworks ai breach | not in top 20 | not in top 20 | not checked | not checked | not checked | not checked | not checked | no change (not in top 20 both weeks); now indexed |
-| /blog/prebuilt-ai-agents-vs-custom (14 Nov) | prebuilt ai agents vs custom | not checked | not checked | not checked | not checked | not checked | not checked | not checked | last week UAE 2; not rechecked this week (outside the newest 8) |
+| /blog/ai-chatbot-cost-for-business | ai chatbot cost for business | not in top 29 | not in top 9 | not checked | not checked | not checked | not in top 10 (off topic results) | not returned | first check |
+| /blog/logistics-software-development-cost | logistics software development cost | 8 | 7 | not checked | not checked | not checked | not in top 10 (off topic results) | not returned | first check |
+| /blog/1password-breach | 1password breach | not in top 26 | not in top 7 | not checked | not checked | not checked | failed (rate limit) | not returned | first check |
+| /blog/healthcare-software-development-cost | healthcare software development cost | not in top 28 | 9 | not checked | not checked | not checked | not checked | not returned | first check |
+| /blog/data-migration-risks | data migration risks | not in top 29 | not in top 9 | not checked | not checked | not checked | not checked | not returned | first check |
+| /blog/how-to-choose-a-product-development-firm | how to choose a product development firm | not in top 29 | not in top 9 | not checked | not checked | not checked | not checked | not returned | first check |
+| /blog/hardware-prototype-cost | hardware prototype cost | not in top 28 | 7 | not checked | not checked | not checked | not checked | not checked | UK up from not in top 30 to 7; US unchanged |
+| /blog/erp-implementation-mistakes | erp implementation mistakes | not in top 29 | not in top 8 | not checked | not checked | not checked | not checked | not checked | unchanged |
+| /blog/ai-agent-liability | ai agent liability | not in top 29 | not in top 9 | not checked | not checked | not checked | not checked | not checked | down: US was 11, UK was 12 (UK pages 2 and 3 not checked) |
 
 Notes:
-- Bing misreads short phrases. For "hardware prototype cost" it returned hardware stores (Ace, Lowe's, Home Depot); for "how to measure ai roi" it returned dictionary pages for "measure"; for "ai agent liability" and "ai agent security risks" it returned generic "what is AI" pages (OpenAI, IBM, Gemini). These are not real competitors, but they mean Bing does not yet treat those phrases as questions. For "erp implementation mistakes" Bing showed a Copilot answer citing jrsdynamics.com, erpsoftware.com, erpsoftwareblog.com, kanhasoft.com and priority-software.com, all "10 common mistakes" listicles.
-- For "gpt 6.2 astra vs sol" Bing's seven results were llm-stats.com, OpenAI, benchlm.ai, artificialanalysis.ai, systemdesignsimple.com, CodeRabbit and intelligentliving.co. Exa returned our post fourth, after OpenAI, ChatGPT Learn and Cognativ.
-- Google showed an AI Overview on every query checked this week.
+- Google showed an AI Overview on every US and UK page one we pulled. We are not cited in any overview whose references came back (healthcare, liability, 1Password, data migration).
+- Bing results for "ai chatbot cost for business" were generic AI pages (OpenAI, IBM, Gemini) and for "logistics software development cost" generic logistics pages (Wikipedia, DHL, Merriam-Webster), the same misreading as last week. A retry with the en-US market setting hit the rate limit.
+- JustSoftware (UK 2, Exa 2 for logistics) and Interfacernd (UK 5 for hardware) publish the ranges our two posts cite from them. That is expected, since they are our named sources, but it means our pages need something the source does not have (the worked three year example, the system type table) to outrank them.
 
 ## By market
 
-- United States: one post near page one ("ai agent liability", 11th). Search Console has the US as the largest audience (259 impressions, 4 clicks). Best next move: non-AI buyer posts with real dollar ranges (healthcare and logistics software cost), and get the ERP and hardware posts indexed through internal links from new posts.
-- United Kingdom: "ai agent liability" is 12th; nothing else in the top 30. Search Console: 34 impressions, no clicks. Best next move: a UK first trending post on the supermarket refrigeration cyberattack (UK trend list, 50,000+ searches), with ICO and NCSC detail.
-- United Arab Emirates: none of the newest four posts is on page one. Search Console: 16 impressions, 1 click (up from 6 impressions). Last week's UAE win (prebuilt agents, 2nd) was not rechecked this week. Best next move: no UAE specific post yet; keep adding UAE notes (PDPL) where they change a decision.
-- Europe: "ai agent liability" is 7th in Germany, our first page-one result in Europe. Search Console shows the Netherlands at 20 impressions. Best next move: the EU Product Liability Directive applies from 8 December 2026; a short EU post or an update before that date is timely.
-- India: nothing in the top 10. Search Console: 140 impressions and 5 clicks, mostly brand searches. No action; India stays last.
+- United States: one buyer post on page one (logistics, 8th); everything else outside the top 26. Search Console: 914 impressions, 6 clicks. Best next move: more sector cost posts on weak SERPs (ERP integration, manufacturing software), and a verdict in the GPT-6.2 title to turn impressions into clicks.
+- United Kingdom: best market for rankings this week: logistics 7, hardware prototype 7, healthcare 9. Search Console: 129 impressions, 1 click. Best next move: add UK specifics (pounds, UK rates, ICO or MHRA where they change the decision) to these three posts as they are refreshed.
+- United Arab Emirates: not measured this week (rate limit). Search Console: 73 impressions, 1 click. Trending searches show almost no business technology demand; the only business law trend was "uae financial free zones law" (5K+). Best next move: keep UAE notes in cost posts; no UAE specific post yet.
+- Europe: not measured this week. Search Console: Netherlands 67 impressions, 1 click. Best next move: the EU Data Act ban on cloud switching charges from 12 January 2027 (trending topic 3 and signature idea 3).
+- India: not measured. Search Console: 355 impressions, 8 clicks, mostly brand searches. No action.
 
 ## Close to page one
 
 US and UK first:
 
-1. /blog/ai-agent-liability: US 11, UK 12, Germany 7. Fix applied this run (see the bottom of this file): a new subsection "Can a company blame the AI itself?" covering Moffatt v. Air Canada, California Civil Code 1714.46 and the E-SIGN Act, a new FAQ from People also ask ("Could AI agents be held criminally liable?"), a sharper description that states the answer, and a link to /build-vs-buy. Next fix if it is still on page two next week: link to it from the next two AI posts and add a UK paragraph on where liability sits under UK law (only from a source we open).
-
-No other post is in positions 4 to 30 in any market we checked.
+1. /blog/logistics-software-development-cost: US 8, UK 7. Fix applied this run (see the end of this file): dollar range in the title, a TMS, WMS and fleet cost table, a WMS cost FAQ from People also ask, a link to the data migration post.
+2. /blog/hardware-prototype-cost: UK 7, US not in top 28. Fix: US page one has Reddit r/PrintedCircuitBoard and LAN PDT; PAA asks "What are the three types of prototypes?" and "How much should a prototype cost?". Add a two sentence answer to the three types question as a heading, and give pound figures beside the dollar ones for UK readers. Link to it from the product development firm post (and back).
+3. /blog/healthcare-software-development-cost: UK 9, US not in top 28. Fix: US titles that win say "Healthcare App Development Cost in 2026". PAA: "How much does IT cost to develop a healthcare app?", "Can I build my own EHR system?", "How much does medical software cost?". Add an app row and an "Can I build my own EHR?" FAQ, and put the range in the title. UK page one (ultralinkit.co.uk, fulminous.co.uk) is UK agencies; a short NHS and UK GDPR paragraph from a source we open would help there.
+4. /blog/ai-agent-liability: fell out of the US top 29 and UK page one. Fix: the page one is now all law firms and journals; link to it from the next two AI agent posts and add the UK paragraph on liability that last week planned (only from a source we open). Search Console still shows it rising, so do not rewrite it.
 
 ## Not indexed yet
 
-Google's `site:talavishiraajgroups.com/blog` search returned 8 results: /blog, /blog/ai-agent-liability, /blog/ai-agent-security-risks, /blog/qwen4-max-for-business, /blog/prebuilt-ai-agents-vs-custom, /blog/how-to-measure-ai-roi, /blog/gpt-6-2-astra-vs-sol and /blog/fireworks-ai-breach-ai-vendor-security.
+Google's `site:talavishiraajgroups.com/blog` returned exactly 10 results and no second page: /blog, prebuilt-ai-agents-vs-custom, hardware-prototype-cost, data-migration-risks, erp-implementation-mistakes, ai-agent-liability, logistics-software-development-cost, healthcare-software-development-cost, ai-agent-security-risks and qwen4-max-for-business. The ERP and hardware posts missing last week are now in.
 
-- Missing: https://www.talavishiraajgroups.com/blog/erp-implementation-mistakes (published 21 November).
-- Missing: https://www.talavishiraajgroups.com/blog/hardware-prototype-cost (published 22 November).
-- Both are in the sitemap. They are one and two days old, so this is likely just time; link to both from the next posts. The Fireworks post, missing last week, is now indexed.
+Google caps this query, so missing posts are not proof of non indexing (gpt-6-2-astra-vs-sol, fireworks-ai-breach-ai-vendor-security and how-to-measure-ai-roi were indexed last week and earn impressions). Posts never yet seen in a site: search:
+- https://www.talavishiraajgroups.com/blog/how-to-choose-a-product-development-firm (23 November)
+- https://www.talavishiraajgroups.com/blog/1password-breach (26 November)
+- https://www.talavishiraajgroups.com/blog/ai-chatbot-cost-for-business (29 November)
+
+All three are in the sitemap. The owner can request indexing for the first one in Search Console, since it is a week old.
 
 ## Market patterns
 
-What is winning for our buyers this week, with evidence:
+1. Cost searches are won by year stamped agency guides with the range in the first line. "ai development cost" (US): Coherent Solutions, Sphere, Azilen, NextGen, Keyhole, Beehive, Redwerk, all titled "... in 2026" with a range in the snippet; the AI Overview ("between $15,000 and $500,000+") cites ten of them plus YouTube. The same holds for "ai chatbot cost for business", "healthcare software development cost" and "saas development cost". Bacancy already titles its logistics page "2027 Budget Guide".
+2. The strongest pages show their method. Redwerk's AI cost guide (2 October 2026) builds ranges from BLS median wages, has two tables, a worked inference cost example, a "when a custom build is the wrong call" section, a five question FAQ and a named founder author. BD Emerson's custom software cost page (11 October 2026, by its managing director) has six tables, a worked example totalling $1,320,480 and cites BLS, Accelerance and DORA. Our posts should state the method behind each range and show one worked example; the chatbot and logistics posts already do.
+3. Calculators and Reddit take places. DualEntry's and Dynamics Square's calculators rank for "erp integration cost"; Reddit ranks on four of the six buyer SERPs we pulled ("What should I look for in an AI agent development company?" is 4th for "how to choose an ai development company"). Link every cost post to the matching calculator under /resources and use the Reddit question wording as a heading.
+4. Some SERPs answer the wrong question. "erp integration cost" returns implementation cost pages, and "manufacturing software development cost" returns generic guides, three of them dated 2024. These are the easiest wins in the backlog.
+5. AI assistants (Exa) cite pages with a short answer up front, a table by approach with cost and weeks, a hidden costs list and the "15 to 20% a year for maintenance" norm, most dated October or November 2026. For "How long does it take to build an MVP for a SaaS product?" they cite tier tables with weeks and team size (Omax, 27 November 2026; Sprout, 10 March 2026).
 
-1. "Cost in 2026" pages with a range up front win cost searches and feed the AI Overview. For "custom software development cost" (US), the top results are Blackthorn Vision, Soltech, Bellwood (5 November 2026), a Reddit thread, a LinkedIn article, Keyhole Software, Axora, GainHQ (10 November 2026) and Yarify, nearly all titled "Custom Software Development Cost in 2026" with "full breakdown", "real ranges" or "pricing guide". Google's AI Overview answers "$25,000 and $250,000+ for most business applications" and cites eight of these pages plus two YouTube videos. Our cost posts should put the dollar range in the title or the first sentence and say "in 2026".
-2. Calculators rank first. For "healthcare software development cost" (US) the first result is ScienceSoft's cost calculator, and related searches for both "custom software development cost" and "hardware prototype cost" include "calculator". Interfacernd's prototype cost page (4th in the US, 1st in the UK) links its own PCB cost calculator and timeline planner. We cannot build tools in a post, but a "cost by stage" table plus a worked example is the closest equivalent; the owner may want a simple estimator page later.
-3. Forums sit in the top five on buyer questions. A Reddit r/Entrepreneur thread ("How much would it cost for 1 prototype of my product?") is 2nd in the US for "hardware prototype cost", an r/Netsuite thread is 2nd for "erp implementation mistakes", and a Reddit thread is 4th for "custom software development cost". Google rewards plain first-hand answers; our posts should quote the forum question as a heading and answer it in two sentences.
-4. The strongest competitor pages share the same build. Interfacernd's "Prototype Cost in 2026" defines the three kinds of prototype first, prices each stage, gives three tiers with timelines, lists "what a quote should itemise" and ends with a free call. RMBG's hardware cost guide (published 2 November, updated 5 November 2026) names and dates every source (Altium April 2026, Cad Crowd October 2026) and shows three worked budgets in one table in dollars and euros. GlobeSoft's logistics cost page (19 November 2026) opens with the range in the first sentence and a table by system type with timeline and "biggest cost driver" columns. Common to all: answer first, a table, named dated sources, an honest "planning ranges, not quotes" line.
-5. AI assistants cite checklists and scorecards for "how to choose" questions. Asked "How do I choose an AI development company to build an AI agent?", Exa returned Codiant, Thetisa, Aranv, Rerun, Harmonytics and Goalsr, all built as numbered questions to ask a vendor, red flags and (Rerun) a weighted scorecard table. Asked about logistics software cost, Exa returned GlobeSoft, a RaftLabs calculator, Appwrk, Ouranos and JustSoftware, all with tables by system type.
-6. Legal and news queries are crowded by authority sites. For "ai agent liability" the US top 10 is Duke Law, Beck Reed Riden, Reddit, a law blog, Forbes, Bonfy, UNC law, Superwise and MIT Technology Review; we still reached 11th by answering the exact People also ask questions with sourced facts. News queries (Fireworks, Qwen4-Max, GPT-6.2) are taken by the vendor, security news sites and quick reaction blogs within a day.
-
-What our posts should do differently: put the range or verdict in the title and first sentence; add a "what a quote should include" or "questions to ask" list to every buyer post; show one worked budget table; date and name every source in the text; use the forum and People also ask wording as headings; and pick phrases one step narrower than the big agency cost pages (sector plus system type).
+What our posts should do differently: put the range in the title (done on logistics this run), add a table by system type or approach, state where each range comes from and what it assumes about team location, and add People also ask questions as FAQs.
 
 ## Lessons from our posts
 
-- What moved: "AI agent liability" reached 11th (US), 12th (UK) and 7th (Germany) in four days. It is a trending post with an evergreen core, and its H2s match People also ask almost word for word ("Who is liable for AI agents?"). That shape works; reuse it.
-- What did not, and why: the GPT-6.2 Astra vs Sol post is not in Google's top 30 for "gpt 6.2 astra vs sol" yet earns 422 Search Console impressions and 3 clicks. The impressions come from shorter forms ("astra vs sol", "sol vs astra", "gpt astra vs sol"). Lesson: choose the shortest phrase people actually use as the keyword, and lead the title with it. Its click rate is under 1%, so a title that promises a verdict ("Astra vs Sol: use Sol by default, here is when Astra pays") is worth testing.
-- The two buyer posts are too new to judge and not indexed yet.
-- The Fireworks breach post is now indexed and has 60 impressions, but news and security sites own the phrase. Breach posts earn impressions, not rankings; future security posts should target the evergreen question ("questions to ask a vendor after a breach") rather than the vendor's name.
-- Bing has 35 of our URLs indexed (Search Console note, 22 November) but ranks none of the posts. Short, noun-only keywords are misread by Bing; question-form headings and descriptions may help.
+- Sector cost posts work: logistics reached US 8 and UK 7 in three days, healthcare UK 9. Both have a range in the first sentence, a table, a worked example and named sources. Keep making them.
+- The UK ranks us sooner than the US: three posts on UK page one, one on US page one. US SERPs for cost phrases are more crowded with agency guides.
+- Trending posts on vendor breaches (Fireworks, 1Password) do not rank for the vendor's name; the vendor, Reddit and security news sites own it. They earn some impressions from side questions only.
+- A trending post can lose its place once law firms and journals publish: AI agent liability fell from US 11 to outside the top 29 in a week, though Search Console still shows impressions growing.
+- The product development firm post shows the risk of a phrase whose page one is design studios: it is not indexed after a week and not ranking.
 
 ## Topic mix
 
-All nine posts so far fall within the last 14: 7 are about AI (prebuilt agents, Fireworks breach, Qwen4-Max, agent security, GPT-6.2, agent liability, AI ROI) and 2 are software, operations or sector posts (ERP implementation mistakes, hardware prototype cost). That is far off the roughly half and half target. Next week should have at least four of seven posts outside AI: healthcare software cost, logistics software cost, an engineering R&D partner guide, and a non-AI trending post (supply chain software go-lives, the UK fridge cyberattack or the bank outage).
+Of the last 14 posts (15 to 29 November), 7 are about AI (Fireworks breach, Qwen4-Max, agent security, GPT-6.2, agent liability, AI ROI, AI chatbot cost) and 7 are software, engineering, operations or sector topics (ERP mistakes, hardware prototype cost, product development firm, data migration, healthcare software cost, 1Password breach, logistics software cost). That meets the half and half target; the last seven days were six non-AI to one AI. Next week can carry one or two AI posts (the AI agent development company checklist, an AI trending post) alongside non-AI buyer posts on ERP integration, software maintenance and manufacturing software cost.
 
 ## Buyer backlog
 
-Interest numbers are Google Trends, 12 months to 22 November 2026, relative within each batch of five phrases (100 is the busiest week of the busiest phrase in that batch). "First half" and "second half" are the averages of the two six month halves. Phrases from `_search-console.md` come first.
+Interest is Google Trends, 12 months to 30 November 2026, relative within each batch of five phrases (100 is the busiest week of the busiest phrase in that batch). Caution: in the US, every phrase in two batches drops to 0 from about July 2026, which looks like a Trends sampling problem for low volume phrases rather than a real collapse. Use the averages and the count of weeks with any interest, not the trend direction. No phrase in `_search-console.md` maps to an uncovered buyer topic except the AI firm evaluation one (item 4).
 
-1. how to choose an engineering and R&D services company
-   - Service or sector: product engineering and R&D, research and development sector. Market: United States.
-   - Interest: not checked on Trends this week (search budget). Search Console: "engineering and r&d services" already earns 14 impressions with no page answering it directly.
-   - Why winnable: not checked on Google this week; the phrase is already showing us in results, which is the strongest signal we have.
-   - People also ask: not checked; use the hardware prototype questions ("How much should a prototype cost?", "What is the typical cost of creating a prototype?") as a cost section.
-   - Leads to: /services/product-engineering-and-rd, /sectors/research-development, /blog/hardware-prototype-cost.
-2. healthcare software development cost
-   - Service or sector: software engineering, healthcare. Market: United States, then United Kingdom.
-   - Interest: "healthcare software development" was the busiest phrase in its US batch: average 48.1 (first half 55.7, second half 40.7). In the UK it is rising: average 14.5 (first half 9.2, second half 19.6).
-   - Why winnable: all nine US results are development agencies' own pages (ScienceSoft calculator, Fingoweb, Triazinesoft, Space-O, Seasia, KMS, Appinventiv, DFY Growth Engine, Cleveroad), three of them about apps rather than clinical or back office systems. A page that prices by system type with a worked example and explains what HIPAA work adds (from a source we open) can stand out.
-   - People also ask: "How much does IT cost to develop a healthcare app?", "How much does medical software cost?", "How much do software developers cost?", "What is a healthcare software developer?"
-   - Leads to: /sectors/healthcare, /services/technology-and-engineering, /insights/healthcare-interoperability.
-3. logistics software development cost
-   - Service or sector: software engineering, supply chain and logistics. Market: United States.
-   - Interest: "logistics software development" US average 9.9 (first half 12.0, second half 7.8), in a batch led by "ai chatbot cost".
-   - Why winnable: Google top 10 not checked this week. Pages an AI assistant returns (Exa) are GlobeSoft (19 November 2026, $40,000 to $180,000 for a TMS or WMS), a RaftLabs calculator, Appwrk (October 2025), Ouranos and JustSoftware, mostly offshore rate based. Pairing cost with timeline (see item 8) and the FreightWaves "18-month go-live" story gives a fresher angle.
-   - People also ask: not checked.
-   - Leads to: /sectors/supply-chain-logistics, /insights/supply-chain-visibility, /services/technology-and-engineering.
+1. software maintenance cost
+   - Service or sector: software and systems engineering, all sectors. Market: United States, then United Kingdom.
+   - Interest: US average 44.7, interest in 52 of 53 weeks (the steadiest phrase checked); UK average 17.1, 15 of 53 weeks.
+   - Why winnable: three of the top eight US results are academic (GeeksforGeeks, scirp.net, a PMC journal page); only ScienceSoft ($5,000 to $50,000+) and Eltex (12 November 2026, "15% to 20%") give buyer figures.
+   - People also ask: "What is the typical yearly maintenance fee for software?", "What are the four types of software maintenance?", "How much should a maintenance cost?", "How much does app maintenance cost?"
+   - Leads to: /services/technology-and-engineering, /what-it-costs, /resources/software-development-cost-calculator.
+2. erp integration cost
+   - Service or sector: business and operating systems, ecommerce and manufacturing. Market: United States.
+   - Interest: US average 26.4 (32 of 53 weeks); UK 3.0.
+   - Why winnable: page one answers implementation cost (Itransition, ERP Focus, Scopic, Godlan) rather than integration. DualEntry's calculator states $3,000 to $15,000 per integration. Pages AI assistants cite (Trango Tech, Lantera, Abbacus) price by approach (connector, iPaaS, custom API) but are mostly non-US. Check /insights/erp-integration first and take the cost angle only.
+   - People also ask: "What is an ERP integration?", "How much does it cost to implement ERP?", "How much does ERP cost?", "What is the average cost of ERP?"; related searches "erp integration cost per month", "erp integration cost calculator".
+   - Leads to: /services/business-and-operating-systems, /insights/erp-integration, /sectors/ecommerce, /blog/erp-implementation-mistakes.
+3. manufacturing software development cost
+   - Service or sector: software engineering, manufacturing. Market: United States.
+   - Interest: US average 12.8 (10 of 53 weeks); UK too low to measure.
+   - Why winnable: the weakest SERP this run. No result is about manufacturing software (MES, quality, shop floor or IIoT); Qarea, Tactionsoft and ScaleUpAlly pages are dated October 2024.
+   - People also ask: "How much does warehouse management software cost?", "How much does it cost to start manufacturing?", "What is the average cost of ERP?"
+   - Leads to: /sectors/manufacturing, /services/technology-and-engineering, /resources/software-development-cost-calculator.
 4. what to look for in an AI agent development company
    - Service or sector: AI and automation. Market: United States.
-   - Interest: not checked on Trends. Search Console: "evaluate ai consulting kc on ai automation" earns 18 impressions and the insight page /insights/how-to-evaluate-an-ai-consulting-firm has 86 impressions with no clicks; "what are the most important factors when evaluating an ai engineering firm?" is still unanswered.
-   - Why winnable: the AI answers Exa returns (Codiant, Thetisa, Aranv, Rerun, Harmonytics, Goalsr) are all vendor checklists; a scorecard with weights, pilot red flags and questions for agent builds specifically, linked to the insight page, is narrower than the existing page.
-   - People also ask: not checked.
+   - Interest: not checked on Trends. Search Console: /insights/how-to-evaluate-an-ai-consulting-firm has earned impressions with no clicks, and "what are the most important factors when evaluating an ai engineering firm?" is still unanswered.
+   - Why winnable: this exact wording is a Reddit r/AI_Agents thread ranking 4th for "how to choose an ai development company", and a second Reddit thread is 8th; the rest are vendor checklists (Telliant, Unosquare, Software Mind, Monterail).
+   - People also ask: "What is the 30% rule in AI?", "What is the 10/20-70 rule for AI?" (answer only from a primary source).
    - Leads to: /services/artificial-intelligence-and-automation, /insights/how-to-evaluate-an-ai-consulting-firm, /resources/ai-production-readiness-checklist.
-5. ai chatbot cost for business
-   - Service or sector: AI and automation. Market: United States, then United Kingdom.
-   - Interest: highest absolute interest of all phrases checked, but falling: US average 36.3 (first half 56.0, second half 17.2); UK average 14.2 (first half 20.8, second half 7.8).
-   - Why winnable: top 10 not checked this week. Keep it narrower than /insights/what-ai-integration-costs (which earns 75 impressions for "ai integration cost").
-   - People also ask: not checked.
-   - Leads to: /services/artificial-intelligence-and-automation, /insights/what-ai-integration-costs.
-6. mvp development cost
+5. saas development cost
+   - Service or sector: product engineering, SaaS. Market: United States.
+   - Interest: US average 29.7 (31 of 53 weeks); UK 0.
+   - Why winnable: all agency guides with ranges from $5,000 to $1,000,000+ and none with a stated method; Seedium's is dated November 2025.
+   - People also ask: "How much does a SaaS cost?", "How to calculate SaaS cost?", "Do I need an LLC for a SaaS?"; related "saas development cost reddit".
+   - Leads to: /sectors/saas, /services/product-engineering-and-rd, /products.
+6. mvp development cost (with how long an MVP takes)
    - Service or sector: product engineering, SaaS. Market: United States, then United Kingdom.
-   - Interest: "mvp development" US average 19.7 (first half 23.0, second half 16.5); UK average 12.8 (first half 15.2, second half 10.6). Steadier than most.
-   - Why winnable: top 10 not checked this week.
-   - People also ask: not checked.
-   - Leads to: /services/product-engineering-and-rd, /sectors/saas, /products.
-7. ai proof of concept cost
-   - Service or sector: AI and automation. Market: United States.
-   - Interest: "ai proof of concept" US average 11.2 (first half 15.0, second half 7.7).
-   - Why winnable: top 10 not checked this week.
-   - People also ask: not checked.
-   - Leads to: /services/artificial-intelligence-and-automation, /insights/why-ai-prototypes-stall-before-production.
-8. how long does a WMS implementation take
+   - Interest: US average 15.3 (22 of 53 weeks); UK 0 in this batch (12.8 last week in a different batch).
+   - Why winnable: Konstantinfo (June 2018) and Pragmatic Coders (July 2023) are in the top eight. Pair cost with the timeline tiers AI assistants cite (Omax 8 to 16 weeks; Sprout $15K to $80K+ by tier).
+   - People also ask: "What is an MVP in software dev?", "How much does it cost to develop an app?", "What is mcp vs MVP?"
+   - Leads to: /services/product-engineering-and-rd, /sectors/saas, /products. Pick an angle narrower than /what-it-costs.
+7. agency vs freelancer for logistics or other sector software
    - Service or sector: implementation and delivery, supply chain and logistics. Market: United States.
-   - Interest: "wms implementation" US average 2.4 (first half 3.7, second half 1.1), low.
-   - Why winnable: the answers are vendor pages with different numbers (enVista: 6 to 9, 9 to 15 and 15 to 24 months by complexity; SphereWMS: 12 to 18 months common; Davanti: 3 to 6 months for most) and a fresh hook in FreightWaves' 19 November piece on the "18-month go-live problem". A neutral comparison of those ranges is easy to beat them with.
+   - Interest: not checked.
+   - Why winnable: Exa cites small agency pages (AI App Builder, Tvareet, Articsledge) with three year cost formulas; the site has /in-house-vs-agency but nothing on freelancers.
    - People also ask: not checked.
-   - Leads to: /services/implementation-and-delivery, /sectors/supply-chain-logistics.
-9. iot platform development cost
-   - Service or sector: IoT and connected devices. Market: United States.
-   - Interest: "iot platform development" US average 1.4 (first half 1.5, second half 1.3), low but flat.
-   - Why winnable: top 10 not checked; Exa returns GPO-Tech, SD Corpe and LAN PDT cost guides. Link it to the hardware prototype post so the two support each other.
+   - Leads to: /in-house-vs-agency, /sectors/supply-chain-logistics, /services/implementation-and-delivery.
+8. how long does a WMS implementation take (kept from last week)
+   - Service or sector: implementation and delivery, supply chain. Market: United States.
+   - Interest: US average 2.4 last week (low). Not rechecked.
+   - Why winnable: vendor pages give conflicting ranges (enVista 6 to 24 months by complexity, SphereWMS 12 to 18, Davanti 3 to 6); GlobeSoft gives 4 to 8 months for a custom WMS build.
    - People also ask: not checked.
-   - Leads to: /sectors/iot-connected-devices, /insights/iot-device-management, /blog/hardware-prototype-cost.
+   - Leads to: /services/implementation-and-delivery, /sectors/supply-chain-logistics, /blog/logistics-software-development-cost.
 
-Checked and dropped this week: "fintech app development cost" (no measurable US interest), "fixed price vs time and materials" (average 0.4), "cost to build an ai agent" (US average 0.2, UK 0 on that exact wording). "custom software development cost" (US average 8.9) is left out because /what-it-costs is the page for it; pick sector phrases instead.
+Dropped this week: healthcare, logistics and AI chatbot cost (now covered); "how to choose an engineering and r&d services company" (covered by the 23 November post); "iot platform development cost" (0), "ai proof of concept cost" (1.4), "legacy system modernization cost" (0.6), "fixed price vs time and materials" (0), "fintech software development cost" (3.2, 2 of 53 weeks).
 
 ## Evergreen backlog
 
-Same method (12 months, US, one batch of five). Top 10 and People also ask were not checked for these this week.
-
-1. technical debt for business leaders (suggested keyword: "how to reduce technical debt")
-   - Service or sector: software and systems engineering. Market: United States.
-   - Interest: busiest phrase in the batch: average 50.4 (first half 62.6, second half 38.6).
-   - Leads to: /services/technology-and-engineering, /insights/legacy-system-modernization.
+1. digital twin in manufacturing (suggested keyword: "digital twin manufacturing")
+   - Service or sector: product engineering and R&D, manufacturing. Market: United States, then United Kingdom.
+   - Interest: US average 38.4 (43 of 53 weeks); UK average 20.7, and the only UK series whose second half (26.6) is above its first (14.6).
+   - Top 10 and People also ask: not checked; check before writing.
+   - Leads to: /sectors/manufacturing, /services/product-engineering-and-rd, /sectors/iot-connected-devices.
 2. software requirements document (suggested keyword: "how to write a software requirements document")
    - Service or sector: software engineering, implementation. Market: United States.
-   - Interest: average 10.0 (first half 14.0, second half 6.1).
+   - Interest: US average 21.4 (45 of 53 weeks); UK 1.0.
+   - Top 10 and People also ask: not checked.
    - Leads to: /services/technology-and-engineering, /build-vs-buy.
 3. data migration plan
-   - Service or sector: business and operating systems (ERP). Market: United States.
-   - Interest: average 8.4 (first half 11.8, second half 5.1). Pairs with the ERP mistakes post, where data migration is a top cause of failure.
-   - Leads to: /insights/erp-integration, /blog/erp-implementation-mistakes.
+   - Service or sector: business and operating systems. Market: United States.
+   - Interest: US average 18.4 (42 of 53 weeks); UK 0.
+   - Note: write it as a plan and checklist so it does not compete with /blog/data-migration-risks; link both ways.
+   - Leads to: /insights/erp-integration, /blog/data-migration-risks, /blog/erp-implementation-mistakes.
 
-"software discovery phase" was also checked (average 0.9) and dropped.
+"how to reduce technical debt" was rechecked and scored 0 on that wording in the US and UK; drop it or try "technical debt" alone next time.
+
+## Signature ideas
+
+1. Teardown of the Microsoft 365 outage of 12 to 14 November 2026, from Microsoft's final post incident report (dated 20 November). The report says a latent defect from a July change, 14% of gateway capacity in maintenance, a Teams failover that moved worldwide traffic onto the Exchange gateway and peak North American load left more than 80% of North American servers unresponsive; Microsoft says it was not a cyberattack. Documents to open: the final report in the Microsoft 365 admin center Service Health history (incident EX1550543 / MO1550821; a public copy is at https://next.ink/wp-content/uploads/2026/11/pir_microsoft_365_11-12-2026.pdf), https://status.cloud.microsoft/, The Register (23 November), GeekWire on the final report, Ars Technica (24 November), the Guardian (16 November), Reuters on the "Code Red" memo (24 November), and https://bencane.com/posts/2026-11-25-failover-often/ (Hacker News, 323 points). Trade outlet fit: Computerworld or The Register.
+2. A full cost model for manufacturing software (a shop floor app plus ERP integration) from public data: BLS software developer pay (https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm), BLS Employer Costs for Employee Compensation (https://www.bls.gov/ncs/ect/), Panorama Consulting's 2026 ERP survey (open Panorama's own report, not a secondary quote), DualEntry's published integration bands (https://www.dualentry.com/erp-implementation-cost-calculator) and AWS IoT SiteWise and Azure IoT price pages at write time. Trade outlet fit: Manufacturing Dive or IndustryWeek.
+3. What leaving a cloud really costs once the EU Data Act bans switching charges on 12 January 2027: Regulation (EU) 2023/2854 Articles 2(36), 23 to 31 and 34 (https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R2854), the Commission's Data Act page (https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained) and FAQ, the UK CMA cloud market investigation Appendix N on egress fees (https://assets.publishing.service.gov.uk/media/688b8169fc784fa12a089071/Appendix_N_-_Egress_fees___free_switching_programmes.pdf), and AWS, Azure and Google egress price pages at write time. Trade outlet fit: Computer Weekly or ITPro.
 
 ## Next topics
 
-For the Tuesday and Thursday posts, in market priority. Check every fact on the primary source before writing; the notes below are signals.
+For the Tuesday and Thursday posts, in market priority. Check every fact on the primary source before writing.
 
-1. Bank outages and vendor breaches: what a mid-size company should change (United States)
-   - Suggested keyword: "third party vendor risk management" (or "bank outage business continuity").
-   - Why now: Google Trends US for the past week had "chase bank" at 1,000,000+ searches and "bank outage" at 500,000+ (related: "banks down today", "cyber attack"); AP reported on 17 November that a technical issue at JPMorgan Chase delayed online banking at major US banks. Separately, Reuters reported on 20 November that JPMorgan, Visa and Mastercard said third party vendors were targeted in a cyberattack, and Cybersecurity Dive (20 November) that customer data was taken. "cyberattack" also trended (100,000+, tied to a USDA breach). Confirm the outage cause from JPMorgan's own statement; the outage and the vendor hack are separate events.
-   - People also ask: not checked; use the trend wording "banks down today" and "is apple pay down" ("apple outage" also trended at 200,000+).
-   - Angle: keep it distinct from the Fireworks post (an AI vendor); this one is payments and core banking vendors and what continuity plan a finance team needs.
-   - Leads to: /sectors/financial-services, /services/technology-and-engineering, /risk-mitigation.
-2. Supply chain software that takes 18 months to go live (United States)
-   - Suggested keyword: "supply chain software implementation time".
-   - Why now: FreightWaves, 19 November: "Supply chain software has an 18-month go-live problem" (https://www.freightwaves.com/news/vantage-9-supply-chain-software-go-live). Google News also has McKinsey on the "agentic supply chain" (17 November) and Infor integrating Claude into manufacturing ERP (Techzine, 18 November).
+1. What the Microsoft 365 outage teaches about failover and depending on one vendor (United States, non-AI)
+   - Suggested keyword: "microsoft 365 outage" (or "microsoft outage business continuity").
+   - Why now: "microsoft code red" is trending in the US (20K+ searches, up 300%); "microsoft outage" was the strongest 7 day series checked, peaking on 24 November when Reuters reported Microsoft's internal "Code Red" memo. Final report dated 20 November.
+   - People also ask: "Why is Microsoft 365 not working?", "Has the Microsoft outage been fixed yet?", "Is the Microsoft outage due to a cyber attack?", "What's going on with Microsoft 365?"
+   - Leads to: /services/technology-and-engineering, /insights/what-is-vendor-lock-in. If this becomes the Sunday signature post instead, use topic 2 or 4 here.
+2. Should your product let customers' AI agents in? (United States, AI)
+   - Suggested keyword: "blocking ai agents".
+   - Why now: Reuters (23 November) on US banks tightening AI agent controls; American Banker (23 November) "Banks plan move from blocking AI agents to working with them"; CNBC (24 November) "Signal joins United Airlines, banks in limiting AI agents over customer risks"; Cloudflare "Search for Agents" (25 November); Hacker News "LLM agents work for their parent companies, not for you" (1,034 points).
    - People also ask: not checked.
-   - Angle: phased go-lives versus big bang cutovers, with the enVista and SphereWMS timeline ranges. Non-AI.
-   - Leads to: /sectors/supply-chain-logistics, /services/implementation-and-delivery.
-3. The UK supermarket fridge cyberattack and IoT security for ordinary businesses (United Kingdom)
-   - Suggested keyword: "iot security for business".
-   - Why now: "uk supermarket refrigeration cyber security" trended in the UK this week (50,000+ searches; related "fridges cyber attack"). The Guardian, 20 November: "UK operation wards off risk of cyber-attack on supermarket fridges and freezers"; CNBC, 21 November: "Europe's cyber weak spot is the everyday businesses nobody thought to protect". Reports that 40 Delhaize stores were hit come from a secondary site; confirm before using.
+   - Leads to: /services/artificial-intelligence-and-automation, /sectors/saas, /sectors/ecommerce; link /blog/ai-agent-liability and /blog/ai-agent-security-risks.
+3. When your business bank fails: an operations checklist (United States, financial services, non-AI)
+   - Suggested keyword: "what happens to my business account when a bank fails".
+   - Why now: the OCC closed United Fidelity Bank (about $5.9 billion in assets) on 27 November and the FDIC estimates a $1.83 billion cost to its fund; "united fidelity bank" trended in the US at 100K+. The FDIC also backed T-PASC third party risk standards (25 November). Regulators named no cause; reports point to bad loans, not IT, so keep it to payment continuity.
+   - People also ask: "Who gets paid first when a bank fails?", "How long can a bank freeze a business account?", "Do I lose my money if a bank fails?", "What is the $3000 bank rule?"
+   - Leads to: /sectors/financial-services, /services/business-and-operating-systems.
+4. Cloud exit fees end in the EU on 12 January 2027 (Europe and UK, non-AI)
+   - Suggested keyword: "eu data act cloud switching".
+   - Why now: six weeks to the deadline; FF News (27 November) and Legal 500 (2 November). Search interest is near zero, so this is for links and a trade pitch more than traffic.
    - People also ask: not checked.
-   - Angle: what any company with connected equipment (refrigeration, HVAC, meters) should check, with NCSC and ICO detail for the UK. Non-AI.
-   - Leads to: /sectors/iot-connected-devices, /insights/iot-device-management.
-4. Toyota, Nissan and Honda standardizing parts (United States, manufacturing)
-   - Suggested keyword: "parts standardization in manufacturing".
-   - Why now: the top Hacker News story on 22 November (1,207 points, 684 comments) was Car and Driver's "Toyota, Nissan, and Honda to standardize parts to lower costs"; Automotive News (19 November) and Nikkei Asia (18 November) reported it first.
-   - People also ask: not checked.
-   - Angle: what shared components mean for a mid-size manufacturer's engineering and supplier choices. Non-AI.
-   - Leads to: /sectors/manufacturing, /services/product-engineering-and-rd.
-5. Microsoft cloud prices up to 20% higher in some countries (India, Europe)
-   - Suggested keyword: "microsoft cloud price increase".
-   - Why now: Computerworld, 16 November: "Enterprises to pay up to 20% more for Microsoft cloud services in some countries"; TechRadar and Tech Observer report India up about 15% and China cheaper. Lower priority because the US is not named as affected; confirm which countries on Microsoft's own pages.
-   - Leads to: /services/technology-and-engineering, /build-vs-buy.
+   - Leads to: /insights/what-is-vendor-lock-in, /insights/legacy-system-modernization, /services/technology-and-engineering.
+5. Card skimming scripts on checkout pages after Black Friday (United States, ecommerce, non-AI)
+   - Suggested keyword: "checkout skimming script".
+   - Why now: Hacker News "Credit card skimming scripts using WebRTC found on popular shopping sites" (620 points, 27 November); Reuters (25 November) on retailers facing AI cyberattacks ahead of Black Friday, many uninsured. Low search volume. Check the PCI DSS 4.0 payment page requirements on the PCI Security Standards Council's own text.
+   - Leads to: /sectors/ecommerce, /services/technology-and-engineering.
 
-Considered and skipped: the Anthropic IPO (19 November; "anthropic stock" 2,000,000+ US searches) has no business decision for our readers; OpenAI's 22 November "Perplexity and Intelligence" proposal (Hacker News 513 points) is policy, not a buying decision.
+Also seen: AI assisted attacks on smaller firms ("ai cyberattack" trending in the US at 10K+, up 800%; NCSC warning reported 25 November; College Board, 29 November). Use it only with an angle distinct from /blog/ai-agent-security-risks.
 
 ## Do not repeat
 
 Covered in the last 30 days:
-- Hardware prototype cost (22 November 2026).
-- ERP implementation mistakes (21 November 2026).
-- How to measure AI ROI (20 November 2026).
-- AI agent liability and the US bank terms (19 November 2026; updated 23 November).
-- GPT-6.2 Astra vs Sol (18 November 2026).
-- AI agent security risks and California v. OpenAI (17 November 2026).
-- Qwen4-Max for business (16 November 2026).
-- Fireworks AI breach and vendor questions (15 November 2026).
-- Prebuilt AI agents vs custom builds (14 November 2026).
+- AI chatbot cost for business (29 November 2026).
+- Logistics software development cost (27 November).
+- 1Password breach (26 November).
+- Healthcare software development cost (25 November).
+- Data migration risks and Capita (24 November).
+- How to choose a product development firm (23 November).
+- Hardware prototype cost (22 November).
+- ERP implementation mistakes (21 November).
+- How to measure AI ROI (20 November).
+- AI agent liability (19 November).
+- GPT-6.2 Astra vs Sol (18 November).
+- AI agent security risks (17 November).
+- Qwen4-Max for business (16 November).
+- Fireworks AI breach (15 November).
+- Prebuilt AI agents vs custom (14 November).
 
 ## Phrases people use
 
-Reddit blocked the request again (HTTP 403), so the rest were skipped. Wording below is from People also ask, Hacker News and Google Trends.
+Reddit blocked the request (HTTP 403), so the rest were skipped. Wording below is from People also ask, related searches, Reddit threads that rank on Google, and Hacker News.
 
-- "Who is liable for AI agents?" / "Who is liable for agentic AI?" / "Who is liable for AI mistakes?" / "Could AI agents be held criminally liable?"
-- "What is the 30% rule in AI?" appeared in People also ask on three different queries (AI ROI, AI agent liability in the US and the UK). Worth a researched FAQ answer once we find a primary source for it. "What is the 10/20-70 rule for AI?" appeared on the AI ROI query.
-- "How to calculate ROI on AI?" / "What is the ROI of AI?"
-- "Are AI agents a security risk?" / "What are the top 3 AI security risks?" / "Is it safe to have an AI agent?" / "How do I secure my AI agent?"
-- "What causes ERP failure?" / "How often do ERP implementations fail?" / "Will ERP be replaced by AI?"
-- "How much should a prototype cost?" / "How much is a prototype?" / "How much would it cost for 1 prototype of my product?" (r/Entrepreneur title, 2nd on Google US)
-- "How much does it cost to build custom software?" / "How do you know how much to charge for custom software?" (Reddit title) / "How much do software developers cost?"
-- "How much does medical software cost?" / "How much does IT cost to develop a healthcare app?"
-- "Is Sol the best GPT model?" / "Is Astra the same as GPT-6?" / "Which is the best AI model for business?"
-- Google Trends wording: "banks down today", "is apple pay down", "fridges cyber attack", "is there going to be a blackout in the uk".
-- Hacker News titles: "Toyota, Nissan, and Honda to standardize parts to lower costs" (1,207 points), "What Happened to Silicon Valley?" (480), "0rwx: A simple model of AI usage, inspired by Unix permissions".
+- "How much does warehouse management software cost?" / "What are the typical startup costs for a logistics company?" / "What is logistics software development?"
+- "How much does IT cost to develop a healthcare app?" / "Can I build my own EHR system?" / "How much does medical software cost?"
+- "What is the typical yearly maintenance fee for software?" / "How much should a maintenance cost?" / "Software maintenance cost per year"
+- "What is an ERP integration?" / "Erp integration cost per month" / "Erp integration cost calculator"
+- "How much does it cost to use an AI chatbot for a website?" / "Ai chatbot cost for business per month" / "Which AI chatbot is best for business?"
+- "What should I look for in an AI agent development company?" (r/AI_Agents) / "Custom software is priced completely out of reach for most small businesses" (r/AppIdeas)
+- "What is the 30% rule for AI?" appeared again on three queries; "What is the 10/20-70 rule for AI?" on one. Still no primary source found.
+- "Is the Microsoft outage due to a cyber attack?" / "Has the Microsoft outage been fixed yet?"
+- "Who gets paid first when a bank fails?" / "How long can a bank freeze a business account?"
+- "What are the three types of prototypes?" / "What are the 7 stages of product development?"
+- Hacker News: "If you want failover to work well, use it often"; "LLM agents work for their parent companies, not for you"; "Credit card skimming scripts using WebRTC found on popular shopping sites"; "Gmail 'Send as' ends January 2027".
 
 ## Post improved this week
 
-/blog/ai-agent-liability, the only post close to page one (US 11, UK 12, Germany 7). Changes: description rewritten to state the answer; new subsection "Can a company blame the AI itself?" (Moffatt v. Air Canada, California Civil Code 1714.46 in force since 1 January 2026, the E-SIGN Act on contracts formed by electronic agents), sourced to Mayflower Specialty and Montague Law; new FAQ "Could an AI agent itself be held liable, even criminally?" from People also ask; a link to /build-vs-buy; `updated: 2026-11-23`. The EU date (8 December 2026) was rechecked on the European Commission page and is correct.
+/blog/logistics-software-development-cost, the best placed buyer post (US 8, UK 7). Changes: title now carries the range ("Logistics software development cost in 2026: $35K to $550K+"); description names TMS, WMS and fleet systems; new subsection "What does a TMS, WMS or fleet system cost?" with GlobeSoft's 19 November 2026 table by system type and its note that US or Western European teams cost two to three times its offshore based TMS range; new FAQ "How much does warehouse management software cost?" from People also ask, using GlobeSoft's 11 October 2026 WMS ranges; a link to /blog/data-migration-risks; GlobeSoft added to sources; `updated: 2026-11-30`.
 
 ## Tool notes
 
-- SerpApi searches used: 79 of 80. To stay inside the budget, the third Google page was skipped for Qwen4-Max (US, UK), Fireworks (US, UK) and AI agent security risks (UK); Google News was read through its public RSS feed instead of SerpApi's `google_news`; People also ask was not pulled for the trending topics or most backlog items; Google top 10 was not checked for most backlog items.
-- The 7-day Google Trends comparison (US and GB) was not useful: "anthropic ipo" was in the same batch and pushed every other phrase to zero. Next week, compare trending candidates without a celebrity term in the batch.
-- AI Overview citations were only visible for "custom software development cost"; other queries returned the overview behind a second request that was not made.
-- Reddit returned HTTP 403.
+- SerpApi: 72 calls in total, 64 returned results. 8 returned "Rate limit exceeded" with no data (Bing "1password breach" four times, Google UAE twice, and two later retries). Because of the rate limit, UAE, Germany and India first pages, UK pages two and three, and Bing for four of six posts were not checked.
+- Bing as called returned off topic results for both queries it answered, so Bing visibility is effectively unmeasured again.
+- Google Trends 12 month series for low volume phrases drop to 0 from about July 2026 in the US; treat the backlog interest numbers as relative volume only. The UK batch for manufacturing, fintech, IoT, AI proof of concept and ecommerce phrases returned no data.
+- The 7 day Trends batches did not show which country each result belonged to; the US and UK labels were inferred from the data.
+- Several AI Overviews came back as a deferred token without references and were not fetched.
+- Reddit returned HTTP 403. Google News was read through its public RSS feed.
