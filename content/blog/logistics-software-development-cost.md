@@ -6,7 +6,7 @@ updated: 2026-11-30
 author: Dhiraj T H
 keyword: logistics software development cost
 tags: [Cost, Logistics, Software]
-cover: { motif: bars, palette: mint }
+cover: { motif: bars, palette: mint, layout: scene }
 answer: "Logistics software development cost is usually $35,000 to $75,000 for one focused workflow, $100,000 to $220,000 for a connected platform with several modules and partner links, and $250,000 to $550,000 or more for a multi-site enterprise program, on JustSoftware's 2026 planning ranges. Integrations, team location and yearly upkeep of 15 to 25 percent of the build move the number most."
 faq:
   - q: "How much does custom logistics software development cost?"
