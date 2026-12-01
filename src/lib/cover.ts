@@ -10,6 +10,8 @@
  * the social share image.
  */
 
+import { dataArt, headlineChart, headlineStat, numberArt, sceneArt, sceneFor } from './cover-scenes';
+
 export const MOTIFS = ['network', 'bars', 'shield', 'layers', 'wave', 'flow', 'grid', 'chip', 'orbit'] as const;
 export type Motif = (typeof MOTIFS)[number];
 
@@ -50,7 +52,7 @@ const rng = (seed: number) => () => {
 };
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-export type CoverInput = { slug: string; title: string; tags: string[]; cover?: { motif?: string; palette?: string } };
+export type CoverInput = { slug: string; title: string; tags: string[]; markdown?: string; cover?: { motif?: string; palette?: string; layout?: string } };
 
 export function coverSpec(p: CoverInput) {
   const h = hash(p.slug);
@@ -207,6 +209,22 @@ export function coverSvg(p: CoverInput, opts: { animated?: boolean; label?: bool
       });
     }
   }
+
+  // Post-specific art: the post's own subject scene, its headline number, or a chart of its own data.
+  // Which one is picked varies by post, so neighbouring covers look different; the motif above is the fallback.
+  // Text-based layouts are only used when text may be drawn (the share image rasteriser has no fonts for inline SVG text).
+  const subject = sceneFor(p.title) ?? sceneFor(p.tags.join(' ')); // the title says what the post is about more precisely than its tags
+  const stat = opts.label ? headlineStat(p.markdown) : null;
+  const chart = headlineChart(p.markdown);
+  const options: string[] = [];
+  if (subject) options.push('scene');
+  if (stat) options.push('number');
+  if (chart) options.push('data');
+  const layout = p.cover?.layout && options.includes(p.cover.layout) ? p.cover.layout : options[(seed >>> 7) % Math.max(1, options.length)];
+  const tools = { c, R, A };
+  if (layout === 'scene' && subject) art = sceneArt(subject, tools, seed >>> 11);
+  else if (layout === 'number' && stat) art = numberArt(tools, stat);
+  else if (layout === 'data' && chart) art = dataArt(tools, chart);
 
   // Background texture: a few faint rules seeded per post, so even two covers with the same motif differ.
   let bgRules = '';

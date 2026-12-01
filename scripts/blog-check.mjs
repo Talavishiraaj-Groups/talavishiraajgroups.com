@@ -110,6 +110,7 @@ for (const file of files) {
     const palettes = ['signal', 'ink', 'paper', 'ember', 'mint', 'night', 'sky', 'sand'];
     if (data.cover.motif && !motifs.includes(data.cover.motif)) errors.push(`cover.motif must be one of ${motifs.join(', ')}`);
     if (data.cover.palette && !palettes.includes(data.cover.palette)) errors.push(`cover.palette must be one of ${palettes.join(', ')}`);
+    if (data.cover.layout && !['scene', 'number', 'data'].includes(data.cover.layout)) errors.push('cover.layout must be scene, number or data');
   }
   if (!Array.isArray(data.faq) || data.faq.length < 3 || data.faq.length > 6 || data.faq.some((f) => !f.q || !f.a)) errors.push('faq: 3 to 6 items, each with q and a');
   if (!Array.isArray(data.sources) || data.sources.length < 3 || data.sources.some((s) => !s.title || !/^https:\/\//.test(s.url || ''))) errors.push('sources: at least 3, each with title and https url');

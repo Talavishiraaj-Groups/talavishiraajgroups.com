@@ -436,6 +436,8 @@ You can steer the cover with an optional `cover` line in the frontmatter. Pick t
 
 Palettes: signal, ink, paper, ember, mint, night, sky, sand. Avoid using the same palette as the previous day's post, so the blog grid stays varied.
 
+Covers are now specific to each post (since 2 December 2026). The cover code picks one of three layouts per post: a scene for the post's subject (taken from the title first: logistics, healthcare, factory, hardware board, law, security breach, data migration, chatbots, a comparison, ERP modules, a checklist, growth), the post's headline number set large (the first item of its first `stats` block), or bars drawn from its own numbers (its first `chart` block). So write a strong first `stats` item (a short value of 16 characters or fewer, such as "$35K to $550K+") and a real `chart`; they become the cover. To force one layout, add `layout: scene`, `layout: number` or `layout: data` inside `cover: { }`, for example when two recent posts would otherwise look alike.
+
 ## File format
 
 File: `content/blog/<slug>.md`. The slug is the main search phrase, lowercase with hyphens, under 60 characters, no date in it.

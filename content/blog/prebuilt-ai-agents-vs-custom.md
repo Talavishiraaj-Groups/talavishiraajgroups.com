@@ -6,7 +6,7 @@ date: 2026-11-14
 updated: 2026-11-29
 author: Dhiraj T H
 tags: [AI agents, Build vs buy, Cost]
-cover: { motif: network, palette: signal }
+cover: { motif: network, palette: signal, layout: number }
 answer: "Buy a prebuilt agent when the work is common across companies, lives inside one tool you already pay for, and is priced per outcome you can predict. Build when the work depends on your own data, crosses several systems, or is the thing customers choose you for. Most mid-size teams end up doing both, and the useful decision is where to draw the line."
 faq:
   - q: "Are prebuilt AI agents cheaper than building one?"
