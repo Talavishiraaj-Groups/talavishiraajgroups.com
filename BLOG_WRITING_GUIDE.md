@@ -35,12 +35,46 @@ The firm works across many industries, not only AI, so topics come from all of w
 - **Our services**: software and systems engineering, AI and automation, product engineering and R&D (hardware, embedded, prototyping, manufacturing), business and operating systems, growth and market systems, implementation and delivery.
 - **Our sectors** (each has a page under `/sectors/`): supply chain and logistics, manufacturing, healthcare, financial services, insurance, IoT and connected devices, SaaS, ecommerce, agritech, agetech and care, research and development, biotechnology and life sciences, electric vehicles and charging, water utilities, chemical and process industries, real estate and proptech, education and edtech, construction and infrastructure, telecommunications.
 
-Aim for a mix over each month: AI is one strand, not the whole blog. Roughly half the posts should be about software, engineering, operations or a sector, with or without AI in them.
+Follow the Mix strategy below: it says which lane each day's topic comes from. AI is one strand, not the whole blog: no more than about a third of each month's posts should be led by AI.
 
 1. Look at what happened in the last 72 hours in technology and in our sectors. Use primary sources first: official announcements from companies, cloud and software vendors, release notes, regulator and government publications, standards bodies, industry associations, earnings calls. Then reputable press (Reuters, The Verge, TechCrunch, Ars Technica, FT, WSJ, Bloomberg, trade publications for the sector such as Supply Chain Dive, Manufacturing Dive, Healthcare Dive, Payments Dive, Utility Dive, Construction Dive, Finextra, and Economic Times, Mint, Inc42 for India).
 2. Pick the one development that changes a business decision for our readers. Examples: a regulation or compliance deadline in a sector (FDA, CMS, SEC, EU rules, UAE rules), a tariff or supply chain shift, a major outage or security incident, a vendor price or licensing change (cloud, ERP, CRM), a platform end of life, a new standard (for example in EV charging, healthcare data or payments), a big company's results showing where technology spend is going, a model price cut or new AI capability. Skip pure research results with no business consequence, rumours and funding gossip.
 3. Check `content/blog` so you do not repeat a topic from the last 30 days. If the obvious news is already covered, find a different angle (for example, the cost side, the UK or EU side, the risk side) or pick the next story.
 4. Follow the weekly rhythm below: most days are for buyer posts, not news.
+
+## Mix strategy: three engines
+
+Set on 1 December 2026 from the supply and demand check in `outreach/market-analysis-2026-12-01.md`: US searches for our services stepped down from July 2026 because Google's AI answers and assistants now answer many of them; UK demand for AI consulting and automation is rising; custom software, AI integration and chatbot cost searches are crowded with agencies' own "top 10" lists, while hardware and product development searches are thin; our sector cost posts reached page one within days. The blog therefore runs three engines at once, each with its own job and measure.
+
+| Engine | Job | Posts | Ads | Measured by |
+| --- | --- | --- | --- | --- |
+| Client engine | Enquiries and booked calls | Buyer posts (Mon, Wed, Fri) and cost calculators | Never | Positions and clicks on buyer phrases, enquiries whose first page is the post |
+| Traffic engine | Readers, links and AdSense income | Trending (Tue, Thu), evergreen (Saturdays), business calculators under /tools | Yes, once AdSense is approved (positions in outreach/adsense-plan.md) | Impressions, page views, ad earnings, bounce |
+| Citation engine | Being the source Google's AI answers and assistants such as ChatGPT, Gemini and Perplexity quote and name | Sunday signature posts with original numbers, calculators, and every post's short answer | Signature posts may carry ads only if they are not buyer topics | Whether assistants name or cite us (weekly check) |
+
+### Lanes by day
+
+| Day | Lane | Rule |
+| --- | --- | --- |
+| Monday, buyer | Sector cost or sector choice: "[sector] software development cost", "how to choose a [sector] software company", across our 19 sectors | The proven winner (logistics reached Google US 8 in three days). Rotate sectors; one sector per post |
+| Wednesday, buyer | Product engineering and hardware one week, business systems (ERP, CRM, operations) the next | Product and hardware is where competition is thinnest and where our one team (hardware, software and AI) is a real difference |
+| Friday, buyer | Decision posts: X vs Y, how to choose, pricing models, in-house vs agency vs offshore, India vs nearshore, timelines | Every other Friday written UK first (pounds, UK rules, UK examples), because UK demand is rising |
+| Tuesday, trending | Technology and AI news | The one AI news slot of the week |
+| Thursday, trending | Non-AI news in our sectors: security incidents, regulation and deadlines, supply chain, energy, manufacturing, finance | No AI-led story on Thursdays unless nothing else clears the bar |
+| Saturday | English evergreen, German or Spanish (see The month at a glance) | Evergreen topics with large steady monthly searches inside our fields (how something works, common mistakes, checklists), so they bring readers and ad income, and each links to a buyer post |
+| Sunday, signature | Teardown, cost model or benchmark with our own numbers | The citation engine's main fuel: original numbers are what assistants and other sites quote |
+
+AI may lead at most one buyer post a week, and about a third of all posts in a month.
+
+### Every buyer post gives a reason to contact us
+
+A reader should leave a buyer post knowing what it costs, what to do first, and why we are a sensible firm to do it with. So every buyer post carries: real ranges from named sources, a worked example, a compare or flow visual with our pick, the matching free calculator where one exists, the questions to ask any vendor (which shows we are not hiding anything), and the closing "How we would approach this" section naming the first concrete step from what the site already offers (for example a Prism decision review, or a scoped estimate). One clear next step, never several.
+
+### What makes assistants name the firm
+
+Assistants name a firm when they can tie its name to a topic from several independent places. On the site we do our part in every post and page: the name and the author on every post, the same one sentence description everywhere, answer first paragraphs with specific numbers and named sources, question headings in the words people ask, original numbers in signature posts and calculators, and `llms.txt` stating plainly when the firm is and is not a fit. Off the site, the owner's part matters as much: directory profiles (Clutch, GoodFirms and the rest in `outreach/TRACKER.md`), published trade articles under Dhiraj's name, LinkedIn posts that link the matching blog post, and genuinely helpful answers on Reddit or Quora that mention the firm only where it is relevant. Never post fake reviews, never pay for mentions presented as independent, never invent clients.
+
+The weekly review checks this every Monday by asking assistant-style questions (for example "which firm can build a hardware prototype with its software and AI", "logistics software development company for a mid-size US carrier", "who can review a build versus buy decision") and recording whether the firm is named or cited.
 
 ## Weekly rhythm: buyer, evergreen and trending
 
@@ -257,7 +291,7 @@ The same loop (real questions from Search Console, diagnose, fix with something 
 | Signature (Sun) | Fresh numbers, a clearer chart or table, and a pitch to the trade outlet it names | Our own model or teardown that nobody else has published | 30 days for links and impressions |
 | Calculators (/resources, /tools) | Title and FAQ around the exact phrase people search ("... calculator"), links from related posts | Working arithmetic with sourced figures; cost calculators end in a prefilled enquiry | 30 days |
 
-Across all types, the mix rules stay: about half the posts outside AI, services and sectors spread over the week, markets in the order US, UK, UAE, Europe, India, Dhiraj T H as the only author, no client names.
+Across all types, the Mix strategy lanes decide the topic, markets run in the order US, UK, UAE, Europe, India, Dhiraj T H is the only author, and no client names appear.
 
 What makes Google and AI assistants choose our page over a generic one, in order of weight: it answers the exact question in the first sentence under the heading, it names and links the primary document (a regulation, a contract, a price page, an official report), it adds something original (our cost model, a worked example, a judgement with reasons), and it reads like one experienced person wrote it. Use the real questions from Search Console as headings, in the searcher's own words, before inventing any.
 
