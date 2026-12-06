@@ -12,6 +12,7 @@ export const metadata: Metadata = withLegacySeo('/tools', {
 
 /** The free tools, newest first. Business calculators live under /tools; project cost calculators under /resources. */
 const tools = [
+  { href: '/tools/saas-metrics-calculator', name: 'SaaS metrics calculator', d: 'Lifetime value, LTV to CAC and the months it takes to earn back what a customer cost to win.', kind: 'Business' },
   { href: '/tools/break-even-calculator', name: 'Break-even calculator', d: 'Units and sales you need each month to cover costs, and to hit a profit target.', kind: 'Business' },
   { href: '/resources/roi-payback-calculator', name: 'ROI and payback calculator', d: 'How many months a project takes to pay for itself, and its 1 and 3 year return.', kind: 'Business' },
   { href: '/resources/software-development-cost-calculator', name: 'Software development cost calculator', d: '2026 build ranges by complexity, yearly maintenance and the three year total.', kind: 'Project cost' },
