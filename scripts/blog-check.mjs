@@ -114,7 +114,10 @@ for (const file of files) {
   }
   if (!Array.isArray(data.faq) || data.faq.length < 3 || data.faq.length > 6 || data.faq.some((f) => !f.q || !f.a)) errors.push('faq: 3 to 6 items, each with q and a');
   if (!Array.isArray(data.sources) || data.sources.length < 3 || data.sources.some((s) => !s.title || !/^https:\/\//.test(s.url || ''))) errors.push('sources: at least 3, each with title and https url');
-  if (words < 900 || words > 1900) errors.push(`body is ${words} words, needs 900 to 1900`);
+  // Sunday posts are signature posts (deep teardowns, cost models, benchmarks), which the guide sets at 1,800 to 2,600 words.
+  const signature = /^\d{4}-\d{2}-\d{2}$/.test(date) && new Date(date + 'T00:00:00Z').getUTCDay() === 0;
+  const maxWords = signature ? 2600 : 1900;
+  if (words < 900 || words > maxWords) errors.push(`body is ${words} words, needs 900 to ${maxWords}`);
   const h2 = content.match(/^## .+$/gm) || [];
   if (h2.length < 4) errors.push(`only ${h2.length} H2 sections, needs at least 4`);
   if (!h2.some((h) => h.trim().endsWith('?'))) errors.push('at least one H2 should be a question a reader would search for');
