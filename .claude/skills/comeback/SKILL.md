@@ -59,6 +59,17 @@ The owner wants links, newsjacking and inbound tracked at every comeback. The tr
 
 Report the changes in a short "Inbound and authority" note: new backlinks or listings, pitch statuses, the best newsjack idea of the week, and anything waiting on the owner.
 
+### Search and AI visibility
+
+`content/blog/_visibility.md` tracks 30 buyer questions across every search surface. The weekly review checks Google and its AI Overview for 8 of them. At each comeback, in the same Chrome (deviceId `8868367c`), add what the weekly run cannot see:
+
+1. **Perplexity.** Ask the next 3 tracked questions at perplexity.ai (no sign in). Note whether we are named, who is named, and which pages are cited.
+2. **Bing and Copilot.** Take Search Performance and AI Performance from the Bing Webmaster step above. DuckDuckGo, Yahoo and Ecosia draw on Bing's index, so Bing indexing covers them too.
+3. **Google AI Mode.** Ask 1 tracked question at google.com with AI Mode, if it shows without sign in.
+4. **ChatGPT, Claude, Gemini, Copilot app.** Count the enquiries whose "How did you hear about us" names them (the owner forwards these; no inbox access).
+
+Add a Log row and any new list, directory, Reddit or YouTube targets to `_visibility.md`, copy the list and directory targets into `outreach/TRACKER.md`, and commit `_visibility.md` with the other comeback changes. Report it under "What is working" in one line: questions checked, times named, best new target.
+
 ### Monthly calculator
 
 The owner wants one new free calculator a month under `/resources/` (pattern: `src/components/CalculatorPage.tsx` plus a calculator component). Two kinds, alternating:

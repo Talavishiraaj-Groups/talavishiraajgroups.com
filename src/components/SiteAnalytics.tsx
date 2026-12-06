@@ -7,7 +7,18 @@ import { Analytics, type BeforeSendEvent } from '@vercel/analytics/next';
 // leave that browser out of Vercel Analytics; ?notrack=0 counts it again.
 const KEY = 'tj-notrack';
 
+// Automated browsers (crawlers, uptime checks, scrapers) announce themselves through navigator.webdriver
+// or a headless user agent. They always view one page, so they inflate the bounce rate; leave them out.
+function automated() {
+  try {
+    return navigator.webdriver === true || /HeadlessChrome|Lighthouse|PhantomJS|bot|crawler|spider/i.test(navigator.userAgent);
+  } catch {
+    return false;
+  }
+}
+
 function ignored() {
+  if (automated()) return true;
   try {
     const flag = new URLSearchParams(window.location.search).get('notrack');
     if (flag === '1') localStorage.setItem(KEY, '1');

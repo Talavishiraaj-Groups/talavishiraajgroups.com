@@ -10,6 +10,32 @@ import { Reveal, SplitWords } from '@/components/motion';
 import { CtaBand, Eyebrow } from '@/components/ui';
 import { JsonLd, articleLd, breadcrumbLd, faqLd } from '@/lib/schema';
 import { withLegacySeo } from '@/lib/seo';
+import { getPosts } from '@/lib/blog';
+import { ReadNudge } from '@/components/ReadNudge';
+
+// Hand-picked next reads for each insight: the blog posts and the calculator on the same decision.
+// Readers who land here from search used to reach the end and leave; this gives them the next step.
+const SW = { href: '/resources/software-development-cost-calculator', label: 'Software cost calculator' };
+const AI = { href: '/resources/ai-integration-cost-calculator', label: 'AI integration cost calculator' };
+const ROI = { href: '/resources/roi-payback-calculator', label: 'ROI and payback calculator' };
+const READY = { href: '/resources/ai-production-readiness-checklist', label: 'AI production readiness checklist' };
+const NEXT: Record<string, { posts: string[]; tool?: { href: string; label: string } }> = {
+  'why-ai-prototypes-stall-before-production': { posts: ['prebuilt-ai-agents-vs-custom', 'how-to-measure-ai-roi', 'ai-agent-security-risks'], tool: READY },
+  'when-workflow-automation-is-worth-engineering': { posts: ['how-to-measure-ai-roi', 'prebuilt-ai-agents-vs-custom', 'ai-chatbot-cost-for-business'], tool: ROI },
+  'do-you-need-data-engineering': { posts: ['data-migration-risks', 'erp-integration-cost', 'how-to-measure-ai-roi'], tool: SW },
+  'what-ai-integration-costs': { posts: ['ai-chatbot-cost-for-business', 'prebuilt-ai-agents-vs-custom', 'how-to-measure-ai-roi'], tool: AI },
+  'what-is-ai-readiness': { posts: ['how-to-measure-ai-roi', 'ai-agent-security-risks', 'prebuilt-ai-agents-vs-custom'], tool: READY },
+  'what-is-vendor-lock-in': { posts: ['fireworks-ai-breach-ai-vendor-security', 'microsoft-365-outage-teardown', 'data-migration-risks'], tool: SW },
+  'why-ai-projects-fail': { posts: ['how-to-measure-ai-roi', 'prebuilt-ai-agents-vs-custom', 'ai-agent-liability'], tool: READY },
+  'how-to-choose-a-software-development-partner': { posts: ['freelance-developer-vs-agency', 'how-to-choose-a-product-development-firm', 'logistics-software-development-cost'], tool: SW },
+  'legacy-system-modernization': { posts: ['data-migration-risks', 'erp-implementation-mistakes', 'microsoft-365-outage-teardown'], tool: SW },
+  'supply-chain-visibility': { posts: ['logistics-software-development-cost', 'erp-integration-cost', 'data-migration-risks'], tool: SW },
+  'healthcare-interoperability': { posts: ['healthcare-software-development-cost', 'data-migration-risks', 'ai-agent-security-risks'], tool: SW },
+  'iot-device-management': { posts: ['hardware-prototype-cost', 'how-to-choose-a-product-development-firm'] },
+  'erp-integration': { posts: ['erp-integration-cost', 'erp-implementation-mistakes', 'data-migration-risks'], tool: SW },
+  'document-processing-automation': { posts: ['how-to-measure-ai-roi', 'prebuilt-ai-agents-vs-custom', 'ai-chatbot-cost-for-business'], tool: ROI },
+  'how-to-evaluate-an-ai-consulting-firm': { posts: ['how-to-measure-ai-roi', 'prebuilt-ai-agents-vs-custom', 'freelance-developer-vs-agency'], tool: AI },
+};
 
 export function generateStaticParams() {
   return insights.map((i) => ({ slug: i.slug }));
@@ -27,6 +53,9 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
   if (!a) notFound();
   const cap = capabilityByName(a.category);
   const toc = a.sections.map((s) => ({ id: slugify(s.heading), label: s.heading }));
+  const plan = NEXT[a.slug];
+  const posts = getPosts();
+  const reads = (plan?.posts ?? []).map((slug) => posts.find((p) => p.slug === slug)).filter((p): p is NonNullable<typeof p> => !!p);
   const more = insights.filter((x) => x.slug !== a.slug && x.category === a.category).slice(0, 3);
 
   // Most section headings are questions with the answer directly underneath; expose them as an FAQ for answer engines.
@@ -101,6 +130,29 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
                   </section>
                 ))}
               </div>
+              {(reads.length > 0 || plan?.tool) && (
+                <nav aria-label="Read next" className="mt-14">
+                  <p className="text-[13px] text-muted">Read next</p>
+                  <ul className="mt-3 divide-y divide-line border-y border-line">
+                    {plan?.tool && (
+                      <li>
+                        <Link href={plan.tool.href} className="group flex items-start justify-between gap-4 py-4">
+                          <span className="text-[17px] font-medium leading-snug tracking-tight text-signal">Free tool: {plan.tool.label}</span>
+                          <span aria-hidden className="mt-0.5 text-signal">→</span>
+                        </Link>
+                      </li>
+                    )}
+                    {reads.map((m) => (
+                      <li key={m.slug}>
+                        <Link href={`/blog/${m.slug}`} className="group flex items-start justify-between gap-4 py-4">
+                          <span className="text-[17px] font-medium leading-snug tracking-tight group-hover:text-signal">{m.title}</span>
+                          <span aria-hidden className="mt-0.5 text-ink/40 group-hover:text-signal">→</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              )}
               {cap && (
                 <div className="mt-16 rounded-3xl border border-line bg-paper2/60 p-8">
                   <Eyebrow className="mb-3">Where this work sits</Eyebrow>
@@ -131,6 +183,7 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
         </section>
       )}
 
+      <ReadNudge next={plan?.tool ? { href: plan.tool.href, label: plan.tool.label } : undefined} ask="/contact" />
       <CtaBand title="Weighing a decision like this one?" body="Describe the situation and we will tell you how we would approach it." />
     </>
   );
