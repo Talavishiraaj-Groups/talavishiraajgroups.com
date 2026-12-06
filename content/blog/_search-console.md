@@ -2,89 +2,87 @@
 
 Real numbers from Google Search Console for the domain property talavishiraajgroups.com, copied in by the owner's assistant during each catch up. The weekly review and the daily writer should trust this over estimates.
 
-Last updated: 2026-11-29 (last 28 days, the latest Google had on the evening of 29 November). Earlier readings: 514 impressions to 19 November, 881 on 23 November, 1,860 on 25 November.
+Last updated: 2026-12-06 (last 28 days, data to 4 December). Earlier readings: 514 impressions to 19 November, 881 on 23 November, 1,860 on 25 November, 3,020 on 29 November.
 
 ## Totals, last 28 days
 
 | Clicks | Impressions | Click rate | Average position |
 | --- | --- | --- | --- |
-| 28 | 3,020 | 0.9% | 9.0 |
+| 46 | 6,350 | 0.7% | 11.1 |
 
-Trend: impressions 881, 1,860, now about 3,020; clicks 13, 22, now 28; average position 9.1, 8.5, now 9.0. 229 queries and 62 pages now earn impressions. The click rate is falling (1.5%, 1.2%, now 0.9%) because impressions grow faster than clicks: most new impressions sit low on page one or on page two.
+Trend: impressions more than doubled in a week (3,020 to 6,350); clicks 28 to 46. 448 queries and 75 pages earn impressions. The click rate keeps falling (0.9% to 0.7%) because most new impressions sit on long questions where Google's AI answers respond first, and on page two.
 
 ## By country
 
-| Country | Clicks | Impressions |
-| --- | --- | --- |
-| India | 8 | 355 |
-| United States | 6 | 914 |
-| Pakistan | 3 | 65 |
-| United Kingdom | 1 | 129 |
-| United Arab Emirates | 1 | 73 |
-| Netherlands | 1 | 67 |
-| Malaysia | 1 | 60 |
-| Egypt | 1 | 44 |
-| South Korea | 1 | 34 |
-| Romania | 1 | 26 |
+| Country | Clicks | Impressions | Position |
+| --- | --- | --- | --- |
+| India | 10 | 595 | 9.2 |
+| United States | 9 | 2,077 | 11.7 |
+| Germany | 4 | 186 | 8.7 |
+| United Kingdom | 3 | 362 | 11.5 |
+| Pakistan | 3 | 140 | 15.1 |
+| Netherlands | 2 | 122 | 6.9 |
+| Canada | 2 | 104 | 7.9 |
+| Vietnam | 1 | 91 | 21.9 |
+| Malaysia | 1 | 89 | 8.1 |
+| Egypt | 1 | 74 | 6.9 |
 
-The United States grew from 541 to 914 impressions, the UK from 80 to 129 and the UAE from 48 to 73. US clicks are flat at 6. India's clicks are still mostly searches for our own name. Judge market progress on non brand impressions and clicks, US first.
+The United States grew from 914 to 2,077 impressions and 6 to 9 clicks; the UK from 129 to 362. Germany jumped from 29 to 186 impressions and 4 clicks within days of the first German post. 149 countries in all.
 
 ## Top queries
 
-| Query | Clicks | Impressions | Notes |
-| --- | --- | --- | --- |
-| talavishiraaj groups | 2 | 8 | Brand |
-| astra vs sol | 1 | 103 | GPT-6.2 comparison post |
-| sol vs astra | 1 | 47 | GPT-6.2 comparison post |
-| 6.2 astra vs sol | 1 | 12 | GPT-6.2 comparison post |
-| sol vs astra chatgpt | 1 | 3 | GPT-6.2 comparison post |
-| gpt sol 6.2 vs astra 6.2 | 1 | 1 | GPT-6.2 comparison post |
-| ai integration cost | 0 | 41 | Best non brand buyer phrase; /insights/what-ai-integration-costs and the new calculator |
-| how many companies use fireworks ai? | 0 | 39 | Fireworks breach post |
-| gpt astra vs sol | 0 | 26 | GPT-6.2 comparison post |
-| 6.2 astra vs 6.2 sol | 0 | 20 | GPT-6.2 comparison post |
+| Query | Clicks | Impressions | Position | Notes |
+| --- | --- | --- | --- | --- |
+| astra vs sol | 1 | 112 | 6.8 | GPT-6.2 comparison post |
+| sol vs astra | 1 | 60 | 9.7 | GPT-6.2 comparison post |
+| gpt sol vs astra | 0 | 51 | 5.5 | GPT-6.2 comparison post |
+| how many companies use fireworks ai? | 0 | 45 | 7.2 | Fireworks breach post |
+| healthcare app development cost | 0 | 38 | 19.3 | Healthcare cost post; buyer phrase on page two |
+| gpt astra vs sol | 0 | 35 | 6.0 | GPT-6.2 comparison post |
+| 6.2 astra vs sol | 1 | 12 | 7.6 | GPT-6.2 comparison post |
+| talavishiraaj groups | 1 | 5 | 1.8 | Brand |
 
 ## Top pages
 
-| Page | Clicks | Impressions |
-| --- | --- | --- |
-| /blog/gpt-6-2-astra-vs-sol | 11 | 1,662 |
-| / | 6 | 65 |
-| /blog/ai-agent-liability | 3 | 434 |
-| /careers/sales-closer | 2 | 33 |
-| /insights/what-ai-integration-costs | 1 | 80 |
-| /careers | 1 | 11 |
-| /case-studies/founder-operations-cockpit | 1 | 10 |
-| /products | 1 | 8 |
-| /services/product-engineering-and-rd | 1 | 4 |
-| /careers/business-development-executive | 1 | 2 |
-
-The GPT-6.2 post (1,662 impressions, 11 clicks) is still more than half of everything, with a click rate under 1%: its title and description should promise a direct verdict. The AI agent liability post keeps rising (261 to 434 impressions, 3 clicks) since its 23 November update. Careers pages now earn clicks too.
+| Page | Clicks | Impressions | Position |
+| --- | --- | --- | --- |
+| /blog/gpt-6-2-astra-vs-sol | 14 | 2,810 | 9.0 |
+| / | 6 | 83 | 6.3 |
+| /blog/ai-agent-liability | 5 | 821 | 9.9 |
+| /blog/healthcare-software-development-cost | 4 | 259 | 12.5 |
+| /de/blog/produkthaftung-ki-software | 4 | 169 | 8.4 |
+| /blog/anthropic-encryption-post-quantum | 3 | 516 | 15.4 |
+| /careers/sales-closer | 2 | 78 | 9.7 |
+| /blog/hardware-prototype-cost | 2 | 55 | 8.3 |
+| /blog/prebuilt-ai-agents-vs-custom | 1 | 213 | 10.2 |
+| /insights/what-ai-integration-costs | 1 | 91 | 15.5 |
 
 ## Queries by page
 
-Read 30 November 2026 from Search Console (last 28 days, data to 28 Nov). Use these real questions as H3 headings when improving the page.
+Read 6 December 2026 (last 28 days, data to 4 December). Use these real questions as H3 headings when improving the page.
 
-/blog/ai-agent-liability (464 impressions, 3 clicks, average position 8.6). Long questions rank far better than the head term:
+/blog/ai-agent-liability (821 impressions, 5 clicks, position 9.9). After the 30 November update the specific questions rank 3 to 5; clicks stay low because Google's AI answer responds first:
 
-| Query | Impressions | Position |
-| --- | --- | --- |
-| who is liable if an ai assistant tells customers the wrong fees or charges for our loan products? | 15 | 6.0 |
-| ai agent liability | 15 | 22.3 |
-| should exchanges be liable for ai agent mistakes? | 8 | 6.0 |
-| who is liable when an ai agent makes an unauthorized purchase? | 7 | 2.7 |
-| who is responsible when an ai agent trades badly in the uae? | 7 | 8.4 |
-| what brand and liability risks do we face when a third-party ai agent talks to our customers, and which tools reduce them? | 6 | 4.2 |
-| what happens if a treasury ai agent makes a mistake | 6 | 17.8 |
-| agentic payment liability | 2 | 6.0 |
-| ai agent liability insurance | 2 | 19.5 |
-| follow ups: navy federal, paypal, usaa, other countries | 1 each | 4 to 16 |
+| Query | Impressions | Position | Answered in the post? |
+| --- | --- | --- | --- |
+| ai agent liability | 26 | 20.0 | Head term, held by law firms |
+| who is liable if an ai assistant tells customers the wrong fees or charges for our loan products? | 25 | 4.5 (was 6.0) | Yes |
+| who is liable when an ai agent makes an unauthorized purchase? | 21 | 3.8 (was 2.7) | Yes |
+| what are the risks of using ai agents in accounts payable? | 13 | 5.6 | No: add |
+| who is accountable when an ai voice agent harms a customer, the firm or the vendor? | 13 | 8.6 | No: add |
+| should exchanges be liable for ai agent mistakes? | 12 | 4.9 (was 6.0) | Yes |
+| what happens if a treasury ai agent makes a mistake | 11 | 13.5 (was 17.8) | Yes |
+| who is responsible when an ai agent trades badly in the uae? | 10 | 6.4 (was 8.4) | Yes |
+| retail ai chatbot consumer law | 10 | 11.0 | Partly (wrong fees); add consumer law |
+| if my ai agent loses money on a trade, can i blame the exchange or the ai company | 6 | 3.2 | Yes |
 
-All of these were answered as H3 questions on 30 Nov 2026. Judge the result from 14 Dec.
+/de/blog/produkthaftung-ki-software (169 impressions, 4 clicks, position 8.4, live since 30 November): "produkthaftung software" 7 at 44.9, "produkthaftung ki" 3 at 7.7, "software haftung" 2 at 5.5. German posts get Google results in days; keep the German Saturdays.
 
-/blog/gpt-6-2-astra-vs-sol (1,740 impressions, 11 clicks, position 7): readers in 84 countries, mostly consumers comparing the two ChatGPT models; US position 15.1 (34 impressions). Title changed 29 Nov; do not change again before 13 Dec.
+/blog/gpt-6-2-astra-vs-sol (2,810 impressions, 14 clicks, position 9.0): mostly consumers comparing ChatGPT models. Title changed 29 Nov; judge from 13 Dec.
 
-/blog/hardware-prototype-cost (27 impressions, 1 click, position 9.9): queries "cost of prototype" and "cost of a prototype" at 20 to 21. Too little data; recheck after 13 Dec.
+/blog/healthcare-software-development-cost (259 impressions, 4 clicks, position 12.5): "healthcare app development cost" 38 at 19.3. Worth an "app" section and title test after 21 days.
+
+/blog/anthropic-encryption-post-quantum (516 impressions in five days, position 15.4): trending post doing its job (reach).
 
 ## Indexing
 
