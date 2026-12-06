@@ -11,6 +11,8 @@ export type CaseStudy = {
   recurs: string[];
   before: string[];
   after: string[];
+  /** Shown in the Engagement box; defaults to Anonymized. */
+  published?: string;
 };
 
 export const cases: CaseStudy[] = [
@@ -139,6 +141,28 @@ export const cases: CaseStudy[] = [
     recurs: ['SaaS', 'Ecommerce', 'Supply chain and logistics'],
     before: ['High drop-off', 'Inconsistent quality', 'Leaks nobody could see'],
     after: ['Explicit funnel stages', 'Rubrics from real top performers', 'Automated candidate comms'],
+  },
+  {
+    slug: 'own-website-search-and-ai-visibility',
+    category: 'Web Engineering',
+    context: 'Our own website',
+    title: 'Building our own website to win search and AI answers',
+    dek: 'We rebuilt talavishiraajgroups.com as a fast, research-led site that publishes a sourced post every day and is readable by search engines and AI assistants alike.',
+    result: 'Google impressions grew from 514 to 6,350 over 28 day windows between 19 November and 4 December 2026.',
+    metric: { value: '12×', label: 'Google impressions in about two weeks' },
+    sections: {
+      context: 'This is our own site, so every number here is ours to publish. We sell to buyers in the United States, the United Kingdom, the UAE, Europe and India, most of whom now research through Google and AI assistants before they ever fill in a form.',
+      problem: 'The old site described what we do but gave a searcher nothing to land on: no answers to the cost, risk and build or buy questions buyers actually type, no data an assistant could quote, and no way to tell which page an enquiry came from.',
+      designed: 'A Next.js 15 site on Vercel with about 160 statically generated pages: service, sector and insight pages, a daily blog with a quality gate that checks sources, length, readability and keyword use before anything publishes, five free calculators, and a German blog with hreflang links. Covers and share images are drawn in code rather than stored as image files, so pages stay light. Every article carries Article, BreadcrumbList and FAQPage structured data, and the whole site is published for assistants as llms.txt, llms-full.txt and a Markdown copy of every post.',
+      implemented: 'Publishing runs on a schedule: a writer routine researches and publishes one post a day against the guide, a weekly routine reads rankings and trends and sets the topics for the week after, and every change is submitted to Bing and other engines through IndexNow. Every enquiry email carries the first page the visitor saw and traffic source, so we can see which content brings conversations. Ads consent follows Google Consent Mode v2, with personalised ads left to the visitor.',
+      outcome: 'In Google Search Console, impressions rose from 514 in the 28 days to 19 November to 6,350 in the 28 days to 4 December 2026, across 149 countries, with 46 clicks. Specific buyer questions on AI agent liability rank 3rd to 5th, and the first German post reached 169 impressions within days of going live. It is early data and we publish it as it stands, including a click rate that is still low because AI answers sit above many results.',
+      why: 'Search and AI assistants reward the page that answers the exact question with sources they can check. Building the site as a system for producing and measuring those answers, rather than as a brochure, is what moved the numbers.',
+    },
+    capabilities: ['Technology & Engineering', 'Growth & Market Enablement'],
+    recurs: ['SaaS', 'Ecommerce', 'Healthcare', 'Supply chain and logistics'],
+    before: ['Brochure pages', 'No answers to buyer questions', 'Enquiries with no known source'],
+    after: ['A sourced post every day', 'Readable by search and AI assistants', 'Every enquiry tagged with its source'],
+    published: 'Our own site, named',
   },
 ];
 

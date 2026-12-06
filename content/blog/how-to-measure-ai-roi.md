@@ -2,7 +2,7 @@
 title: "How to measure AI ROI before and after you build"
 description: "How to measure AI ROI with one business number, a baseline and the full cost, plus a worked example showing why time saved is not money saved."
 date: 2026-11-20
-updated: 2026-11-24
+updated: 2026-12-06
 author: Dhiraj T H
 keyword: how to measure ai roi
 tags: [Cost, AI strategy, ROI]
@@ -15,6 +15,8 @@ faq:
     a: "It is BCG's rule of thumb for where AI effort should go: 10% on algorithms, 20% on technology and data, and 70% on people, organization and processes. For ROI it means the change work is the largest cost, so leave it out and your numbers will look better than they are."
   - q: "How long does it take to see ROI from AI?"
     a: "Hours saved show up as soon as people use the tool, but AI that supports decisions can take years to show up in results, as IBM notes. Plan to judge most projects over 12 months, and set the review dates before launch."
+  - q: "How do you measure AI ROI beyond usage metrics and seat counts?"
+    a: "Usage and seat counts show that people open the tool, not that it pays. Track the business number the tool should move for the teams that use it, against a similar team that does not, and count the hours saved only where they went into work that earns or saves money."
   - q: "Why do so many AI projects fail to show ROI?"
     a: "Mostly because the value was never defined. Gartner found that at least 50% of generative AI projects were abandoned after proof of concept by the end of 2025, citing poor data, weak risk controls, rising costs or unclear value. Picking the business number first fixes the last of those."
 sources:
@@ -57,6 +59,32 @@ Decide what success looks like in money before anyone writes code, then measure 
 The comparison team matters more than it sounds. People are poor judges of their own speed. In a [2025 trial by the research group METR](https://newmindpartners.com/en/blog-the-productivity-evidence-is-uneven), experienced developers took 19% longer on tasks with AI while believing it had made them faster. A side by side comparison stops that kind of error from reaching your business case.
 
 If you are still pricing the build itself, our guide to [what AI integration costs](/insights/what-ai-integration-costs) gives published ranges by company size.
+
+## How do you measure AI ROI beyond usage metrics and seat counts?
+
+Usage tells you people open the tool. It does not tell you the tool pays. A dashboard showing 80% of seats active can sit on top of a team whose costs have not moved.
+
+Swap each usage number for an outcome number from the same team:
+
+| Usage metric (shows adoption) | Outcome metric (shows ROI) |
+| --- | --- |
+| Active seats or weekly users | Cost per ticket, invoice or order handled |
+| Prompts or chats per user | Tickets closed per person per week |
+| Hours saved, as reported by staff | Overtime, contractor or hiring spend avoided |
+| Documents or drafts generated | Cycle time: days to close, quote or ship |
+
+Keep the usage numbers, because a tool nobody opens cannot pay back. Just do not put them in the ROI line.
+
+### How do you measure AI ROI after go-live?
+
+Run the same measurement you set up before launch, on a fixed calendar:
+
+1. In the first month, check that the business number is being captured the same way as the baseline. Changed definitions ruin more comparisons than bad models do.
+2. At 3 months, compare the pilot team with the comparison team. This is the first fair read.
+3. At 6 months, check whether the gain is holding. This is where BCG saw early efficiency gains fade.
+4. At 12 months, put the full year's value against the full year's cost, including upkeep and usage fees that grew with adoption.
+
+If a vendor's AI tool is involved, ask for its own usage and outcome reports, but reconcile them with your numbers. Vendors count resolutions and active users their way.
 
 ## A worked example: AI for a 10 person support team
 

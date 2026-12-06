@@ -1,9 +1,9 @@
 ---
-title: "Prebuilt AI agents vs custom: when to buy, when to build"
+title: "Prebuilt AI agents vs custom builds: costs and when to build"
 description: "Prebuilt AI agents vs custom builds: buy when the work is common and lives in one tool, build when it runs on your own data or crosses systems. How to decide."
 keyword: prebuilt ai agents vs custom
 date: 2026-11-14
-updated: 2026-11-29
+updated: 2026-12-06
 author: Dhiraj T H
 tags: [AI agents, Build vs buy, Cost]
 cover: { motif: network, palette: signal, layout: number }
@@ -11,6 +11,8 @@ answer: "Buy a prebuilt agent when the work is common across companies, lives in
 faq:
   - q: "Are prebuilt AI agents cheaper than building one?"
     a: "Usually at the start, and not always later. A prebuilt agent has no build cost, but per resolution or per seat pricing grows with volume. Work out the monthly cost at the volume you expect in a year, then compare it with a one off build plus running costs."
+  - q: "When do I need my own AI agent instead of a prebuilt assistant?"
+    a: "When the job depends on data or rules only your company has, when it must act across several of your systems, or when per resolution fees at your volume cost more than owning a build. If none of those is true, a prebuilt assistant inside a tool you already pay for is the cheaper and safer start."
   - q: "How many prebuilt agents does IBM and Microsoft's Imagine Enterprise include?"
     a: "IBM says its consulting arm brings more than 6,000 AI agents and assets to the platform, announced on 10 November 2026. The first industry frameworks cover financial services, insurance and retail, and clients reach it through an IBM Consulting engagement or self managed options."
   - q: "What does Zendesk charge for its employee service AI agents?"
@@ -22,6 +24,10 @@ sources:
     url: "https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation"
   - title: "Zendesk: The general availability of employee service AI agents"
     url: "https://support.zendesk.com/hc/en-us/articles/11302848656922-Coming-soon-The-general-availability-of-employee-service-AI-agents"
+  - title: "Tidio: Chatbot pricing, how much does a chatbot cost (November 2026)"
+    url: "https://www.tidio.com/blog/chatbot-pricing/"
+  - title: "Intercom: Pricing"
+    url: "https://www.intercom.com/pricing"
   - title: "SecurityBrief Asia: Island launches enterprise browser to control AI agents"
     url: "https://securitybrief.asia/story/island-launches-enterprise-browser-to-control-ai-agents"
 ---
@@ -61,6 +67,22 @@ There is a middle path that suits a lot of mid-size teams: buy the platform, bui
   { "name": "Build custom", "tag": "Your edge", "points": ["Depends on knowledge only you have", "Moves across several of your systems in one go", "Doing it well is why customers pick you"] }
 ], "verdict": "Buy the platform and build the part that is yours, unless the job is generic enough to buy outright." }
 ```
+
+## Custom agent builder vs prebuilt AI assistant: what is the difference?
+
+People use three different things under the name "AI agent", and they cost and behave differently.
+
+- A prebuilt assistant is a finished agent inside a product, such as Zendesk's employee service agents or Intercom's Fin. You switch it on, point it at your help content and pay per seat or per resolution.
+- An agent builder is a platform where your team assembles its own agent from parts: Copilot Studio is one example. The vendor hosts it; you write the instructions, connect your data and choose the actions it may take.
+- A custom build is your own code on a model provider's API, in your own cloud. You own every line and every running cost.
+
+The difference that matters most is who owns the logic. With a prebuilt assistant the vendor decides how it reasons and what it can touch. With a builder you decide, but inside the vendor's limits. With a custom build nothing limits you except your budget and your team.
+
+### AI agent platform vs custom build: what does each cost?
+
+Prebuilt agents bill per use. Intercom charges $0.99 for each conversation Fin resolves, on top of seats. A custom build costs upfront: [Tidio's November 2026 survey](https://www.tidio.com/blog/chatbot-pricing/) puts an AI chatbot that answers from your own content at $30,000 to $120,000, with 15% to 20% a year to maintain.
+
+So the line crosses on volume. In our [AI chatbot cost model](/blog/ai-chatbot-cost-for-business), a $75,000 build overtakes Intercom somewhere above 5,000 chats a month. Below about 2,000 a month, renting wins easily.
 
 ## What does per resolution pricing cost a 200 person company?
 

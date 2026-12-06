@@ -99,6 +99,7 @@ The firm writes a blog and free calculators under its own name, with sources on 
 - [Automating Decision-Heavy Workflows](https://www.talavishiraajgroups.com/case-studies/decision-heavy-workflow-automation): Manual expert decisions were mapped, codified and selectively automated without losing human control. Shorter cycle times and less variability on routine decisions.
 - [AI-Assisted Live Operations Layer](https://www.talavishiraajgroups.com/case-studies/live-operations-visibility-layer): Static reports were replaced with a live view of key events, anomalies and next-action cues. Faster response to issues and shared situational awareness across locations.
 - [Structured Sales Hiring Engine](https://www.talavishiraajgroups.com/case-studies/structured-sales-hiring-engine): High-volume, commission-based hiring was treated as a measurable funnel with explicit stages and rubrics. Higher-quality shortlists with less coordination overhead.
+- [Building Our Own Website for Search and AI Answers](https://www.talavishiraajgroups.com/case-studies/own-website-search-and-ai-visibility): The one named case study, about the firm's own site: a Next.js build with a daily sourced blog, five calculators and llms.txt; Google impressions grew from 514 to 6,350 over 28 day windows between 19 November and 4 December 2026.
 
 ## Writing and reference
 
@@ -122,6 +123,20 @@ The firm writes a blog and free calculators under its own name, with sources on 
 - [Engineering Reference Resources](https://www.talavishiraajgroups.com/resources): Checklists and reference material our teams use on real engagements, published in full and free to adapt. Written to be useful whether or not you ever work with us.
 - [AI Production Readiness Checklist](https://www.talavishiraajgroups.com/resources/ai-production-readiness-checklist): A working checklist for taking an AI system from prototype to production: interface contracts, failure behavior, evaluation, observability, rollout and ownership. Free to use and adapt.
 
+## Free calculators
+
+Each runs in the browser, shows its formula and sources, and needs no sign up. Cost figures are published market ranges, not the firm's prices.
+
+- [Software Development Cost Calculator](https://www.talavishiraajgroups.com/resources/software-development-cost-calculator): Three questions give what published 2026 benchmarks say custom software costs to build, how long it takes, and its three year cost with maintenance.
+- [AI Integration Cost Calculator](https://www.talavishiraajgroups.com/resources/ai-integration-cost-calculator): Three questions give what published market figures say a first AI integration costs, how much of it is integration work, and its three year cost.
+- [ROI and Payback Calculator](https://www.talavishiraajgroups.com/resources/roi-payback-calculator): Return on investment and months to payback for a software or AI project, from the visitor's own numbers.
+- [Break-even Calculator](https://www.talavishiraajgroups.com/tools/break-even-calculator): Units and revenue needed to break even from fixed costs, price and variable cost per unit.
+- [SaaS Metrics Calculator](https://www.talavishiraajgroups.com/tools/saas-metrics-calculator): Customer lifetime value, LTV to CAC ratio, months to recover acquisition cost and yearly churn, against David Skok's SaaS Metrics 2.0 guidelines.
+
+## In other languages
+
+- [Blog auf Deutsch](https://www.talavishiraajgroups.com/de/blog): German posts for buyers in Germany, Austria and Switzerland, starting with product liability for AI and software under the 2026 Produkthaftungsgesetz.
+
 ## Company
 
 - [About Talavishiraaj Groups | Technology and Engineering](https://www.talavishiraajgroups.com/about): Talavishiraaj Groups works across research, technology, AI, engineering, and product development. Learn how we work, what we build, and who leads our team.
@@ -138,3 +153,4 @@ The firm writes a blog and free calculators under its own name, with sources on 
 - [Risk and Mitigation Framework](https://www.talavishiraajgroups.com/risk-mitigation): The governance framework covering delivery quality, risk identification, escalation paths, quality review and the recovery actions available if an engagement falls below standard.
 - [Confidentiality and Data Handling](https://www.talavishiraajgroups.com/data-handling): How client information, documents and research data are handled: confidentiality commitments, access controls, third party platforms and retention practices.
 - [Intellectual Property Policy](https://www.talavishiraajgroups.com/ip-policy): How intellectual property is owned, licensed and protected across engagements, covering client materials, our proprietary methods and deliverables.
+- [Disclaimer](https://www.talavishiraajgroups.com/disclaimer): How to read the site's posts, cost figures, calculators and case studies: general information, not professional advice; published ranges, not quotes.

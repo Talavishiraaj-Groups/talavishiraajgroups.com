@@ -8,6 +8,9 @@ import { track } from '@vercel/analytics';
 import { ease } from './motion';
 import { describeSource, getSource } from './Attribution';
 
+// Self-reported source: AI assistants often send visitors with no referrer, so ask.
+const HEARD = ['Google search', 'Bing search', 'ChatGPT', 'Claude', 'Perplexity', 'Gemini or Copilot', 'LinkedIn', 'A colleague or referral', 'Other'];
+
 const topics = [
   'Technology & Engineering',
   'Artificial Intelligence & Automation',
@@ -64,7 +67,11 @@ export function ContactForm({
             company: get('org'),
             phone: get('phone'),
             service: mode === 'book' ? 'Call booking' : service || topic,
-            message: mode === 'book' ? `Booking a call. What they would like to talk about: ${get('message')}` : get('message'),
+            message:
+              (mode === 'book' ? `Booking a call. What they would like to talk about: ${get('message')}` : get('message')) +
+              (get('heard') ? `
+
+How they heard about us: ${get('heard')}` : ''),
             website: get('website'),
             ...src,
           };
@@ -148,6 +155,19 @@ export function ContactForm({
             ))}
           </div>
         </fieldset>
+      )}
+      {mode !== 'community' && (
+        <label className="mt-6 block">
+          <span className="mb-2 block text-[13px] text-muted">How did you hear about us? (optional)</span>
+          <select name="heard" defaultValue="" className="min-h-[48px] w-full rounded-xl border border-ink/15 bg-white px-4 text-[15px] outline-none focus:border-signal">
+            <option value="">Choose one</option>
+            {HEARD.map((h) => (
+              <option key={h} value={h}>
+                {h}
+              </option>
+            ))}
+          </select>
+        </label>
       )}
       <label className="relative mt-6 block">
         <textarea name="message" required maxLength={5000} rows={mode === 'contact' ? 6 : 4} className={field + ' resize-none'} placeholder={placeholder} defaultValue={defaultMessage} key={defaultMessage} />

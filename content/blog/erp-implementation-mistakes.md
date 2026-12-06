@@ -2,6 +2,7 @@
 title: "ERP implementation mistakes and how to avoid them"
 description: "The ERP implementation mistakes that cause overruns and low adoption, what the 2026 Panorama survey found, and a checklist to run before you sign."
 date: 2026-11-21
+updated: 2026-12-06
 author: Dhiraj T H
 keyword: erp implementation mistakes
 tags: [ERP, Operations, Implementation]
@@ -14,6 +15,8 @@ faq:
     a: "In Panorama's 2026 survey of 170 organizations, the median project timeline was 9 months. Your own timeline depends on the number of modules and how much you customize, so ask any vendor to show you the plan month by month."
   - q: "Should we replace our ERP or fix how we use it?"
     a: "Check usage first. IMEC, an advisory group for manufacturers, says many manufacturers replace a capable system and then see the same problems return, because the data and process issues were never fixed. If the problems are bad data, spreadsheet workarounds and no clear owners, a new system will inherit them."
+  - q: "What are the main people issues in ERP projects?"
+    a: "An absent executive sponsor, department heads who protect their old process, key users who are too busy to test, and training squeezed into the last week. Panorama's 2026 survey found organizational issues were the top reason for schedule overruns, and Prosci found human factors matter 6 times more than technical ones."
   - q: "Why do ERP projects go over budget?"
     a: "In Panorama's 2026 survey, the most common reason was an unexpected need for additional technology. Panorama links that to poor system selection, where gaps show up late and teams add tools, scope or custom builds to cover them."
 sources:
@@ -55,6 +58,32 @@ There are eight that show up again and again across Prosci's research and Panora
 | No plan for after go-live | The team disbands the day the system goes live | Budget for support, fixes and a 3 and 6 month review |
 
 [Prosci lists most of these](https://www.prosci.com/blog/why-do-erp-implementations-fail) as causes of failure, and its guidance on customization is plain: replicating legacy processes in a new system adds cost, complexity and a long-term maintenance burden.
+
+## What are the people issues in ERP projects?
+
+They are the mistakes that do the most damage, because they hide inside the schedule rather than the budget. Prosci's research puts human factors at 6 times the weight of technical ones, and Panorama's 2026 survey names organizational issues as the top reason projects run late. In practice they look like this:
+
+| People issue | How it shows up in the project | What to do |
+| --- | --- | --- |
+| No real executive sponsor | Design disputes wait weeks for a decision | Name one sponsor who can settle cross-department arguments within a week |
+| Departments defending old processes | Requests to copy the old screens and reports | Ask "what decision does this report support?" before approving any copy |
+| Key users with no time | Testing done by IT or the vendor instead | Free 20% to 30% of each key user's week during design and testing, in writing |
+| Training left to the end | One session before go-live, then help desk overload | Train in short rounds from the first configured screens onward |
+| Nobody owns the data | Errors bounce between sales, finance and operations | Give every master data set a named owner with authority to fix it |
+
+The 20% to 30% figure is our working rule, not a survey number. Use whatever share your plan needs, but write it down and get it signed by each department head. Time that is not agreed in advance disappears the first busy week.
+
+### ERP mistakes by phase
+
+Most of the eight mistakes start earlier than they show. Catch them at the phase where they are cheap:
+
+- Selection: wrong fit and vague goals. Fix with measurable targets and a demo built on your own data.
+- Design: heavy customization and missing data owners. Fix by challenging every change to standard workflows.
+- Build and migration: dirty data. Fix with trial migrations and counts that finance signs off.
+- Testing: thin testing. Fix by having daily users run real transactions end to end.
+- Go-live and after: no support plan. Fix with a funded support period and the 3 and 6 month reviews.
+
+Integrations sit across all five phases. If your ERP has to talk to an ecommerce store, a warehouse system or a CRM, our breakdown of [ERP integration cost](/blog/erp-integration-cost) shows what each connection typically costs.
 
 ## Why do ERP projects run over budget and schedule?
 

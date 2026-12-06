@@ -1770,5 +1770,74 @@
     "x": "The privacy policy sets out what we collect when you contact us, how long it is kept and your rights over it."
    }
   ]
+ },
+ "disclaimer": {
+  "title": "Disclaimer",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Last Updated: December 2026"
+   },
+   {
+    "t": "p",
+    "x": "This page explains how to read what Talavishiraaj Groups publishes on this website: blog posts, insights, cost guides, calculators and case studies."
+   },
+   {
+    "t": "h2",
+    "x": "1. General information, not advice"
+   },
+   {
+    "t": "p",
+    "x": "Our articles explain technology, cost, security and regulation in plain terms. They are general information, not legal, financial, tax, investment, medical or other professional advice for your situation. Where a post covers law, such as liability for AI agents, data protection or product liability, read it as an overview and confirm your position with a qualified adviser in your country before acting."
+   },
+   {
+    "t": "h2",
+    "x": "2. Cost figures and calculators"
+   },
+   {
+    "t": "p",
+    "x": "Cost ranges on this site come from published sources that we link next to each figure, such as vendor price pages, agency surveys and government statistics, or from our own arithmetic on those sources, which we label as ours. They are planning ranges, not quotes and not our prices. Our free calculators run in your browser on the numbers you enter and on those published ranges. A real project needs scoping before anyone can give a reliable figure."
+   },
+   {
+    "t": "h2",
+    "x": "3. Accuracy and dates"
+   },
+   {
+    "t": "p",
+    "x": "We open every source we cite and date each post. Prices, laws and products change, sometimes within weeks, so a figure that was correct on the date shown may be out of date when you read it. If you find an error, write to info@talavishiraajgroups.com and we will check it and correct the post."
+   },
+   {
+    "t": "h2",
+    "x": "4. Case studies"
+   },
+   {
+    "t": "p",
+    "x": "Our published engagements are anonymized. Client names and commercially sensitive figures are withheld at the clients' request. We do not publish client names, logos or reviews."
+   },
+   {
+    "t": "h2",
+    "x": "5. Third party names and links"
+   },
+   {
+    "t": "p",
+    "x": "Product and company names mentioned in our posts belong to their owners. Mentioning them does not mean they endorse us or that we endorse them. We do not take payment for mentions, run affiliate links or publish sponsored posts. Links to other websites are provided for reference; we are not responsible for their content."
+   },
+   {
+    "t": "h2",
+    "x": "6. Advertising"
+   },
+   {
+    "t": "p",
+    "x": "Some pages may show advertising from Google. Ads are chosen by Google, not by us, and do not mean we recommend the advertiser. Pages that describe our own services do not carry ads. How advertising cookies work, and how to change your choices, is explained in our Cookie Notice and Privacy Policy."
+   },
+   {
+    "t": "h2",
+    "x": "7. Contact"
+   },
+   {
+    "t": "p",
+    "x": "Questions about this disclaimer can be sent to info@talavishiraajgroups.com."
+   }
+  ]
  }
 }

@@ -51,4 +51,5 @@ export const legalNav = [
   { slug: 'risk-mitigation', label: 'Risk & Mitigation' },
   { slug: 'data-handling', label: 'Data Handling' },
   { slug: 'ip-policy', label: 'IP Policy' },
+  { slug: 'disclaimer', label: 'Disclaimer' },
 ];

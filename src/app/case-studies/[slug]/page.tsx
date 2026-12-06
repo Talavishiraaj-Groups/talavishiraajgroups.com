@@ -100,7 +100,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
                 <dl className="divide-y divide-line border-y border-line text-[15px]">
                   <div className="flex justify-between py-3"><dt className="text-muted">Category</dt><dd>{c.category}</dd></div>
                   <div className="flex justify-between py-3"><dt className="text-muted">Context</dt><dd>{c.context}</dd></div>
-                  <div className="flex justify-between py-3"><dt className="text-muted">Published</dt><dd>Anonymized</dd></div>
+                  <div className="flex justify-between py-3"><dt className="text-muted">Published</dt><dd>{c.published ?? 'Anonymized'}</dd></div>
                 </dl>
               </div>
               <div>

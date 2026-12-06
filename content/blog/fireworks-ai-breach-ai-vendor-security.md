@@ -2,7 +2,7 @@
 title: "Fireworks AI breach: what leaked, who was hit, what to ask"
 description: "The Fireworks AI breach reached Notion, Uber and Cursor customers through one AI vendor. What happened, and the questions to ask your own AI vendors this week."
 date: 2026-11-15
-updated: 2026-11-29
+updated: 2026-12-06
 author: Dhiraj T H
 keyword: fireworks ai breach
 tags: [Security, AI vendors, Risk]
@@ -15,6 +15,10 @@ faq:
     a: "The main ones this incident exposed are data that a vendor stores when you assumed it did not, API keys and passwords that end up inside prompts or logs, and subprocessors you never chose. Stolen AI keys can also be resold, leaving you with the bill."
   - q: "What questions should I ask an AI vendor about security?"
     a: "Ask which features keep your prompts, files or outputs, and for how long. Ask which other AI providers process your data, how you will be told about a breach at one of them, and whether zero data retention is switched on for your account. Then ask how their API keys can be scoped, capped and rotated."
+  - q: "How many companies use Fireworks AI?"
+    a: "Fireworks said in October 2025 that it powers more than 10,000 companies, ten times the number at its Series B, along with hundreds of thousands of developers. Named customers include Samsung, Uber, DoorDash, Notion, Shopify and Upwork. In July 2026 it reported passing $1 billion in annualized revenue and serving more than 40 trillion tokens a day."
+  - q: "Is Fireworks AI GDPR compliant?"
+    a: "Fireworks does not settle that for you. Its privacy notice says it does not train on customer prompts without opt-in and does not store prompts or outputs for open models without opt-in. Under GDPR you still need a data processing agreement, its subprocessor list, and confirmation of which region processes your data."
   - q: "What is LLMjacking?"
     a: "LLMjacking is when criminals steal access to a company's AI model accounts and use or resell it, so the victim pays for the usage. Google's threat intelligence team says it saw fraudulent charges above $100,000 in a single day, and up to $1 million in total at some organizations."
 sources:
@@ -28,6 +32,12 @@ sources:
     url: "https://techcrunch.com/2026/11/13/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/"
   - title: "Google Cloud Blog: The rise of LLMJacking"
     url: "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models"
+  - title: "Fireworks AI: We raised $250M to help enterprises own their AI (Series C, 28 October 2025)"
+    url: "https://fireworks.ai/blog/fireworks-ai-series-c-funding"
+  - title: "Fireworks AI: Announcing our Series D and $1B ARR (15 July 2026)"
+    url: "https://fireworks.ai/blog/fireworks-series-d-funding"
+  - title: "Fireworks AI: Privacy Notice"
+    url: "https://fireworks.ai/privacy-policy"
   - title: "VentureBeat: Attackers breached the Fireworks AI storage where Notion AI chats sat outside zero data retention"
     url: "https://venturebeat.com/security/attackers-breached-the-fireworks-ai-storage-where-notion-ai-chats-sat-outside-zero-data-retention"
 ---
@@ -57,6 +67,18 @@ Attackers got into Fireworks twice in October 2026, and the damage spread to its
 | 13 November | Uber's breach notices show driver's license data stolen; TechCrunch identifies the vendor as Fireworks. |
 
 [Fireworks' own update](https://fireworks.ai/security/bulletins/october-2026-security-incident-update) links the attackers to a financially motivated group that sells stolen access to AI models. The investigation is ongoing, so these numbers may still change.
+
+## How many companies use Fireworks AI?
+
+More than 10,000, by the company's own count. When it raised its [Series C in October 2025](https://fireworks.ai/blog/fireworks-ai-series-c-funding), Fireworks said it powered over 10,000 companies, ten times the number at its Series B, plus hundreds of thousands of developers. It named Samsung, Uber, DoorDash, Notion, Shopify and Upwork as customers.
+
+It has grown since. At its [Series D in July 2026](https://fireworks.ai/blog/fireworks-series-d-funding) it reported more than $1 billion in annualized revenue and over 40 trillion tokens served a day. It did not give a new customer count.
+
+That scale is the point of this post. Most of the people whose data sat with Fireworks never chose it. They used Notion, Uber or Cursor, and those companies chose Fireworks.
+
+### Is Fireworks AI GDPR compliant?
+
+Under the EU General Data Protection Regulation (GDPR), no vendor is compliant on its own; the question is whether your setup with it is. Fireworks' [privacy notice](https://fireworks.ai/privacy-policy) says it does not train on your prompts or inputs without opt-in, and does not store prompts or outputs for open models without opt-in. That helps, but before EU personal data goes in, get three things in writing: a data processing agreement, its current subprocessor list, and the region where your requests run.
 
 ## How did one AI vendor expose so many companies?
 
@@ -112,7 +134,7 @@ If you are about to buy an AI tool rather than build one, add these questions to
 
 ## What changes for UK, UAE and EU companies?
 
-The vendor questions are the same everywhere, but the paperwork differs. Under the EU General Data Protection Regulation (GDPR), a company that controls personal data must report a breach to its regulator within 72 hours of becoming aware of it, where feasible, and a processor must tell that company without undue delay. That only works if your AI vendor tells you quickly.
+The vendor questions are the same everywhere, but the paperwork differs. Under the GDPR, a company that controls personal data must report a breach to its regulator within 72 hours of becoming aware of it, where feasible, and a processor must tell that company without undue delay. That only works if your AI vendor tells you quickly.
 
 Article 28 of the GDPR also says a processor cannot bring in another processor without your written authorization. If a vendor passes your customers' data to an AI provider like Fireworks, that provider should be on the subprocessor list in your contract. UK companies should check the guidance from the Information Commissioner's Office (ICO), and UAE companies their obligations under the federal data protection law, before relying on a vendor's notice period.
 
