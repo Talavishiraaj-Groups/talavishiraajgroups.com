@@ -58,6 +58,16 @@ const closerFor = (html: string) => {
 };
 
 /** The free calculator that fits a post, shown in the mid-article box. */
+// Proof beside the ask: readers who just got their answer decide on evidence, so the closing box
+// names the case study closest to the post's subject (anonymized work we actually did).
+const proofFor = (tags: string[]) => {
+  const t = tags.map((x) => x.toLowerCase()).join(' ');
+  if (/ai agents|ai chatbots|build vs buy/.test(t)) return { href: '/case-studies/decision-heavy-workflow-automation', label: 'Automating decision-heavy internal workflows' };
+  if (/ai strategy|roi|ai models|ai vendors|ai research/.test(t)) return { href: '/case-studies/ai-workflow-notebook-to-production', label: 'Taking an AI workflow from notebook to production' };
+  if (/logistics|operations|erp/.test(t)) return { href: '/case-studies/live-operations-visibility-layer', label: 'Building an AI-assisted live operations layer' };
+  return { href: '/case-studies', label: 'See the projects we have written up' };
+};
+
 const toolFor = (html: string, tags: string[]) => {
   const t = tags.map((x) => x.toLowerCase());
   if (t.some((x) => x.includes('roi')) || html.includes('/resources/roi-payback-calculator'))
@@ -204,6 +214,17 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                     Book a call
                   </Link>
                 </div>
+                {(() => {
+                  const pr = proofFor(p.tags);
+                  return (
+                    <p className="mt-6 text-[14px] text-paper/65">
+                      Related work:{' '}
+                      <Link href={pr.href} className="text-paper underline underline-offset-4 hover:text-signal">
+                        {pr.label}
+                      </Link>
+                    </p>
+                  );
+                })()}
               </div>
 
               {related.length > 0 && (
