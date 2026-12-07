@@ -237,6 +237,19 @@ Seed buyer backlog (US first; skip anything already covered; mix AI and non-AI):
 
 **Give every trending post an evergreen core.** The news is the hook in the first paragraph. The H2 sections should answer questions that still matter after the story fades ("what to ask your AI vendors", "how to secure an AI agent"), so the page keeps ranking for those once the news traffic stops.
 
+## What the biggest B2B sites do, and what we copy
+
+Researched 7 December 2026. IBM, McKinsey, HubSpot, Atlassian, SAP, AWS and Google Cloud get most of their search traffic from a few page types. What we learned, and how we use it:
+
+1. Match the page to the search. Google gives "what is X" searches to plain explainer pages (IBM's /think/topics, AWS "What is", McKinsey Explainers), not to service pages. HubSpot never reached first place for "crm" with a product page, and did with an explainer (Ahrefs, 2024). IBM plans every topic by the question words people add to it (what is, how to, cost, vs, best) and builds one page type per kind of question (Bryan Casey, IBM, 2022).
+2. Do not fight IBM for the head term. In December 2026 "what is predictive maintenance" and "what is an AI agent" were owned by IBM, SAP, AWS, Google Cloud and McKinsey. Practical and narrower phrases ("legacy system modernization", "erp implementation statistics", "technical debt statistics") still rank small firms on page one. Pick those.
+3. Statistics pages earn the most links. Foundation's 2026 study of 24 B2B brands found statistics pages earn 4.25 times their share of referring domains, and glossary pages 1.47 times; many winners are roundups of other people's data. Our version: every figure linked to the original study, what it measures, the year, and a "often misquoted" table. Tag the post `Statistics` (the page then shows a "Cite this page" box), put the year in the title, keep the same URL and refresh it each year (HubSpot keeps its annual report at one address, which earned 88,892 backlinks).
+4. Hubs help other pages rank. Atlassian's agile hub draws about 597,000 visitors a month; HubSpot found its hub pages rarely rank themselves but lift the posts under them. Link every post up to its service page and across to the posts in the same cluster.
+5. Free tools are traffic. HubSpot's email signature generator brings about 134,000 visits a month (Ahrefs). Keep the weekly calculator.
+6. Show who wrote it and when it was updated. IBM and McKinsey pages carry named authors and an "Updated" date at the top.
+
+Statistics pages so far: /blog/technical-debt-statistics. Next in line: ERP implementation statistics (Panorama 2026 report), software project failure statistics (open the Standish and PMI sources themselves), predictive maintenance and downtime statistics (US Department of Energy, NIST, Siemens), AI adoption statistics (US Census Bureau Business Trends and Outlook Survey, McKinsey State of AI).
+
 ## Trend radar: what people are reading right now
 
 Before choosing a topic, spend a few minutes seeing what buyers are actually reading, sharing and searching. Look for a story that is both new (last 72 hours) and likely to be searched for in the weeks after.
@@ -483,7 +496,7 @@ Do not put an H1 in the body. Use `##` and `###` only.
 2. Check the day in India time (`TZ=Asia/Kolkata date +%A`): Monday, Wednesday and Friday are buyer days, Tuesday and Thursday are trending, Saturday is evergreen and Sunday is the signature post (see the weekly rhythm). Read `content/blog/_performance.md` if it exists, then pick the topic and keyword and read the sources, following the rules above.
 3. Write the post to `content/blog/<slug>.md` with today's date (India time).
 
-   Catch-up posts: when a missed day is made up later by hand, the post carries `catchup: true` in its frontmatter and the date it was actually published. A post with `catchup: true` does not count when the daily run checks whether today's post is already out, so the regular post for that day still goes out. Do not repeat a catch-up post's topic.
+   Catch-up and extra posts: when a missed day is made up later by hand, or an extra page such as a statistics page is added outside the daily slot, the post carries `catchup: true` in its frontmatter and the date it was actually published. A post with `catchup: true` does not count when the daily run checks whether today's post is already out, so the regular post for that day still goes out. Do not repeat a catch-up post's topic.
 4. Fact check before anything else. Go through the post line by line, including the title, description, short answer, FAQ answers, chart and stats numbers. For every fact, number, date and name, confirm it against the source page you opened. Remove anything you cannot confirm. Check that every link opens, and use the final address: if a link redirects (`curl -s -o /dev/null -w "%{http_code} %{redirect_url}" <url>` shows 301 or 302), replace it with the address it redirects to.
 5. Run `npm run blog:check -- content/blog/<slug>.md`. Fix every ERROR and look at every warning. Repeat until it passes. Then reread the whole post once more against the voice rules; the checker cannot catch everything.
 6. Commit only that file with the message `Blog: <title>` and push to `main`. Vercel publishes it in about two minutes.

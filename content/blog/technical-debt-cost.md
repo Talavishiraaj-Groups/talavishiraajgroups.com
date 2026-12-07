@@ -40,7 +40,7 @@ For a business owner, the question is not whether you have technical debt. Every
 
 ## How much does technical debt cost?
 
-Four sources give a fair picture. They measure different things, so they do not add up to one figure.
+Four sources give a fair picture. They measure different things, so they do not add up to one figure. For the full list, see our [technical debt statistics](/blog/technical-debt-statistics), each linked to its study.
 
 | Source | What they measured | Finding |
 | --- | --- | --- |
