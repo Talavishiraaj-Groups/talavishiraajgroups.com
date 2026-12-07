@@ -482,6 +482,8 @@ Do not put an H1 in the body. Use `##` and `###` only.
 1. `git pull` on `main`, then `npm ci` if `node_modules` is missing.
 2. Check the day in India time (`TZ=Asia/Kolkata date +%A`): Monday, Wednesday and Friday are buyer days, Tuesday and Thursday are trending, Saturday is evergreen and Sunday is the signature post (see the weekly rhythm). Read `content/blog/_performance.md` if it exists, then pick the topic and keyword and read the sources, following the rules above.
 3. Write the post to `content/blog/<slug>.md` with today's date (India time).
+
+   Catch-up posts: when a missed day is made up later by hand, the post carries `catchup: true` in its frontmatter and the date it was actually published. A post with `catchup: true` does not count when the daily run checks whether today's post is already out, so the regular post for that day still goes out. Do not repeat a catch-up post's topic.
 4. Fact check before anything else. Go through the post line by line, including the title, description, short answer, FAQ answers, chart and stats numbers. For every fact, number, date and name, confirm it against the source page you opened. Remove anything you cannot confirm. Check that every link opens, and use the final address: if a link redirects (`curl -s -o /dev/null -w "%{http_code} %{redirect_url}" <url>` shows 301 or 302), replace it with the address it redirects to.
 5. Run `npm run blog:check -- content/blog/<slug>.md`. Fix every ERROR and look at every warning. Repeat until it passes. Then reread the whole post once more against the voice rules; the checker cannot catch everything.
 6. Commit only that file with the message `Blog: <title>` and push to `main`. Vercel publishes it in about two minutes.

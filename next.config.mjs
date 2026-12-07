@@ -21,6 +21,17 @@ const nextConfig = {
       { source: '/systems', destination: '/products', permanent: true },
     ];
   },
+  async headers() {
+    // Share images and the feed are files, not pages: keep them out of Google's page index
+    // so Search Console stops listing them as "Crawled - currently not indexed".
+    const noindex = [{ key: 'X-Robots-Tag', value: 'noindex' }];
+    return [
+      { source: '/:path*/opengraph-image', headers: noindex },
+      { source: '/:path*/twitter-image', headers: noindex },
+      { source: '/opengraph-image', headers: noindex },
+      { source: '/blog/rss.xml', headers: noindex },
+    ];
+  },
   async rewrites() {
     // Plain Markdown version of every blog post for AI assistants and agents: /blog/<slug>.md
     return [{ source: '/blog/:slug.md', destination: '/blog-md/:slug' }];
