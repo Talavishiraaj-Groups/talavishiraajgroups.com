@@ -40,7 +40,7 @@ The ERP implementation mistakes that hurt most are rarely about the software. Th
 
 Often enough to plan for it, though the numbers depend on who you ask and when. Panorama Consulting's [2015 report](https://www.panorama-consulting.com/wp-content/uploads/2016/07/2015-ERP-Report-3.pdf) found that 55% of projects in 2014 ran over budget and 75% ran over schedule, and that 41% of organizations got less than half the benefits they expected.
 
-Its [2026 report](https://hs.panorama-consulting.com/hubfs/Reports/ERP%20Report/2026-erp-report-panorama-consulting-group.pdf) looks better: more than a quarter of respondents were over budget and almost a quarter were over schedule. The two surveys used different samples (the 2026 group had a median annual revenue of $200.5 million and 56.5% were multinational), so read them as two snapshots and not as a trend. Panorama also sells ERP consulting, which is worth remembering when you read its findings.
+Its [2026 report](https://hs.panorama-consulting.com/hubfs/Reports/ERP%20Report/2026-erp-report-panorama-consulting-group.pdf) looks better: more than a quarter of respondents were over budget and almost a quarter were over schedule. The two surveys used different samples (the 2026 group had a median annual revenue of $200.5 million and 56.5% were multinational), so read them as two snapshots and not as a trend. Panorama also sells ERP consulting, which is worth remembering when you read its findings. For every figure in one place, see our [ERP implementation statistics](/blog/erp-implementation-statistics).
 
 ## What are the most common ERP implementation mistakes?
 

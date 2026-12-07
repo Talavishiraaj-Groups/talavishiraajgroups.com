@@ -248,7 +248,7 @@ Researched 7 December 2026. IBM, McKinsey, HubSpot, Atlassian, SAP, AWS and Goog
 5. Free tools are traffic. HubSpot's email signature generator brings about 134,000 visits a month (Ahrefs). Keep the weekly calculator.
 6. Show who wrote it and when it was updated. IBM and McKinsey pages carry named authors and an "Updated" date at the top.
 
-Statistics pages so far: /blog/technical-debt-statistics. Next in line: ERP implementation statistics (Panorama 2026 report), software project failure statistics (open the Standish and PMI sources themselves), predictive maintenance and downtime statistics (US Department of Energy, NIST, Siemens), AI adoption statistics (US Census Bureau Business Trends and Outlook Survey, McKinsey State of AI).
+Statistics pages so far: /blog/technical-debt-statistics, /blog/erp-implementation-statistics (both 7 December 2026). Next in line: software project failure statistics (open the Standish and PMI sources themselves), predictive maintenance and downtime statistics (US Department of Energy, NIST, Siemens), AI adoption statistics (US Census Bureau Business Trends and Outlook Survey, McKinsey State of AI).
 
 ## Trend radar: what people are reading right now
 
