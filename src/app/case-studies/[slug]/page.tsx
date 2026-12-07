@@ -104,7 +104,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
                 </dl>
               </div>
               <div>
-                <Eyebrow className="mb-4">Capabilities involved</Eyebrow>
+                <Eyebrow className="mb-4">Services involved</Eyebrow>
                 <div className="space-y-2">
                   {c.capabilities.map((n) => {
                     const cap = capabilityByName(n);

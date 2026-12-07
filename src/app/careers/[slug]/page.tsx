@@ -177,7 +177,7 @@ export default async function RolePage({ params }: { params: Promise<{ slug: str
             <a href="#apply" className="mt-8 inline-flex min-h-[48px] items-center gap-2 rounded-full bg-signal px-6 text-[15px] font-medium text-white transition-colors hover:bg-white hover:text-ink">
               Apply for this role <ArrowUpRight className="h-4 w-4" />
             </a>
-            <p className="mt-6 text-[13px] leading-relaxed text-paper/60">Learn what we sell before you apply: our <Link href="/services" className="underline">capabilities</Link> and <Link href="/case-studies" className="underline">case studies</Link>.</p>
+            <p className="mt-6 text-[13px] leading-relaxed text-paper/60">Learn what we sell before you apply: our <Link href="/services" className="underline">services</Link> and <Link href="/case-studies" className="underline">case studies</Link>.</p>
           </div>
         </aside>
       </div>

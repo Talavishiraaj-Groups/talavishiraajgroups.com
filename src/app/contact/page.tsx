@@ -57,7 +57,7 @@ export default function ContactPage() {
             </ol>
           </div>
           <div className="mt-12 text-[15px] text-muted">
-            Exploring something specific? <Link href="/services" className="text-signal">Review our capabilities</Link>, <Link href="/products" className="text-signal">read about Prism</Link> or <Link href="/partnerships" className="text-signal">explore partnership models</Link>.
+            Exploring something specific? <Link href="/services" className="text-signal">See our services</Link>, <Link href="/products" className="text-signal">read about Prism</Link> or <Link href="/partnerships" className="text-signal">explore partnership models</Link>.
           </div>
         </div>
         <div id="form" className="scroll-mt-28 lg:col-span-7">

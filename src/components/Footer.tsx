@@ -25,7 +25,7 @@ export function Footer() {
               <LocalTime label="Bengaluru" tz="Asia/Kolkata" />
             </div>
           </div>
-          <FooterCol title="Capabilities" className="md:col-span-3" links={capabilities.map((c) => ({ href: `/services/${c.slug}`, label: c.name }))} />
+          <FooterCol title="Services" className="md:col-span-3" links={capabilities.map((c) => ({ href: `/services/${c.slug}`, label: c.name }))} />
           <FooterCol
             title="Company"
             className="md:col-span-2"

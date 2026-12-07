@@ -201,8 +201,8 @@ export function CapabilityBento() {
     <section className="border-y border-line bg-paper2/60 py-24 md:py-32">
       <div className="wrap">
         <SectionHead
-          eyebrow="Capabilities"
-          title={<>Capabilities that operate <span className="font-serif italic font-normal">together,</span> not in sequence</>}
+          eyebrow="Services"
+          title={<>Services that work <span className="font-serif italic font-normal">together,</span> not in sequence</>}
           lead="Engineering, artificial intelligence, product development and commercial systems are applied to the same problem by one team, rather than passed between suppliers who each see one part of it."
         />
         <Stagger className="mt-16 grid gap-4 md:grid-cols-12">

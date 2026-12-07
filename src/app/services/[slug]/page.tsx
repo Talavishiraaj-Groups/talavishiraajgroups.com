@@ -12,19 +12,28 @@ import { Reveal, SplitWords } from '@/components/motion';
 import { Accordion, CtaBand, Eyebrow } from '@/components/ui';
 import { ApproachSteps } from '@/components/service-detail';
 import { withLegacySeo } from '@/lib/seo';
+import { services, serviceBySlug, servicesIn } from '@/content/service-catalog';
+import { ServiceView } from './ServiceView';
 
 export function generateStaticParams() {
-  return capabilities.map((c) => ({ slug: c.slug }));
+  return [...capabilities.map((c) => ({ slug: c.slug })), ...services.map((s) => ({ slug: s.slug }))];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const c = capabilityBySlug((await params).slug);
+  const slug = (await params).slug;
+  const sv = serviceBySlug(slug);
+  if (sv) return { title: sv.title, description: sv.description, alternates: { canonical: `/services/${sv.slug}` }, openGraph: { title: sv.title, description: sv.description, url: `/services/${sv.slug}` } };
+  const c = capabilityBySlug(slug);
   return c ? withLegacySeo(`/services/${c.slug}`, { title: c.title, description: c.summary }) : {};
 }
 
 export default async function CapabilityPage({ params }: { params: Promise<{ slug: string }> }) {
-  const c = capabilityBySlug((await params).slug);
+  const slug = (await params).slug;
+  const sv = serviceBySlug(slug);
+  if (sv) return <ServiceView s={sv} />;
+  const c = capabilityBySlug(slug);
   if (!c) notFound();
+  const named = servicesIn(c.slug);
   const related = c.related.map((s) => cases.find((k) => k.slug === s)!).filter(Boolean);
   const reading = c.reading.map((s) => insightBySlug(s)!).filter(Boolean);
   const others = capabilities.filter((x) => x.slug !== c.slug);
@@ -33,7 +42,7 @@ export default async function CapabilityPage({ params }: { params: Promise<{ slu
     <>
       <section className="relative overflow-hidden pt-32 md:pt-36">
         <div className="wrap">
-          <Crumbs items={[{ href: '/services', label: 'Capabilities' }, { label: c.name }]} />
+          <Crumbs items={[{ href: '/services', label: 'Services' }, { label: c.name }]} />
           <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
               <div className="mb-6 flex items-center gap-3 text-sm">
@@ -104,13 +113,32 @@ export default async function CapabilityPage({ params }: { params: Promise<{ slu
         </div>
       </section>
 
+      {named.length > 0 && (
+        <section className="border-t border-line py-20 md:py-24">
+          <div className="wrap">
+            <h2 className="text-h2 font-medium">Services in {inSentence(c.name)}</h2>
+            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {named.map((n) => (
+                <Link key={n.slug} href={`/services/${n.slug}`} className="group flex flex-col justify-between rounded-3xl border border-line bg-white p-7 transition-shadow hover:shadow-xl">
+                  <div className="flex items-start justify-between gap-4">
+                    <h3 className="text-xl font-medium tracking-tight group-hover:text-signal">{n.name}</h3>
+                    <ArrowUpRight className="h-4 w-4 shrink-0 text-ink/30 group-hover:text-signal" />
+                  </div>
+                  <p className="mt-3 text-[15px] text-muted">{n.short}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       <ApproachSteps steps={c.approach} tint={c.tint} outcomes={c.outcomes} />
 
       {related.length > 0 && (
         <section className="wrap py-20 md:py-28">
           <div className="flex items-end justify-between">
             <div>
-              <h2 className="text-h2 font-medium">Where this capability did the work</h2>
+              <h2 className="text-h2 font-medium">Where this work has been done</h2>
             </div>
           </div>
           <div className="mt-12 grid gap-4 md:grid-cols-2">
@@ -161,7 +189,7 @@ export default async function CapabilityPage({ params }: { params: Promise<{ slu
 
       <section className="border-t border-line py-16">
         <div className="wrap">
-          <Eyebrow className="mb-8">Other capabilities</Eyebrow>
+          <Eyebrow className="mb-8">Other service areas</Eyebrow>
           <div className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-5">
             {others.map((o) => (
               <Link key={o.slug} href={`/services/${o.slug}`} className="group bg-white p-6 transition-colors hover:bg-paper">

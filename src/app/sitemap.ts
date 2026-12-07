@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { insights, legalNav, sectors } from '@/content';
 import { capabilities } from '@/content/capabilities';
+import { services } from '@/content/service-catalog';
 import { cases } from '@/content/cases';
 import { roles } from '@/content/careers';
 import { LOCAL_LANGS, getPosts } from '@/lib/blog';
@@ -13,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const urls = [
     ...top,
     ...capabilities.map((c) => `/services/${c.slug}`),
+    ...services.map((s) => `/services/${s.slug}`),
     ...sectors.map((s) => `/sectors/${s.slug}`),
     ...cases.map((c) => `/case-studies/${c.slug}`),
     ...insights.map((i) => `/insights/${i.slug}`),

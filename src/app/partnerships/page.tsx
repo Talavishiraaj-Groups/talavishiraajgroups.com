@@ -53,7 +53,7 @@ export default function PartnershipsPage() {
         <div className="max-w-3xl">
           <Eyebrow className="mb-6">Before you get in touch</Eyebrow>
           <p className="text-xl leading-relaxed tracking-tight">
-            It helps to know what your organization does, where you see the overlap with our work, and what a first piece of collaboration might look like in practice. A specific proposal is easier to respond to than a general introduction. Our <Link href="/services" className="text-signal">capabilities</Link> set out what we can bring, and our <Link href="/case-studies" className="text-signal">case studies</Link> show the kind of work we take on.
+            It helps to know what your organization does, where you see the overlap with our work, and what a first piece of collaboration might look like in practice. A specific proposal is easier to respond to than a general introduction. Our <Link href="/services" className="text-signal">services</Link> set out what we can bring, and our <Link href="/case-studies" className="text-signal">case studies</Link> show the kind of work we take on.
           </p>
         </div>
       </section>

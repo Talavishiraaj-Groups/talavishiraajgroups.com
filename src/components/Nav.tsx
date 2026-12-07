@@ -7,6 +7,7 @@ import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import clsx from 'clsx';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
+import { services, servicesIn } from '@/content/service-catalog';
 import { capabilities } from '@/content/capabilities';
 import { sectors, insights } from '@/content';
 import { ease } from './motion';
@@ -14,7 +15,7 @@ import { ease } from './motion';
 type MenuKey = 'capabilities' | 'sectors' | 'insights' | null;
 
 const links: { label: string; href: string; menu?: MenuKey }[] = [
-  { label: 'Capabilities', href: '/services', menu: 'capabilities' },
+  { label: 'Services', href: '/services', menu: 'capabilities' },
   { label: 'Prism', href: '/products' },
   { label: 'Work', href: '/case-studies' },
   { label: 'Sectors', href: '/sectors', menu: 'sectors' },
@@ -146,21 +147,28 @@ function CapMenu() {
   return (
     <div className="grid grid-cols-12 gap-6">
       <div className="col-span-3 rounded-xl bg-signal p-6 text-white">
-        <div className="eyebrow text-white/70">Capabilities</div>
-        <p className="mt-4 text-xl font-medium leading-snug tracking-tight">Six disciplines. One accountable team.</p>
+        <div className="eyebrow text-white/70">Services</div>
+        <p className="mt-4 text-xl font-medium leading-snug tracking-tight">{services.length} services in six areas. One accountable team.</p>
         <Link href="/services" className="mt-8 inline-flex items-center gap-2 text-sm text-white/70 hover:text-white">
-          Overview <ArrowUpRight className="h-4 w-4" />
+          All services <ArrowUpRight className="h-4 w-4" />
         </Link>
       </div>
-      <div className="col-span-9 grid grid-cols-3 gap-2">
+      <div className="col-span-9 grid grid-cols-3 gap-x-6 gap-y-5">
         {capabilities.map((c) => (
-          <Link key={c.slug} href={`/services/${c.slug}`} className="group rounded-xl p-4 transition-colors hover:bg-ink/[0.04]">
-            <div className="flex items-center gap-3">
-              <span className="text-[11px] text-muted">{c.n}</span>
-            </div>
-            <div className="mt-2 font-medium tracking-tight group-hover:text-signal">{c.name}</div>
-            <div className="mt-1 text-sm text-muted">{c.short}</div>
-          </Link>
+          <div key={c.slug}>
+            <Link href={`/services/${c.slug}`} className="text-[15px] font-medium tracking-tight hover:text-signal">
+              {c.name}
+            </Link>
+            <ul className="mt-2 space-y-1">
+              {servicesIn(c.slug).map((s) => (
+                <li key={s.slug}>
+                  <Link href={`/services/${s.slug}`} className="text-[13px] text-muted hover:text-signal">
+                    {s.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         ))}
       </div>
     </div>
