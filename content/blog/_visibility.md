@@ -87,15 +87,22 @@ Independent advice and cost
 29. software development company in Dubai for international clients (UAE)
 30. outsource software development to India, trusted firm (US)
 
-## Baseline, 6 December 2026 (Google US, SerpApi)
+## Baseline (Google, SerpApi; latest check per question)
 
-| # | Question | AI Overview | Us in top 10 | What the top 10 is made of |
-| --- | --- | --- | --- | --- |
-| 19 | best healthcare software development company in the US | Yes | No | 9 of 9 results are "top N companies" lists: pi.tech, hyscaler, iplocation.net, a3logics, a LinkedIn Pulse article, a Reddit thread (r/AppBuilding), whatech, sdlccorp, scalevista |
-| 6 | company to build a custom AI agent for my business | Yes | No | Agent builder tools (Gumloop list, MindStudio, Relevance AI, Make), a Reddit thread (r/AI_Agents), two YouTube videos, one agency service page (unlockingtech) |
-| 11 | hardware product development company for startups | Yes | No | A Reddit thread (r/hwstartups), agency home and service pages (AJProTech, Softeq, Yalantis), long guides (MistyWest, Avantari), a YouTube talk, Clutch "Top Hardware Developers" ranking |
+| # | Question | Checked | AI Overview | Us in top 10 | What the top 10 is made of |
+| --- | --- | --- | --- | --- | --- |
+| 6 | company to build a custom AI agent for my business | 6 Dec (US) | Yes | No | Agent builder tools (Gumloop list, MindStudio, Relevance AI, Make), a Reddit thread (r/AI_Agents), two YouTube videos, one agency service page (unlockingtech) |
+| 11 | hardware product development company for startups | 6 Dec (US) | Yes | No | A Reddit thread (r/hwstartups), agency home and service pages (AJProTech, Softeq, Yalantis), long guides (MistyWest, Avantari), a YouTube talk, Clutch "Top Hardware Developers" ranking |
+| 12 | IoT product development company | 7 Dec (US) | Yes; cites SDSol, Very, Fresh Consulting, Delve, PsiBorg and a YouTube video | No | 6 agency service pages (Very, SDSol, i3PD, Fresh Consulting, Intuz, WebbyLab), 2 "top N" lists by firms that sell the service (LAN PDT, N-iX), Clutch IoT directory; local pack AJProTech, i3, SDSol |
+| 13 | firm that builds a prototype with embedded software and an app | 7 Dec (UK) | Yes, references not fetched | No | Mostly prototyping software tools (Figma, Gartner reviews, GetApp UK); agencies Myth, Bluefruit, Arch; a Facebook group post, a YouTube video, a Headway guide |
+| 14 | electronics prototype development cost and partner | 7 Dec (US) | Yes, references not fetched | No | 9 cost guides, nearly all by design or engineering firms (Anvol, TO-ES, LAN PDT, Analogy Design, TriMech, Ponoko, Innovative Design Products, Interface RnD, Prototype Guru); paid ads |
+| 15 | ERP integration partner for NetSuite or Dynamics | 7 Dec (US) | Yes; cites iPaaS.com, LST Consultancy, eOne, NetSuite partner directory, Inoday, SaaSWorx, Epiq, ERP Research, Codeless Platforms, RevenueBase; leans to Indian partners | No | 2 partner comparison guides (Sikich, Trajectory), 2 directories (ERP Software Blog partners, ERP Research), rfp.wiki, 3 "best partner" lists by firms that sell the service, 1 iPaaS vendor (Skyvia) |
+| 16 | company to connect our ERP to ecommerce and warehouse systems | 7 Dec (US) | Yes, references not fetched (token expired) | No | 6 agency or vendor pages (ConnectPointz, Kissinger, WM Synergy, Ecomchain, Koble, Atwix), 2 guides, 1 YouTube video |
+| 17 | ERP implementation consultant for a mid-size manufacturer | 7 Dec (UK) | Yes, references not fetched | No | 6 UK consultancy pages (Dynamics Consultants, HIT, Dynamics Connect, Dynamics Square, MSDynamicsWorld, Forterro), Reddit r/ERP thread at 2, a YouTube video, Consultancy.uk ERP ranking |
+| 18 | operations dashboard built on our existing tools | 7 Dec (US) | Yes, references not fetched | No | Dashboard tools and guides (Zite, Esri, Jetadmin, InetSoft, Geckoboard), Reddit r/sysadmin at 5, Quizlet, 3 YouTube videos; no service firms |
+| 19 | best healthcare software development company in the US | 7 Dec (US) | Yes; names ScienceSoft, Itransition, Langate, Arkenea, Epic, ModMed, Oracle Health, MEDITECH; cites ScienceSoft, Itransition, Keragon list, Clutch, Wikipedia, RevenueBase, eSparkInfo | No | 1 agency page (Itransition), 5 "top N" lists by firms that sell the service (EffectiveSoft, Andersen, N-iX, eSparkInfo, Destilabs), a LinkedIn Pulse list, 2 directories (Clutch, RevenueBase); on 6 Dec it was 9 of 9 lists |
 
-Patterns from the baseline: Reddit appears in all three. YouTube in two. Clutch's ranking page is on page one for hardware. Agency service pages rank when they name the exact service (Yalantis "Custom Hardware Development Services"). For "best X company in the US" the whole page is lists, most written by agencies about themselves.
+Patterns from the 6 December baseline: Reddit appears in all three. YouTube in two. Clutch's ranking page is on page one for hardware. Agency service pages rank when they name the exact service (Yalantis "Custom Hardware Development Services"). For "best X company in the US" the whole page is lists, most written by agencies about themselves.
 
 ## What moves each surface
 
@@ -113,3 +120,4 @@ Patterns from the baseline: Reddit appears in all three. YouTube in two. Clutch'
 | Week | Questions checked | AI Overview shown | Us named or in top 10 | New list or directory targets found |
 | --- | --- | --- | --- | --- |
 | 6 Dec 2026 (baseline) | 19, 6, 11 | 3 of 3 | 0 of 3 | Clutch hardware ranking; Reddit r/hwstartups, r/AI_Agents, r/AppBuilding threads |
+| 7 Dec 2026 | 12 to 19 (Google); Exa for 12, 15, 19 | 8 of 8 | 0 of 8 (Exa 0 of 3) | IoT: Clutch US IoT developers (https://clutch.co/us/developers/internet-of-things), GoodFirms IoT USA (https://www.goodfirms.co/internet-of-things/usa), best-iot-development-companies.com (says no paid placements), Sustainable Business Toolkit IoT list, Apollo Technical IoT list. Healthcare: Clutch healthcare developers, RevenueBase US list (in top 10 and AI Overview), Keragon list (AI Overview), Curatrix, Medigy, DevOpsSchool HIPAA list. ERP: ERP Software Blog partner directory (https://erpsoftwareblog.com/cloud/members/list-state/), ERP Research, Consultancy.uk ERP ranking (UK), rfp.wiki, NetSuite partner directory (needs partner status). Reddit: r/ERP consultant recommendations (UK Q17, position 2), r/sysadmin operations dashboard (Q18). YouTube on 5 of 8 pages |
