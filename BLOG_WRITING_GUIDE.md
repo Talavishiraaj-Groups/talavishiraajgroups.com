@@ -279,6 +279,18 @@ Every post targets one search phrase (`keyword` in the frontmatter) that a buyer
 
 Good post titles promise a specific answer: "What an AI chatbot costs a 50 person company in 2026", not "The future of AI chatbots".
 
+### Demand-led priorities (set 10 December 2026, from real data)
+
+Search Console, 28 days to 7 December 2026: 53 clicks and 7,470 impressions, and only 75 of 145 pages earned any impressions. The blog carries the site. News posts spike and fade within about a week: the GPT-6.2 comparison had 3,165 impressions and 14 clicks, then interest moved on. Buyer posts hold steady impressions week after week: AI chatbot cost 237, healthcare cost 259, logistics cost 117. Daily visitors fall whenever a spike ends and nothing steady replaces it, so the mix leans toward steady demand:
+
+1. **Trending days (Tuesday, Thursday) need an evergreen core.** Publish a news post only if a buyer will still search its core question in three months, for example breach notice duties or vendor contract terms. Otherwise write a buyer post from the list below. A story that only feeds a short spike is not worth the slot.
+2. **Regional cost posts for our markets.** Google US autocomplete on 10 December 2026 suggests: "software development cost in dubai", "software development cost in uk", "app development cost in dubai", "app development cost in uae", "app development cost in uk", "app development cost in usa" and "app development cost in 2026". Each needs local rates and sources from that market (UAE, UK or US), never figures carried over from another country. These match our markets in priority order, which a general cost post cannot.
+3. **Software cost accounting.** "software development costs capitalized or expensed", "software development costs tax treatment" and the 2025 US tax law changes rank high in autocomplete. Finance leads type these before they approve a build. Write from primary sources only (IRS guidance, the statute, FASB), say plainly that it is not tax advice, and link to the cost calculators.
+4. **AI agent cost.** "ai agent cost per month", "ai agent cost comparison" and "ai agent cost vs salary" are buyer phrases. Use one as the week's single AI buyer post.
+5. **Refresh before adding.** When a buyer post drops off page two for its head phrase, refreshing it with what the new page one has is worth more than a new post on a fresh phrase.
+
+The weekly review should check these phrases with Trends and the US top 10, add the winnable ones to the backlogs, and say under NEEDS OWNER that directory listings (Clutch, GoodFirms) remain the biggest missing piece: AI answers and buyer searches quote those lists, and we are on none of them.
+
 ## When a post stalls or drops: risks and what to do
 
 Rankings move every week. Treat each pattern below as a known risk with a set response, so nobody guesses. The weekly review names the pattern in `Close to page one` or `Post goals`, and the improvement it makes follows the matching row.
