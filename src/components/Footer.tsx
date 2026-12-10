@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { capabilities } from '@/content/capabilities';
-import { EMAIL, legalNav } from '@/content';
+import { EMAIL, legalNav, sectors } from '@/content';
+import { services } from '@/content/service-catalog';
 import { getPosts } from '@/lib/blog';
 import { LocalTime } from './LocalTime';
 
@@ -52,6 +53,34 @@ export function Footer() {
               { href: '/resources', label: 'Resources' },
             ]}
           />
+        </div>
+
+        {/* Every named service and sector, linked from every page, so search engines find them from any page they crawl. */}
+        <div className="mt-16 grid gap-10 border-t border-line pt-8 md:grid-cols-12">
+          <div className="md:col-span-8">
+            <div className="eyebrow text-muted">Services we offer</div>
+            <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[13px] text-ink/70">
+              {services.map((s) => (
+                <li key={s.slug}>
+                  <Link href={`/services/${s.slug}`} className="transition-colors hover:text-signal">
+                    {s.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="md:col-span-4">
+            <div className="eyebrow text-muted">Sectors</div>
+            <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[13px] text-ink/70">
+              {sectors.map((s) => (
+                <li key={s.slug}>
+                  <Link href={`/sectors/${s.slug}`} className="transition-colors hover:text-signal">
+                    {s.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
         {latest.length > 0 && (

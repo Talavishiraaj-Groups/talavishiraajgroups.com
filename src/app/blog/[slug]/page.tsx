@@ -11,6 +11,8 @@ import { ReadNudge } from '@/components/ReadNudge';
 import { SubscribeBox } from '@/components/SubscribeBox';
 import { formatDate, getPost, getPosts, localVersionsOf } from '@/lib/blog';
 import { withLegacySeo } from '@/lib/seo';
+import { serviceBySlug } from '@/content/service-catalog';
+import { sectors } from '@/content';
 
 const BASE = 'https://www.talavishiraajgroups.com';
 
@@ -55,6 +57,37 @@ const closerFor = (html: string) => {
   const slug = html.match(/href="\/services\/([a-z-]+)"/)?.[1];
   const c = slug ? CLOSERS[slug] : undefined;
   return c ? { ...c, href: `/services/${slug}` } : null;
+};
+
+/** Named services and sectors a post leads to, by its tags and slug. Contextual links from posts are how search
+ * engines find and rank the service pages, which otherwise sit two clicks deep. */
+const SERVICE_RULES: [RegExp, string][] = [
+  [/ai chatbot/, 'ai-chatbot-development'],
+  [/ai agent/, 'ai-agent-development'],
+  [/ai strategy|roi|ai vendors/, 'ai-strategy-and-use-case-assessment'],
+  [/ai models|ai research|openai/, 'ai-prototype-to-production'],
+  [/security|vendor risk|breach|post-quantum/, 'application-security'],
+  [/erp/, 'crm-and-erp-implementation'],
+  [/integration/, 'api-and-systems-integration'],
+  [/migration|implementation/, 'system-rollout-and-migration'],
+  [/modernization|technical-debt/, 'legacy-system-modernization'],
+  [/hardware|pcb|product development/, 'hardware-product-development'],
+  [/iot/, 'iot-and-embedded-development'],
+  [/maintenance|manufacturing/, 'machine-learning-and-forecasting'],
+  [/outage|resilience|devops/, 'governance-and-risk-frameworks'],
+  [/operations|supply chain|logistics/, 'operations-dashboards'],
+  [/healthcare|insurance|ecommerce|software-development-cost|build vs buy|vendor choice/, 'web-application-development'],
+];
+const SECTOR_RULES: [RegExp, string][] = [
+  [/healthcare/, 'healthcare'], [/insurance/, 'insurance'], [/logistics|supply chain/, 'supply-chain-logistics'],
+  [/manufacturing|maintenance/, 'manufacturing'], [/ecommerce/, 'ecommerce'], [/iot|pcb/, 'iot-connected-devices'],
+  [/payments|treasury|exchange/, 'financial-services'],
+];
+const servicesFor = (tags: string[], slug: string) => {
+  const t = `${tags.join(' ')} ${slug}`.toLowerCase();
+  const svc = [...new Set(SERVICE_RULES.filter(([r]) => r.test(t)).map(([, s]) => s))].slice(0, 3).map((s) => serviceBySlug(s)).filter((s): s is NonNullable<typeof s> => !!s);
+  const sec = [...new Set(SECTOR_RULES.filter(([r]) => r.test(t)).map(([, s]) => s))].slice(0, 2).map((s) => sectors.find((x) => x.slug === s)).filter((s): s is NonNullable<typeof s> => !!s);
+  return [...svc.map((s) => ({ href: `/services/${s.slug}`, label: s.name })), ...sec.map((s) => ({ href: `/sectors/${s.slug}`, label: `${s.name} sector` }))];
 };
 
 /** The free calculator that fits a post, shown in the mid-article box. */
@@ -224,6 +257,22 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                       </Link>
                     </p>
                   );
+                })()}
+                {(() => {
+                  const links = servicesFor(p.tags, p.slug);
+                  return links.length > 0 ? (
+                    <p className="mt-3 text-[14px] text-paper/65">
+                      How we help:{' '}
+                      {links.map((l, i) => (
+                        <span key={l.href}>
+                          {i > 0 && ', '}
+                          <Link href={l.href} className="text-paper underline underline-offset-4 hover:text-signal">
+                            {l.label}
+                          </Link>
+                        </span>
+                      ))}
+                    </p>
+                  ) : null;
                 })()}
               </div>
 
