@@ -39,7 +39,7 @@ Insurance software development cost in 2026 runs from about $40,000 for a policy
 [ { "value": "$40K to $90K", "label": "Policyholder MVP: policy view, ID cards, payments (Hyperlink InfoSystem, 2026)" }, { "value": "$90K to $200K", "label": "Full app with quoting, claims and an agent dashboard (Hyperlink)" }, { "value": "$200K to $500K+", "label": "Enterprise, multi-line platform (Hyperlink)" }, { "value": "9 to 18 months", "label": "Typical build time for a policy administration system (UpBusiness)" } ]
 ```
 
-A quick word on the search results for this phrase. Half of Google's first page is about insurance for software developers, such as liability cover for freelancers. This post is about the other thing: what it costs an insurer, broker, managing general agent (MGA) or insurtech to have software built.
+A quick word on the search results for this phrase. Half of Google's first page is about insurance for software developers, such as liability cover for freelancers. This post is about the other thing: what it costs [an insurer, broker, managing general agent (MGA) or insurtech](/sectors/insurance) to have software built.
 
 ## How much does insurance software cost by system type?
 

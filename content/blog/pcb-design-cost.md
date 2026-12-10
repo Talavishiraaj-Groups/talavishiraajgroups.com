@@ -86,7 +86,7 @@ A low rate with more hours is not a saving. Cad Crowd warns that a quote that lo
 
 ## A worked budget for a first four-layer board
 
-Take a four-layer, 2 by 3 inch board for a connected sensor, designed from a finished spec and built twice before it works. This is our estimate from the sources above, not a quote.
+Take a four-layer, 2 by 3 inch board for [a connected sensor](/sectors/iot-connected-devices), designed from a finished spec and built twice before it works. This is our estimate from the sources above, not a quote.
 
 | Line | Low | High | Basis |
 | --- | --- | --- | --- |

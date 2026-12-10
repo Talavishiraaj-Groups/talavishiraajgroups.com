@@ -1,4 +1,7 @@
 import type { Metadata } from 'next';
+import { sectorLinks } from '@/content/sector-links';
+import { serviceBySlug } from '@/content/service-catalog';
+import { getPost } from '@/lib/blog';
 import { inSentence } from '@/lib/text';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -30,6 +33,9 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
   const reading = s.reading.map((r) => insightBySlug(r)!).filter(Boolean);
   const related = cases.filter((c) => c.recurs.includes(s.name));
   const lead = caps[0];
+  const links = sectorLinks[s.slug];
+  const named = (links?.services ?? []).map((x) => serviceBySlug(x)).filter((x): x is NonNullable<typeof x> => !!x);
+  const posts = (links?.posts ?? []).map((x) => getPost(x)).filter((x): x is NonNullable<typeof x> => !!x);
   const d = sectorDepth[s.slug];
   const faqs = d ? [...s.faqs, ...d.faqs] : s.faqs;
 
@@ -89,25 +95,36 @@ This is a starting list for planning, not legal advice. Confirm which obligation
           <div className="mt-12 grid gap-4 md:grid-cols-3">
             {caps.map((c, i) => (
               <Reveal key={c.slug} delay={i * 0.08}>
-                <Link href={`/services/${c.slug}`} className="group block overflow-hidden rounded-3xl border border-line bg-white transition-shadow hover:shadow-xl">
+                <div className="group relative h-full overflow-hidden rounded-3xl border border-line bg-white transition-shadow hover:shadow-xl">
                   <div className="relative aspect-[16/10] border-b border-line" style={{ background: `radial-gradient(60% 60% at 50% 55%, ${c.tint}1f, transparent)` }}>
                     <CapVisual kind={c.visual} tint={c.tint} />
                   </div>
                   <div className="p-6">
                     <div className="flex items-center justify-between">
-                      <span className="font-medium tracking-tight group-hover:text-signal">{c.name}</span>
+                      <Link href={`/services/${c.slug}`} className="font-medium tracking-tight after:absolute after:inset-0 group-hover:text-signal">{c.name}</Link>
                       <ArrowUpRight className="h-4 w-4 text-ink/30 group-hover:text-signal" />
                     </div>
                     <p className="mt-2 text-sm leading-relaxed text-muted">{c.summary}</p>
+                    {named.some((n) => n.area === c.slug) && (
+                      <ul className="relative z-10 mt-5 flex flex-wrap gap-2">
+                        {named.filter((n) => n.area === c.slug).map((n) => (
+                          <li key={n.slug}>
+                            <Link href={`/services/${n.slug}`} className="inline-block rounded-full border border-ink/10 bg-paper/60 px-3 py-1 text-[13px] text-ink/70 transition-colors hover:border-signal hover:text-signal">
+                              {n.name}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
-                </Link>
+                </div>
               </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      {(reading.length > 0 || related.length > 0) && (
+      {(reading.length > 0 || related.length > 0 || posts.length > 0) && (
         <section className="wrap py-20">
           <div className="grid gap-10 md:grid-cols-2">
             {related.length > 0 && (
@@ -123,10 +140,16 @@ This is a starting list for planning, not legal advice. Confirm which obligation
                 </div>
               </div>
             )}
-            {reading.length > 0 && (
+            {(reading.length > 0 || posts.length > 0) && (
               <div>
                 <Eyebrow className="mb-6">Worth reading first</Eyebrow>
                 <div className="space-y-3">
+                  {posts.map((p) => (
+                    <Link key={p.slug} href={`/blog/${p.slug}`} className="group block rounded-2xl border border-line bg-white p-5 hover:border-signal/40">
+                      <div className="eyebrow text-muted">Blog</div>
+                      <div className="mt-2 font-medium tracking-tight group-hover:text-signal">{p.title}</div>
+                    </Link>
+                  ))}
                   {reading.map((r) => (
                     <Link key={r.slug} href={`/insights/${r.slug}`} className="group block rounded-2xl border border-line bg-white p-5 hover:border-signal/40">
                       <div className="eyebrow text-muted">{r.readTime}</div>

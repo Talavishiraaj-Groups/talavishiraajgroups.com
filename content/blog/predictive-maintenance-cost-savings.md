@@ -54,7 +54,7 @@ Three sources are worth knowing, and they do not say quite the same thing.
 
 The Department of Energy guide estimates savings of 8% to 12% over a preventive program. For a site that mostly fixes things after they break, it says savings could exceed 30% to 40%. It also quotes older independent surveys: a 10 times return on investment, 25% to 30% lower maintenance costs, 70% to 75% fewer breakdowns and 35% to 45% less downtime. Those survey figures are widely repeated, including in Deloitte reports. They are averages from programs that worked, so treat them as a ceiling.
 
-NIST's survey of US manufacturers is more sober and more recent. In [its report](https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-34.pdf), Douglas Thomas and Brian Weiss estimate that discrete manufacturers spent $57.3 billion on machinery maintenance in 2016 and lost another $119.1 billion to preventable maintenance problems, mostly through lost sales. On average, 45.7% of maintenance was reactive.
+NIST's survey of US manufacturers is more sober and more recent. In [its report](https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-34.pdf), Douglas Thomas and Brian Weiss estimate that [discrete manufacturers](/sectors/manufacturing) spent $57.3 billion on machinery maintenance in 2016 and lost another $119.1 billion to preventable maintenance problems, mostly through lost sales. On average, 45.7% of maintenance was reactive.
 
 ```stats
 [

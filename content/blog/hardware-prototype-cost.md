@@ -113,7 +113,7 @@ On a $60,000 works-like prototype that qualifies, that is roughly the difference
 
 The stages are the same. The currency and the certification differ. DENOTEC, a UK electronics design firm, puts a functional prototype at £20,000 to £60,000 or more and a proof of concept at £10,000 to £30,000. For selling into Europe, testing for the CE mark (the EU's conformity marking) replaces or adds to the work for the US Federal Communications Commission (FCC).
 
-RMBG estimates EU plus US market access for a typical connected consumer device with a pre-certified radio at €60,000 to €120,000 all in, over about nine months. That is far above the Predictable Designs range because it covers a full certification campaign for an online consumer product rather than a simple device. Check which kind of product a figure describes before you budget with it.
+RMBG estimates EU plus US market access for [a typical connected consumer device](/sectors/iot-connected-devices) with a pre-certified radio at €60,000 to €120,000 all in, over about nine months. That is far above the Predictable Designs range because it covers a full certification campaign for an online consumer product rather than a simple device. Check which kind of product a figure describes before you budget with it.
 
 ## Questions to ask a vendor before you sign
 

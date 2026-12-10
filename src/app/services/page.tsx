@@ -6,8 +6,6 @@ import { Reveal } from '@/components/motion';
 import { sectors } from '@/content';
 import Link from 'next/link';
 import { withLegacySeo } from '@/lib/seo';
-import { capabilities } from '@/content/capabilities';
-import { servicesIn } from '@/content/service-catalog';
 
 export const metadata: Metadata = withLegacySeo('/services', {
   title: 'Engineering and AI services',
@@ -29,28 +27,6 @@ export default function ServicesPage() {
         italic={['build', 'run']}
         lead="Every service we offer, from websites and AI agents to hardware prototypes, research and search visibility. Pick the one you need below; real problems often need two or three, which is why they sit under one roof."
       />
-      <section className="wrap pb-20">
-        <div className="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-          {capabilities.map((c) => (
-            <div key={c.slug}>
-              <Link href={`/services/${c.slug}`} className="text-lg font-medium tracking-tight hover:text-signal">
-                {c.name} →
-              </Link>
-              <p className="mt-1 text-sm text-muted">{c.short}</p>
-              <ul className="mt-4 divide-y divide-line border-y border-line">
-                {servicesIn(c.slug).map((s) => (
-                  <li key={s.slug}>
-                    <Link href={`/services/${s.slug}`} className="group block py-3">
-                      <span className="text-[15px] font-medium group-hover:text-signal">{s.name}</span>
-                      <span className="mt-0.5 block text-[13px] text-muted">{s.short}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </section>
       <ServicesScroller />
 
       <section className="border-y border-line bg-paper2/60 py-24 md:py-32">

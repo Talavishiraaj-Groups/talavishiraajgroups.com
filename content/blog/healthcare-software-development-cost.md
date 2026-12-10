@@ -34,7 +34,7 @@ sources:
     url: "https://digital.nhs.uk/services/digital-technology-assessment-criteria-dtac"
 ---
 
-Healthcare app development cost in 2026 runs from about $60,000 for a focused booking app to more than $250,000 for a clinic or hospital platform, on agency ranges published by [Three Circle](https://threecircle.io/healthcare-app-development-cost/) and last updated on 27 October. A new Health Insurance Portability and Accountability Act (HIPAA) Privacy Rule, finalized by the Department of Health and Human Services (HHS) on 16 November, adds a fresh reason to budget carefully. Here is what drives the number and what we would do.
+Healthcare app development cost in 2026 runs from about $60,000 for a focused booking app to more than $250,000 for [a clinic or hospital platform](/sectors/healthcare), on agency ranges published by [Three Circle](https://threecircle.io/healthcare-app-development-cost/) and last updated on 27 October. A new Health Insurance Portability and Accountability Act (HIPAA) Privacy Rule, finalized by the Department of Health and Human Services (HHS) on 16 November, adds a fresh reason to budget carefully. Here is what drives the number and what we would do.
 
 ```stats
 [ { "value": "$60K to $150K", "label": "Focused tool: booking app or patient portal (Three Circle, 2026)" }, { "value": "$120K to $250K+", "label": "Telehealth or remote patient monitoring (Three Circle)" }, { "value": "$250K+", "label": "Hospital or clinic platform with record integration (Three Circle)" }, { "value": "$135,980", "label": "Median US software developer wage, May 2025, before benefits (BLS)" } ]

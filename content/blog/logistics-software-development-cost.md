@@ -36,7 +36,7 @@ sources:
     url: "https://transport.ec.europa.eu/transport-themes/logistics-and-multimodal-transport/efti-regulation_en"
 ---
 
-Logistics software development cost in 2026 runs from about $35,000 for a tool that handles one workflow to more than $550,000 for a multi-site enterprise program, on planning ranges [JustSoftware published](https://justsoftware.io/blogs/logistics-software-development-cost) on 6 August. The bigger question for most carriers, distributors and shippers is whether to build at all, because a lot of logistics work is already sold by the month. Here are the numbers and how we would decide.
+Logistics software development cost in 2026 runs from about $35,000 for a tool that handles one workflow to more than $550,000 for a multi-site enterprise program, on planning ranges [JustSoftware published](https://justsoftware.io/blogs/logistics-software-development-cost) on 6 August. The bigger question for most [carriers, distributors and shippers](/sectors/supply-chain-logistics) is whether to build at all, because a lot of logistics work is already sold by the month. Here are the numbers and how we would decide.
 
 ```stats
 [ { "value": "$35K to $75K", "label": "Focused tool: one workflow, few integrations (JustSoftware, 2026)" }, { "value": "$100K to $220K", "label": "Connected platform: several modules, partner links, analytics (JustSoftware)" }, { "value": "$250K to $550K+", "label": "Enterprise program: multi-site rollout, optimization, migration (JustSoftware)" }, { "value": "15% to 25%", "label": "Of the build cost, every year, for upkeep and new features (JustSoftware)" } ]
