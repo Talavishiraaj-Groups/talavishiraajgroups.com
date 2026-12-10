@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { whatWeDoLink } from '@/content/what-we-do-links';
 import { aOrAn, inSentence } from '@/lib/text';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -106,7 +107,13 @@ export default async function CapabilityPage({ params }: { params: Promise<{ slu
             {c.whatWeDo.map((w, i) => (
               <Reveal as="li" key={w} delay={i * 0.04} className="group flex items-baseline gap-6 border-t border-line py-5 last:border-b">
                 <span className="w-8 text-xs text-muted">{String(i + 1).padStart(2, '0')}</span>
-                <span className="text-lg tracking-tight transition-transform duration-500 group-hover:translate-x-2 md:text-xl">{w}</span>
+                {whatWeDoLink[w] ? (
+                  <Link href={`/services/${whatWeDoLink[w]}`} className="flex flex-1 items-baseline justify-between gap-4 text-lg tracking-tight transition-all duration-500 group-hover:translate-x-2 hover:text-signal md:text-xl">
+                    {w} <ArrowUpRight className="h-4 w-4 shrink-0 text-ink/30 group-hover:text-signal" />
+                  </Link>
+                ) : (
+                  <span className="text-lg tracking-tight transition-transform duration-500 group-hover:translate-x-2 md:text-xl">{w}</span>
+                )}
               </Reveal>
             ))}
           </ol>

@@ -12,7 +12,6 @@ import { ContactForm } from '@/components/ContactForm';
 import { JsonLd, BASE, breadcrumbLd, faqLd } from '@/lib/schema';
 import { serviceDepth } from '@/content/depth';
 import { inSentence } from '@/lib/text';
-import { ListSection, PointsSection } from '@/components/depth';
 
 /** Plural noun phrase for headings where "<name> projects" reads badly. */
 const TOPIC: Record<string, string> = {
@@ -68,33 +67,41 @@ export function ServiceView({ s }: { s: Service }) {
       <section className="pt-32 md:pt-36">
         <div className="wrap">
           <Crumbs items={[{ href: '/services', label: 'Services' }, { href: `/services/${area.slug}`, label: area.name }, { label: s.name }]} />
-          <div className="mt-10 max-w-4xl">
-            <p className="text-sm text-muted">
-              Part of <Link href={`/services/${area.slug}`} className="underline underline-offset-4 hover:text-signal">{area.name}</Link>
-            </p>
-            <h1 className="mt-4 text-h1 font-medium">{s.name}</h1>
-            <div className="mt-8 rounded-3xl border border-line bg-white p-6 md:p-8">
-              <p className="text-[13px] text-signal">In short</p>
-              <p className="mt-3 text-[clamp(1.05rem,1.6vw,1.3rem)] leading-relaxed tracking-tight">{s.answer}</p>
-            </div>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a href="#enquire" className="inline-flex min-h-[48px] items-center rounded-full bg-signal px-6 text-[15px] font-medium text-white hover:bg-ink">
-                Describe your project
-              </a>
-              <Link href="/book" className="inline-flex min-h-[48px] items-center rounded-full border border-ink/20 px-6 text-[15px] hover:border-ink">
-                Book a call
-              </Link>
+          <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-start">
+            <div className="lg:col-span-7">
+              <h1 className="text-h1 font-medium">{s.name}</h1>
+              <p className="mt-6 text-[clamp(1.1rem,1.7vw,1.35rem)] leading-relaxed tracking-tight text-ink/80">{s.answer}</p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="#enquire" className="inline-flex min-h-[48px] items-center rounded-full bg-signal px-6 text-[15px] font-medium text-white hover:bg-ink">
+                  Describe your project
+                </a>
+                <Link href="/book" className="inline-flex min-h-[48px] items-center rounded-full border border-ink/20 px-6 text-[15px] hover:border-ink">
+                  Book a call
+                </Link>
+              </div>
               {s.tool && (
-                <Link href={s.tool.href} className="inline-flex min-h-[48px] items-center rounded-full border border-ink/20 px-6 text-[15px] hover:border-ink">
-                  Free tool: {s.tool.label}
+                <Link href={s.tool.href} className="mt-5 inline-flex items-center gap-2 text-[15px] text-signal hover:text-ink">
+                  Free tool: {s.tool.label} <ArrowUpRight className="h-4 w-4" />
                 </Link>
               )}
             </div>
+            <aside className="rounded-3xl border border-line bg-white p-7 lg:col-span-5">
+              <p className="text-[13px] text-signal">This is for you if</p>
+              <ul className="mt-4 space-y-4">
+                {s.signals.map((x) => (
+                  <li key={x} className="flex gap-3 text-[16px] leading-snug tracking-tight">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-signal" />
+                    <span>{x}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-6 border-t border-line pt-4 text-[14px] leading-relaxed text-muted">{area.when}</p>
+            </aside>
           </div>
         </div>
       </section>
 
-      <section className="wrap py-16 md:py-20">
+      <section className="wrap pt-20 pb-16 md:pt-24">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <h2 className="text-h2 font-medium">What is included</h2>
@@ -110,26 +117,63 @@ export function ServiceView({ s }: { s: Service }) {
         </div>
       </section>
 
-      <section className="bg-paper2/70 py-16 md:py-20">
-        <div className="wrap grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-5">
-            <h2 className="text-h2 font-medium">When you need this</h2>
-            <p className="mt-4 text-[15px] text-muted">{area.when}</p>
-          </div>
-          <div className="grid gap-4 sm:grid-cols-3 lg:col-span-7">
-            {s.signals.map((x) => (
-              <p key={x} className="rounded-3xl border border-line bg-white p-6 text-[17px] leading-snug tracking-tight">{x}</p>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {d && (
         <>
-          <PointsSection title={`What sets the size of ${topic}`} points={d.scope} />
-          <PointsSection tinted title={`How we run ${topic}`} points={d.steps} />
-          <ListSection title="What you hold when we finish" items={d.deliverables} />
-          <PointsSection tinted title={`Where ${topic} go wrong`} points={d.mistakes} />
+          <section className="bg-paper2/70 py-16 md:py-20">
+            <div className="wrap">
+              <h2 className="text-h2 max-w-3xl font-medium">How we run {topic}</h2>
+              <ol className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+                {d.steps.map((p, i) => (
+                  <li key={p.title} className="relative rounded-3xl border border-line bg-white p-6">
+                    <span className="grid h-9 w-9 place-items-center rounded-full bg-signal text-sm font-medium text-white">{i + 1}</span>
+                    <h3 className="mt-5 text-lg font-medium tracking-tight">{p.title}</h3>
+                    <p className="mt-2 text-[15px] leading-relaxed text-ink/70">{p.text}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </section>
+
+          <section className="wrap py-16 md:py-20">
+            <div className="grid gap-12 lg:grid-cols-2">
+              <div>
+                <h2 className="text-h2 font-medium">What you hold when we finish</h2>
+                <ul className="mt-8">
+                  {d.deliverables.map((x) => (
+                    <li key={x} className="flex gap-4 border-t border-line py-4 text-[17px] leading-snug tracking-tight last:border-b">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-signal" />
+                      <span>{x}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h2 className="text-h2 font-medium">What sets the size of {topic}</h2>
+                <div className="mt-8 space-y-6">
+                  {d.scope.map((p) => (
+                    <div key={p.title}>
+                      <h3 className="text-lg font-medium tracking-tight">{p.title}</h3>
+                      <p className="mt-2 text-[15px] leading-relaxed text-ink/70">{p.text}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section className="wrap pb-16 md:pb-20">
+            <div className="rounded-3xl bg-ink p-8 text-paper md:p-12">
+              <h2 className="text-h2 font-medium">Where {topic} go wrong</h2>
+              <div className="mt-8 grid gap-8 md:grid-cols-3">
+                {d.mistakes.map((p) => (
+                  <div key={p.title} className="border-t border-paper/20 pt-5">
+                    <h3 className="text-lg font-medium tracking-tight">{p.title}</h3>
+                    <p className="mt-2 text-[15px] leading-relaxed text-paper/70">{p.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
         </>
       )}
 

@@ -195,7 +195,8 @@ export function WhoWeAre() {
   );
 }
 
-export function CapabilityBento() {
+/** named: the services in each area, passed from the server page so the full catalog stays out of the client bundle. */
+export function CapabilityBento({ named = {} }: { named?: Record<string, { slug: string; name: string }[]> }) {
   const span = ['md:col-span-7', 'md:col-span-5', 'md:col-span-4', 'md:col-span-4', 'md:col-span-4', 'md:col-span-12'];
   return (
     <section className="border-y border-line bg-paper2/60 py-24 md:py-32">
@@ -208,7 +209,7 @@ export function CapabilityBento() {
         <Stagger className="mt-16 grid gap-4 md:grid-cols-12">
           {capabilities.map((c, i) => (
             <StaggerItem key={c.slug} className={span[i]}>
-              <Link href={`/services/${c.slug}`} className={clsx('group relative flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-white transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_30px_60px_-30px_rgba(10,11,13,0.3)]', i === 5 ? 'md:flex-row' : '')}>
+              <div className={clsx('group relative flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-white transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_30px_60px_-30px_rgba(10,11,13,0.3)]', i === 5 ? 'md:flex-row' : '')}>
                 <div className={clsx('relative border-line', i === 5 ? 'md:w-1/2 md:border-r' : 'border-b', i < 2 ? 'aspect-[16/9]' : 'aspect-[4/3]', i === 5 && 'md:aspect-auto md:min-h-[300px]')}>
                   <div className="absolute inset-0 opacity-50 transition-opacity duration-700 group-hover:opacity-100" style={{ background: `radial-gradient(60% 60% at 50% 60%, ${c.tint}22, transparent)` }} />
                   <CapVisual kind={c.visual} tint={c.tint} />
@@ -218,10 +219,26 @@ export function CapabilityBento() {
                     <span className="text-xs text-muted">{c.n}</span>
                     <ArrowUpRight className="h-5 w-5 text-ink/30 transition-all duration-500 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-signal" />
                   </div>
-                  <h3 className="mt-3 text-2xl font-medium tracking-tight">{c.name}</h3>
+                  <h3 className="mt-3 text-2xl font-medium tracking-tight">
+                    {/* The title link covers the card; the service links below sit above it. */}
+                    <Link href={`/services/${c.slug}`} className="after:absolute after:inset-0 group-hover:text-signal">
+                      {c.name}
+                    </Link>
+                  </h3>
                   <p className="mt-3 text-[15px] leading-relaxed text-muted">{c.summary}</p>
+                  {(named[c.slug] ?? []).length > 0 && (
+                    <ul className="relative z-10 mt-5 flex flex-wrap gap-2">
+                      {(named[c.slug] ?? []).map((s) => (
+                        <li key={s.slug}>
+                          <Link href={`/services/${s.slug}`} className="inline-block rounded-full border border-ink/10 bg-paper/60 px-3 py-1 text-[13px] text-ink/70 transition-colors hover:border-signal hover:text-signal">
+                            {s.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
-              </Link>
+              </div>
             </StaggerItem>
           ))}
         </Stagger>

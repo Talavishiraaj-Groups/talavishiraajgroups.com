@@ -7,6 +7,7 @@ import clsx from 'clsx';
 import { ArrowUpRight, Check } from 'lucide-react';
 import { capabilities, Capability } from '@/content/capabilities';
 import { cases } from '@/content/cases';
+import { whatWeDoLink } from '@/content/what-we-do-links';
 import { CapVisual } from './visuals';
 import { ease } from './motion';
 
@@ -82,7 +83,14 @@ function CapBlock({ c, onActive }: { c: Capability; onActive: () => void }) {
           <ul className="space-y-3">
             {c.whatWeDo.map((w) => (
               <li key={w} className="flex gap-3 text-[15px] leading-relaxed">
-                <Check className="mt-1 h-4 w-4 shrink-0" style={{ color: c.tint }} /> {w}
+                <Check className="mt-1 h-4 w-4 shrink-0" style={{ color: c.tint }} />
+                {whatWeDoLink[w] ? (
+                  <Link href={`/services/${whatWeDoLink[w]}`} className="group/w underline decoration-ink/20 underline-offset-4 transition-colors hover:text-signal hover:decoration-signal">
+                    {w} <ArrowUpRight className="inline h-3.5 w-3.5 text-ink/30 group-hover/w:text-signal" />
+                  </Link>
+                ) : (
+                  <span>{w}</span>
+                )}
               </li>
             ))}
           </ul>
