@@ -1,4 +1,7 @@
 import type { Metadata } from 'next';
+import { JsonLd, breadcrumbLd, collectionLd } from '@/lib/schema';
+import { cases } from '@/content/cases';
+
 import Link from 'next/link';
 import { PageHero } from '@/components/PageHero';
 import { OutcomeArt } from '@/components/illustrations';
@@ -22,6 +25,7 @@ const principles = [
 export default function CaseStudiesPage() {
   return (
     <>
+      <JsonLd data={[collectionLd({ path: '/case-studies', name: 'Case studies', description: 'Anonymized accounts of real engagements.', items: cases.map((x) => ({ name: x.title, path: `/case-studies/${x.slug}` })) }), breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Case studies', path: '/case-studies' }])]} />
       <PageHero
         aside={<div className="fade-up" style={{ animationDelay: '0.5s' }}><OutcomeArt /></div>}
         eyebrow="Case studies"

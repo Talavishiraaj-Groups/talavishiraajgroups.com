@@ -1,4 +1,7 @@
 import type { Metadata } from 'next';
+import { JsonLd, breadcrumbLd, collectionLd } from '@/lib/schema';
+import { services } from '@/content/service-catalog';
+
 import { PageHero } from '@/components/PageHero';
 import { ServicesScroller } from '@/components/services';
 import { CtaBand, SectionHead } from '@/components/ui';
@@ -21,6 +24,7 @@ const diffs = [
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd data={[collectionLd({ path: '/services', name: 'Engineering and AI services', description: 'Every service Talavishiraaj Groups offers.', items: services.map((x) => ({ name: x.name, path: `/services/${x.slug}` })) }), breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Services', path: '/services' }])]} />
       <PageHero
         eyebrow="Services"
         title="Engineering and AI services: what we build and run"

@@ -5,6 +5,7 @@ import { BuildVsBuy } from '@/components/BuildVsBuy';
 import { Accordion, CtaBand, Eyebrow } from '@/components/ui';
 import { JsonLd, articleLd, breadcrumbLd } from '@/lib/schema';
 import { withLegacySeo } from '@/lib/seo';
+import { Q, leanText } from '@/content/build-vs-buy';
 
 export const metadata: Metadata = withLegacySeo('/build-vs-buy', {
   title: 'Build, buy, or partner? Seven questions that decide it',
@@ -31,7 +32,44 @@ export default function BuildVsBuyPage() {
       <section className="wrap pb-24">
         <BuildVsBuy />
       </section>
-      <section className="wrap pb-16">
+      <section className="border-y border-line bg-paper2/60 py-20 md:py-24">
+        <div className="wrap">
+          <h2 className="text-h2 max-w-3xl font-medium">The seven questions, and what each answer points to</h2>
+          <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-muted">The same questions as the tool above, written out so you can take them into a meeting. Each answer leans toward building, buying or partnering, or adds risk that deserves more homework before anyone commits.</p>
+          <ol className="mt-12 grid gap-4 md:grid-cols-2">
+            {Q.map((x, i) => (
+              <li key={x.q} className="rounded-3xl border border-line bg-white p-7">
+                <span className="text-xs text-muted">{String(i + 1).padStart(2, '0')}</span>
+                <h3 className="mt-3 text-xl font-medium tracking-tight">{x.q}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-ink/70">{x.help}</p>
+                <ul className="mt-5 space-y-2 border-t border-line pt-4">
+                  {x.opts.map((o) => {
+                    const lean = (['build', 'partner', 'buy'] as const).filter((k) => o.s[k]).map((k) => leanText[k].t.toLowerCase());
+                    const label = [lean.length ? `leans ${lean.join(' or ')}` : '', o.s.risk ? (o.s.risk > 1 ? 'adds a lot of risk' : 'adds risk') : ''].filter(Boolean).join(', ') || 'neutral';
+                    return (
+                      <li key={o.l} className="flex items-baseline justify-between gap-4 text-[14px]">
+                        <span>{o.l}</span>
+                        <span className="shrink-0 text-muted">{label}</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </li>
+            ))}
+          </ol>
+          <h2 className="mt-20 text-h2 max-w-3xl font-medium">What the three leanings mean</h2>
+          <div className="mt-10 grid gap-8 md:grid-cols-3">
+            {(['build', 'partner', 'buy'] as const).map((k) => (
+              <div key={k} className="border-t border-ink/15 pt-5">
+                <h3 className="text-lg font-medium tracking-tight">{leanText[k].t}</h3>
+                <p className="mt-2 text-[15px] leading-relaxed text-ink/70">{leanText[k].d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10 max-w-3xl text-[15px] leading-relaxed text-muted">Risk answers do not change the leaning. They tell you how much checking the decision deserves: a choice that touches several teams, is hard to undo, has no owner in year two or is encouraged by someone paid to say yes needs a written case and an outside read before money moves.</p>
+        </div>
+      </section>
+      <section className="wrap py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <Eyebrow className="mb-6">Questions</Eyebrow>

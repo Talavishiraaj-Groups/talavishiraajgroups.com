@@ -35,6 +35,8 @@ export function withLegacySeo(path: string, meta: Metadata): Metadata {
   return {
     ...meta,
     ...(old?.title ? { title: { absolute: old.title } } : {}),
+    // Google shows about 60 characters: drop the brand suffix when it would push a page's own title past that.
+    ...(!old?.title && typeof meta.title === 'string' && meta.title.length + SITE.length + 3 > 60 ? { title: { absolute: meta.title } } : {}),
     description,
     alternates: { canonical: path, ...(meta.alternates ?? {}) },
     openGraph: {

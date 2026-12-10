@@ -14,6 +14,7 @@ import { Reveal, SplitWords } from '@/components/motion';
 import { Accordion, CtaBand, Eyebrow } from '@/components/ui';
 import { CapVisual } from '@/components/visuals';
 import { withLegacySeo } from '@/lib/seo';
+import { BASE, JsonLd, breadcrumbLd, faqLd } from '@/lib/schema';
 import { sectorDepth } from '@/content/depth';
 import { ListSection, PointsSection, ProseSection } from '@/components/depth';
 
@@ -41,6 +42,23 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
 
   return (
     <>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: s.title,
+            serviceType: `Software, data and AI engineering for ${inSentence(s.name)}`,
+            description: s.problem,
+            url: `${BASE}/sectors/${s.slug}`,
+            audience: { '@type': 'BusinessAudience', audienceType: s.name },
+            provider: { '@type': 'Organization', name: 'Talavishiraaj Groups', url: BASE },
+            areaServed: ['United States', 'United Kingdom', 'United Arab Emirates', 'Europe', 'India'],
+          },
+          breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Sectors', path: '/sectors' }, { name: s.name, path: `/sectors/${s.slug}` }]),
+          faqLd(faqs),
+        ]}
+      />
       <section className="pt-32 md:pt-40">
         <div className="wrap">
           <Crumbs items={[{ href: '/sectors', label: 'Sectors' }, { label: s.name }]} />

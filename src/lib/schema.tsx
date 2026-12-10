@@ -41,6 +41,18 @@ export function breadcrumbLd(items: { name: string; path: string }[]) {
   };
 }
 
+/** A hub page and the pages it lists, so search engines read it as a collection. */
+export function collectionLd(c: { path: string; name: string; description: string; items: { name: string; path: string }[] }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: c.name,
+    description: c.description,
+    url: `${BASE}${c.path}`,
+    mainEntity: { '@type': 'ItemList', numberOfItems: c.items.length, itemListElement: c.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: `${BASE}${it.path}` })) },
+  };
+}
+
 export function faqLd(qa: { q: string; a: string }[]) {
   if (!qa.length) return null;
   return {

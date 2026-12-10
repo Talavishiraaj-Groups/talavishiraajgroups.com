@@ -9,7 +9,8 @@ import { LOCAL_LANGS, getPosts } from '@/lib/blog';
 const BASE = 'https://www.talavishiraajgroups.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  // Date the page copy last changed. Update it when pages change, so search engines can trust lastmod.
+  const now = new Date('2026-12-10');
   const top = ['', '/about', '/services', '/products', '/build-vs-buy', '/what-it-costs', '/in-house-vs-agency', '/case-studies', '/insights', '/sectors', '/resources', '/resources/ai-production-readiness-checklist', '/resources/ai-integration-cost-calculator', '/resources/software-development-cost-calculator', '/resources/roi-payback-calculator', '/tools', '/tools/break-even-calculator', '/tools/saas-metrics-calculator', '/partnerships', '/careers', '/contact'];
   const urls = [
     ...top,

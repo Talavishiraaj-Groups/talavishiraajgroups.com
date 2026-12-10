@@ -12,9 +12,9 @@ const BASE = 'https://www.talavishiraajgroups.com';
  */
 export function GET() {
   const base = fs.readFileSync(path.join(process.cwd(), 'content', 'llms-base.txt'), 'utf8').trimEnd();
-  const posts = getPosts().slice(0, 30);
+  const posts = getPosts();
   const blog = posts.length
-    ? `\n\n## Latest blog posts\n\nEach post is also available as plain Markdown at the same URL with .md added, and all of them together at ${BASE}/llms-full.txt.\n\n` +
+    ? `\n\n## Latest blog posts\n\nEach post is also available as plain Markdown at the same URL with .md added, and all of them, with the full text of every service and sector page, at ${BASE}/llms-full.txt.\n\n` +
       posts.map((p) => `- [${p.title}](${BASE}/blog/${p.slug}.md): ${p.answer || p.description}`).join('\n')
     : '';
   return new Response(base + blog + '\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

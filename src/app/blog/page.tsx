@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { JsonLd, breadcrumbLd, collectionLd } from '@/lib/schema';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { BlogCover } from '@/components/BlogCover';
@@ -23,6 +24,7 @@ export default function BlogPage() {
   const tags = Array.from(new Set(posts.flatMap((p) => p.tags))).slice(0, 10);
   return (
     <>
+      <JsonLd data={[collectionLd({ path: '/blog', name: 'Talavishiraaj Groups blog', description: 'Sourced posts on costs, comparisons and changes in software, AI and engineering.', items: posts.map((p) => ({ name: p.title, path: `/blog/${p.slug}` })) }), breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }])]} />
       <PageHero
         eyebrow="Blog"
         title="What is changing in technology and AI, and what to do about it"

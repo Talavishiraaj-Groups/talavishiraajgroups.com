@@ -23,7 +23,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const slug = (await params).slug;
   const sv = serviceBySlug(slug);
-  if (sv) return { title: sv.title, description: sv.description, alternates: { canonical: `/services/${sv.slug}` }, openGraph: { title: sv.title, description: sv.description, url: `/services/${sv.slug}` } };
+  if (sv) return withLegacySeo(`/services/${sv.slug}`, { title: sv.title, description: sv.description });
   const c = capabilityBySlug(slug);
   return c ? withLegacySeo(`/services/${c.slug}`, { title: c.title, description: c.summary }) : {};
 }

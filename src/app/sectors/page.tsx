@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { JsonLd, breadcrumbLd, collectionLd } from '@/lib/schema';
+
 import { PageHero } from '@/components/PageHero';
 import { SectorMatrix } from '@/components/sectors';
 import { CtaBand } from '@/components/ui';
@@ -15,6 +17,7 @@ export const metadata: Metadata = withLegacySeo('/sectors', {
 export default function SectorsPage() {
   return (
     <>
+      <JsonLd data={[collectionLd({ path: '/sectors', name: 'Sectors we build for', description: 'Software, data and AI engineering by industry.', items: sectors.map((x) => ({ name: x.name, path: `/sectors/${x.slug}` })) }), breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Sectors', path: '/sectors' }])]} />
       <PageHero
         eyebrow="Sectors"
         title="The problem shapes the approach, not the industry"
