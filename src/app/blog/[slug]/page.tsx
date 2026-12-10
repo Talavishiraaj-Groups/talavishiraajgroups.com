@@ -12,7 +12,6 @@ import { SubscribeBox } from '@/components/SubscribeBox';
 import { formatDate, getPost, getPosts, localVersionsOf } from '@/lib/blog';
 import { withLegacySeo } from '@/lib/seo';
 import { serviceBySlug } from '@/content/service-catalog';
-import { sectors } from '@/content';
 
 const BASE = 'https://www.talavishiraajgroups.com';
 
@@ -59,7 +58,7 @@ const closerFor = (html: string) => {
   return c ? { ...c, href: `/services/${slug}` } : null;
 };
 
-/** Named services and sectors a post leads to, by its tags and slug. Contextual links from posts are how search
+/** Named services a post leads to, by its tags and slug. Contextual links from posts are how search
  * engines find and rank the service pages, which otherwise sit two clicks deep. */
 const SERVICE_RULES: [RegExp, string][] = [
   [/ai chatbot/, 'ai-chatbot-development'],
@@ -78,16 +77,10 @@ const SERVICE_RULES: [RegExp, string][] = [
   [/operations|supply chain|logistics/, 'operations-dashboards'],
   [/healthcare|insurance|ecommerce|software-development-cost|build vs buy|vendor choice/, 'web-application-development'],
 ];
-const SECTOR_RULES: [RegExp, string][] = [
-  [/healthcare/, 'healthcare'], [/insurance/, 'insurance'], [/logistics|supply chain/, 'supply-chain-logistics'],
-  [/manufacturing|maintenance/, 'manufacturing'], [/ecommerce/, 'ecommerce'], [/iot|pcb/, 'iot-connected-devices'],
-  [/payments|treasury|exchange/, 'financial-services'],
-];
 const servicesFor = (tags: string[], slug: string) => {
   const t = `${tags.join(' ')} ${slug}`.toLowerCase();
   const svc = [...new Set(SERVICE_RULES.filter(([r]) => r.test(t)).map(([, s]) => s))].slice(0, 3).map((s) => serviceBySlug(s)).filter((s): s is NonNullable<typeof s> => !!s);
-  const sec = [...new Set(SECTOR_RULES.filter(([r]) => r.test(t)).map(([, s]) => s))].slice(0, 2).map((s) => sectors.find((x) => x.slug === s)).filter((s): s is NonNullable<typeof s> => !!s);
-  return [...svc.map((s) => ({ href: `/services/${s.slug}`, label: s.name })), ...sec.map((s) => ({ href: `/sectors/${s.slug}`, label: `${s.name} sector` }))];
+  return svc.map((s) => ({ href: `/services/${s.slug}`, label: s.name }));
 };
 
 /** The free calculator that fits a post, shown in the mid-article box. */

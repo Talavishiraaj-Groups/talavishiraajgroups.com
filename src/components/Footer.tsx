@@ -34,7 +34,6 @@ export function Footer() {
               { href: '/products', label: 'Prism' },
               { href: '/case-studies', label: 'Case studies' },
               { href: '/blog', label: 'Blog' },
-              { href: '/sectors', label: 'Sectors' },
               { href: '/partnerships', label: 'Partnerships' },
               { href: '/careers', label: 'Careers' },
               { href: '/contact', label: 'Contact' },
