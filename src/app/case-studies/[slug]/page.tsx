@@ -10,6 +10,8 @@ import { Reveal, SplitWords } from '@/components/motion';
 import { CtaBand, Eyebrow } from '@/components/ui';
 import { JsonLd, articleLd, breadcrumbLd } from '@/lib/schema';
 import { withLegacySeo } from '@/lib/seo';
+import { caseDepth } from '@/content/depth';
+import { ListSection, PointsSection } from '@/components/depth';
 
 export function generateStaticParams() {
   return cases.map((c) => ({ slug: c.slug }));
@@ -25,6 +27,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
   if (!c) notFound();
   const idx = cases.findIndex((k) => k.slug === c.slug);
   const next = cases[(idx + 1) % cases.length];
+  const d = caseDepth[c.slug];
   const chapters = [
     { k: 'Context', v: c.sections.context },
     { k: 'The problem', v: c.sections.problem },
@@ -150,6 +153,13 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
           </div>
         </div>
       </section>
+
+      {d && (
+        <>
+          <PointsSection title="What carries over to other companies" intro="The details of this engagement are specific to one client. These lessons apply to anyone facing the same kind of problem." points={d.lessons} />
+          <ListSection tinted title="Do you have the same problem?" intro="If you answer yes to two or more of these, the pattern in this case study probably applies to you." items={d.check} />
+        </>
+      )}
 
       <section className="wrap pb-8">
         <Link href={`/case-studies/${next.slug}`} className="group flex flex-col justify-between gap-6 rounded-3xl border border-line bg-white p-8 transition-shadow hover:shadow-xl md:flex-row md:items-center md:p-12">

@@ -11,6 +11,8 @@ import { Reveal, SplitWords } from '@/components/motion';
 import { Accordion, CtaBand, Eyebrow } from '@/components/ui';
 import { CapVisual } from '@/components/visuals';
 import { withLegacySeo } from '@/lib/seo';
+import { sectorDepth } from '@/content/depth';
+import { ListSection, PointsSection, ProseSection } from '@/components/depth';
 
 export function generateStaticParams() {
   return sectors.map((s) => ({ slug: s.slug }));
@@ -28,6 +30,8 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
   const reading = s.reading.map((r) => insightBySlug(r)!).filter(Boolean);
   const related = cases.filter((c) => c.recurs.includes(s.name));
   const lead = caps[0];
+  const d = sectorDepth[s.slug];
+  const faqs = d ? [...s.faqs, ...d.faqs] : s.faqs;
 
   return (
     <>
@@ -67,6 +71,17 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
           ))}
         </div>
       </section>
+
+      {d && (
+        <>
+          <ProseSection title={`How ${inSentence(s.name)} businesses run on software`} text={d.landscape} />
+          <PointsSection tinted title="Where software, data and AI tend to pay off" points={d.uses} />
+          <ProseSection title="Rules to plan for" text={`${d.rules}
+
+This is a starting list for planning, not legal advice. Confirm which obligations apply to you with your legal and compliance advisers.`} />
+          <ListSection tinted title="Questions to answer before you start" items={d.questions} />
+        </>
+      )}
 
       <section className="border-y border-line bg-paper2/60 py-20 md:py-24">
         <div className="wrap">
@@ -131,7 +146,7 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
             <h2 className="text-h2 font-medium">About {inSentence(s.name)}</h2>
           </div>
           <div className="lg:col-span-8">
-            <Accordion items={s.faqs} />
+            <Accordion items={faqs} />
           </div>
         </div>
       </section>

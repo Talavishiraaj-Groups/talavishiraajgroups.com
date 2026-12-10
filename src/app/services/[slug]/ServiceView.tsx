@@ -10,6 +10,9 @@ import { Crumbs } from '@/components/PageHero';
 import { Accordion } from '@/components/ui';
 import { ContactForm } from '@/components/ContactForm';
 import { JsonLd, BASE, breadcrumbLd, faqLd } from '@/lib/schema';
+import { serviceDepth } from '@/content/depth';
+import { inSentence } from '@/lib/text';
+import { ListSection, PointsSection } from '@/components/depth';
 
 /** One named service: plain answer first, then scope, signals, proof, reading and an enquiry form set to this service. */
 export function ServiceView({ s }: { s: Service }) {
@@ -19,6 +22,8 @@ export function ServiceView({ s }: { s: Service }) {
   const posts = (s.posts ?? []).map((slug) => all.find((p) => p.slug === slug)).filter((p): p is NonNullable<typeof p> => !!p);
   const insights = (s.insights ?? []).map((slug) => insightBySlug(slug)).filter((i): i is NonNullable<typeof i> => !!i);
   const siblings = servicesIn(s.area).filter((x) => x.slug !== s.slug);
+  const d = serviceDepth[s.slug];
+  const faqs = d ? [...s.faqs, ...d.faqs] : s.faqs;
 
   return (
     <>
@@ -40,7 +45,7 @@ export function ServiceView({ s }: { s: Service }) {
             { name: area.name, path: `/services/${area.slug}` },
             { name: s.name, path: `/services/${s.slug}` },
           ]),
-          faqLd(s.faqs),
+          faqLd(faqs),
         ]}
       />
 
@@ -103,6 +108,15 @@ export function ServiceView({ s }: { s: Service }) {
         </div>
       </section>
 
+      {d && (
+        <>
+          <PointsSection title="What decides the scope" intro={`No two ${inSentence(s.name)} projects are the same size. These are the factors that move the effort most.`} points={d.scope} />
+          <PointsSection tinted title="How the work runs" points={d.steps} />
+          <ListSection title="What you have at the end" items={d.deliverables} />
+          <PointsSection tinted title="Common mistakes to avoid" intro="Most problems in this kind of work are avoidable. These are the ones worth checking before you start." points={d.mistakes} />
+        </>
+      )}
+
       {proof && (
         <section className="wrap py-16">
           <Link href={`/case-studies/${proof.slug}`} className="group block rounded-3xl border border-line bg-white p-8 transition-shadow hover:shadow-xl md:p-10">
@@ -127,7 +141,7 @@ export function ServiceView({ s }: { s: Service }) {
             <h2 className="text-h2 font-medium">Questions buyers ask</h2>
           </div>
           <div className="lg:col-span-7">
-            <Accordion items={s.faqs} />
+            <Accordion items={faqs} />
           </div>
         </div>
       </section>
