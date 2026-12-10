@@ -285,7 +285,7 @@ export const sectorDepth: Record<string, SectorDepth> = {
     landscape: 'Insurers run policy administration, claims management, billing, customer systems, rating engines and document management. Underwriting and claims decisions often rely on a few experienced people.\n\nConsistency matters as much as speed, and every decision must be explainable to customers and regulators.',
     uses: [
       { title: 'Claims triage', text: 'Routing claims by complexity and risk so experienced handlers focus where they matter.' },
-      { title: 'Document processing', text: 'Extracting data from claim forms, invoices and reports with review on uncertain values.' },
+      { title: 'Claims document intake', text: 'Extracting data from claim forms, invoices and reports with review on uncertain values.' },
       { title: 'Underwriting support', text: 'Models that assist underwriters with explanations they can check.' },
       { title: 'One customer view', text: 'Reconciling policy, claims and customer records.' },
     ],

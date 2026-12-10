@@ -14,6 +14,21 @@ import { serviceDepth } from '@/content/depth';
 import { inSentence } from '@/lib/text';
 import { ListSection, PointsSection } from '@/components/depth';
 
+/** Plural noun phrase for headings where "<name> projects" reads badly. */
+const TOPIC: Record<string, string> = {
+  'dedicated-engineering-team': 'embedded engineering teams',
+  'research-and-feasibility-studies': 'feasibility studies',
+  'operations-dashboards': 'dashboard projects',
+  'governance-and-risk-frameworks': 'governance frameworks',
+  'social-media-marketing': 'B2B social media programs',
+  'seo-and-aeo': 'SEO and AEO programs',
+  'demand-generation-and-outbound': 'demand generation programs',
+  'delivery-and-vendor-management': 'multi vendor projects',
+  'market-entry-planning': 'market entry plans',
+  'ai-strategy-and-use-case-assessment': 'AI use case assessments',
+  'system-rollout-and-migration': 'system rollouts',
+};
+
 /** One named service: plain answer first, then scope, signals, proof, reading and an enquiry form set to this service. */
 export function ServiceView({ s }: { s: Service }) {
   const area = capabilityBySlug(s.area)!;
@@ -24,6 +39,7 @@ export function ServiceView({ s }: { s: Service }) {
   const siblings = servicesIn(s.area).filter((x) => x.slug !== s.slug);
   const d = serviceDepth[s.slug];
   const faqs = d ? [...s.faqs, ...d.faqs] : s.faqs;
+  const topic = TOPIC[s.slug] ?? `${inSentence(s.name)} projects`;
 
   return (
     <>
@@ -110,10 +126,10 @@ export function ServiceView({ s }: { s: Service }) {
 
       {d && (
         <>
-          <PointsSection title="What decides the scope" intro={`No two ${inSentence(s.name)} projects are the same size. These are the factors that move the effort most.`} points={d.scope} />
-          <PointsSection tinted title="How the work runs" points={d.steps} />
-          <ListSection title="What you have at the end" items={d.deliverables} />
-          <PointsSection tinted title="Common mistakes to avoid" intro="Most problems in this kind of work are avoidable. These are the ones worth checking before you start." points={d.mistakes} />
+          <PointsSection title={`What sets the size of ${topic}`} points={d.scope} />
+          <PointsSection tinted title={`How we run ${topic}`} points={d.steps} />
+          <ListSection title="What you hold when we finish" items={d.deliverables} />
+          <PointsSection tinted title={`Where ${topic} go wrong`} points={d.mistakes} />
         </>
       )}
 

@@ -8,7 +8,7 @@ export const growthDeliveryDepth: Record<string, ServiceDepth> = {
       { title: 'How competitive the searches are', text: 'Some buyer questions are contested by large publishers and vendors. Those take longer and need stronger pages and outside mentions.' },
     ],
     steps: [
-      { title: 'Baseline', text: 'We record where you appear today across Google, AI Overviews, Bing, Copilot, Perplexity and ChatGPT for the questions your buyers ask.' },
+      { title: 'Where you stand today', text: 'We record where you appear today across Google, AI Overviews, Bing, Copilot, Perplexity and ChatGPT for the questions your buyers ask.' },
       { title: 'Technical fixes', text: 'Crawl errors, speed, structured data, sitemaps, IndexNow and crawler access for AI assistants are fixed first.' },
       { title: 'Answer pages', text: 'Service and article pages are written or rewritten to answer buyer questions directly, with sources for any figures.' },
       { title: 'Mentions and reporting', text: 'We target the lists, directories and communities AI answers cite, and report monthly from Search Console and Bing Webmaster Tools.' },
@@ -131,7 +131,7 @@ export const growthDeliveryDepth: Record<string, ServiceDepth> = {
       { title: 'Market and buyer research', text: 'We research the target market, buyers, competitors and how purchasing decisions are made.' },
       { title: 'Operating structure', text: 'We set out options for how to sell and deliver: remotely, through partners, or with a local presence.' },
       { title: 'Compliance readiness', text: 'We list the data protection and sector rules that apply, and what must be in place before selling.' },
-      { title: 'Staged plan', text: 'You receive a staged plan with the evidence needed to move from each step to the next.' },
+      { title: 'Entry plan with decision points', text: 'You receive a staged plan with the evidence needed to move from each step to the next.' },
     ],
     deliverables: [
       'Market and buyer research for the target country or segment',
@@ -218,7 +218,7 @@ export const growthDeliveryDepth: Record<string, ServiceDepth> = {
       { title: 'Tolerance for downtime', text: 'A system that can stop for a weekend is simpler to switch than one that must run without interruption.' },
     ],
     steps: [
-      { title: 'Trial migrations', text: 'Data is migrated in rehearsal repeatedly until counts and totals reconcile with the old system.' },
+      { title: 'Migration rehearsals', text: 'Data is migrated in rehearsal repeatedly until counts and totals reconcile with the old system.' },
       { title: 'Cutover plan', text: 'A written plan sets each step, its owner, its timing and the rollback point if something fails.' },
       { title: 'Training in rounds', text: 'Users are trained in short rounds from the first configured screens, not once before go-live.' },
       { title: 'Hypercare and reviews', text: 'After go-live, a support period fixes issues quickly, and reviews check results against the original goals.' },

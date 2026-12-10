@@ -75,11 +75,11 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
       {d && (
         <>
           <ProseSection title={`How ${inSentence(s.name)} businesses run on software`} text={d.landscape} />
-          <PointsSection tinted title="Where software, data and AI tend to pay off" points={d.uses} />
-          <ProseSection title="Rules to plan for" text={`${d.rules}
+          <PointsSection tinted title={`Where software pays off in ${inSentence(s.name)}`} points={d.uses} />
+          <ProseSection title={`Rules that shape ${inSentence(s.name)} projects`} text={`${d.rules}
 
 This is a starting list for planning, not legal advice. Confirm which obligations apply to you with your legal and compliance advisers.`} />
-          <ListSection tinted title="Questions to answer before you start" items={d.questions} />
+          <ListSection tinted title="Questions to settle first" items={d.questions} />
         </>
       )}
 

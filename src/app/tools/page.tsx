@@ -4,6 +4,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { PageHero } from '@/components/PageHero';
 import { JsonLd, breadcrumbLd } from '@/lib/schema';
 import { withLegacySeo } from '@/lib/seo';
+import { PointsSection } from '@/components/depth';
 
 export const metadata: Metadata = withLegacySeo('/tools', {
   title: 'Free business calculators',
@@ -44,6 +45,16 @@ export default function ToolsPage() {
           ))}
         </ul>
       </section>
+      <PointsSection
+        tinted
+        title="Which calculator answers which question"
+        points={[
+          { title: 'Is this business, product or price viable?', text: 'Start with the break-even calculator. It shows how many sales a month cover your costs, so you can compare that number with what you sell today or expect to sell.' },
+          { title: 'Is a subscription business growing profitably?', text: 'The SaaS metrics calculator compares what a customer is worth over their lifetime with what it cost to win them, and shows how many months it takes to earn that cost back.' },
+          { title: 'Will a project pay for itself?', text: 'The ROI and payback calculator takes the cost of a software, automation or AI project and the time or money it saves, and returns the payback months and the return after one and three years.' },
+          { title: 'What should a project cost before anyone quotes?', text: 'The software development and AI integration cost calculators give ranges from published sources, so you have a reference point before talking to suppliers.' },
+        ]}
+      />
     </>
   );
 }

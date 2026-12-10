@@ -5,6 +5,7 @@ import { CtaBand } from '@/components/ui';
 import { capabilities } from '@/content/capabilities';
 import { sectors } from '@/content';
 import { withLegacySeo } from '@/lib/seo';
+import { PointsSection } from '@/components/depth';
 
 export const metadata: Metadata = withLegacySeo('/sectors', {
   title: 'Sectors',
@@ -31,6 +32,16 @@ export default function SectorsPage() {
         </div>
         <SectorMatrix sectors={sectors} />
       </section>
+      <PointsSection
+        tinted
+        title="Four questions that matter more than the industry name"
+        points={[
+          { title: 'How regulated is the work?', text: 'Healthcare, financial services, insurance and utilities need evidence of how decisions are made and data is handled. That changes design, testing and documentation from the first week.' },
+          { title: 'How much downtime can the business take?', text: 'A system that can stop for a weekend is migrated differently from a charging network, a plant or a care service that must keep running.' },
+          { title: 'How much of the data can be trusted?', text: 'Where systems disagree or records are incomplete, the first job is agreeing which numbers are right. Building on top of untrusted data only spreads the problem.' },
+          { title: 'Who signs off on the answer?', text: 'When an output is wrong, someone has to own the decision. Naming that person early is often what lets a project move from pilot to real use.' },
+        ]}
+      />
       <CtaBand title="Do not see your sector?" body="The list is not a boundary. Describe the situation and we will tell you what the work would involve, what it would cost, and whether it is worth doing at all." />
     </>
   );

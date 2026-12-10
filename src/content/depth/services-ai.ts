@@ -159,7 +159,7 @@ export const aiDepth: Record<string, ServiceDepth> = {
     ],
     steps: [
       { title: 'Data review', text: 'We check volume, history, quality and labels, and tell you plainly if the data cannot support the model yet.' },
-      { title: 'Baseline', text: 'We set a simple baseline, such as last year plus trend, that any model must beat to be worth running.' },
+      { title: 'Set the bar to beat', text: 'We set a simple baseline, such as last year plus trend, that any model must beat to be worth running.' },
       { title: 'Model development', text: 'Models are built and evaluated on data held back from training, so the results reflect how they will perform on new data.' },
       { title: 'Deployment and monitoring', text: 'The model runs in production with drift monitoring, retraining routines and human review at decisions that carry risk.' },
     ],
@@ -171,7 +171,7 @@ export const aiDepth: Record<string, ServiceDepth> = {
       'Documentation of the model, its limits and when not to trust it',
     ],
     mistakes: [
-      { title: 'Skipping the baseline', text: 'Without a simple comparison, a complex model can look impressive while doing no better than a spreadsheet rule.' },
+      { title: 'No simple model to beat', text: 'Without a plain comparison such as last year plus trend, a complex model can look impressive while doing no better than a spreadsheet rule.' },
       { title: 'Testing on training data', text: 'A model tested on data it learned from will look far better than it is. Always evaluate on held out data.' },
       { title: 'Deploy and forget', text: 'Model quality drifts as conditions change. Without monitoring, decisions quietly get worse.' },
     ],
@@ -233,7 +233,7 @@ export const aiDepth: Record<string, ServiceDepth> = {
     mistakes: [
       { title: 'Judging by the demo', text: 'Prototypes are shown on good examples. Production traffic includes the bad ones. Evaluate on real cases before launch.' },
       { title: 'No cost ceiling', text: 'Usage based model costs grow with traffic. Track cost per request from day one.' },
-      { title: 'No owner after launch', text: 'AI systems need ongoing evaluation as data and models change. Decide who owns that before going live.' },
+      { title: 'Nobody rechecking quality', text: 'Model providers update their models and your data shifts over time. Without someone rerunning the evaluation set on a schedule, quality can slip for weeks before anyone notices.' },
     ],
     faqs: [
       { q: 'Why do AI prototypes stall before production?', a: 'Usually because nobody defined what good enough means, the prototype was never tested on messy real data, or the work to connect, secure and monitor it was underestimated. Our process addresses each of those directly.' },

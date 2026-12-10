@@ -156,8 +156,8 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
 
       {d && (
         <>
-          <PointsSection title="What carries over to other companies" intro="The details of this engagement are specific to one client. These lessons apply to anyone facing the same kind of problem." points={d.lessons} />
-          <ListSection tinted title="Do you have the same problem?" intro="If you answer yes to two or more of these, the pattern in this case study probably applies to you." items={d.check} />
+          <PointsSection title="What carries over from this work" points={d.lessons} />
+          <ListSection tinted title="Signs you face the same problem" items={d.check} />
         </>
       )}
 
