@@ -18,6 +18,21 @@ export const toolGuides: Record<string, { title: string; text: string }[]> = {
     },
   ],
 
+  '/tools/contractor-vs-employee-cost-calculator': [
+    {
+      title: 'Counting what an employee really costs',
+      text: 'Salary is the visible part. On top of it come the employer share of payroll taxes, health and retirement benefits, insurance and paid leave. Your payroll provider or accountant can give you the exact percentage for your company and location; use that rather than a rule of thumb.\n\nThen add what the person needs to work: a laptop, software licences, a desk or home office allowance and training. Finally, add the one-off cost of hiring: recruiter fees, job ads, the hours your team spends interviewing and the weeks before a new hire is fully productive.',
+    },
+    {
+      title: 'Why hours decide the answer',
+      text: 'An employee is paid for the whole year, including holidays, sick days and quiet weeks. A contractor is paid for the hours they bill. If you need a full-time person for several years, the employee usually costs less per hour of work. If you need part of a role, or the work ends after a few months, the contractor often costs less in total even at a higher rate.\n\nRun the calculator twice: once for the hours you expect, and once for the hours you would need if the work grows. The break-even rate shows how much room you have.',
+    },
+    {
+      title: 'Status comes before cost',
+      text: 'You cannot pick contractor or employee on cost alone. The way the work is done decides the status: who sets the hours, who directs how the work is done and whether the person works for other clients. In the US the IRS and the Department of Labor apply their own tests, and some states apply stricter ones. In the UK, the off-payroll working rules (IR35) apply when a contractor works through their own company.\n\nGetting status wrong can bring back taxes, penalties and claims for benefits. Check it first, then use the cost comparison to choose between routes that are both allowed.',
+    },
+  ],
+
   '/tools/saas-metrics-calculator': [
     {
       title: 'What each metric means',
