@@ -2,7 +2,7 @@
 title: "Logistics software development cost in 2026: $35K to $550K+"
 description: "Logistics software development cost runs $35,000 to $550,000+ in 2026. See TMS, WMS and fleet system prices, a build vs subscribe budget and vendor questions."
 date: 2026-11-27
-updated: 2026-11-30
+updated: 2026-12-14
 author: Dhiraj T H
 keyword: logistics software development cost
 tags: [Cost, Logistics, Software]
@@ -14,7 +14,7 @@ faq:
   - q: "How much does it cost to build a logistics app?"
     a: "It depends mostly on who builds it. Omega priced the same 960 hour, four person, six week build at published rates and got $24,000 to $48,000 with a South Asian team and $96,000 to $240,000 with a US or Canadian team. A low-code version of a single workflow app runs $35,000 to $80,000 on LOW/CODE Agency's figures."
   - q: "Is it cheaper to build logistics software or subscribe to a SaaS product?"
-    a: "For standard work such as delivery dispatch and proof of delivery, subscribing is usually cheaper for the first few years. Onfleet's Scale plan starts at $1,349 a month for 5,000 tasks, about $48,600 over three years at that list price. A custom connected platform costs $100,000 to $220,000 to build before upkeep. Building pays when the workflow is what sets you apart or no product fits."
+    a: "For standard work such as delivery dispatch and proof of delivery, subscribing is usually cheaper for the first few years. Onfleet's Scale plan starts at $1,349 a month for 5,000 completed deliveries, about $48,600 over three years at that list price. A custom connected platform costs $100,000 to $220,000 to build before upkeep. Building pays when the workflow is what sets you apart or no product fits."
   - q: "How much does warehouse management software cost?"
     a: "Renting a cloud WMS can start at a few hundred dollars a month for a small operation. Building one costs roughly $30,000 to $60,000 for a single warehouse with one integration, $80,000 to $180,000 for two to five warehouses and $200,000 to $500,000 with automation, on GlobeSoft's October 2026 ranges, which assume an offshore or nearshore team. US or UK teams land higher for the same scope."
   - q: "How much does logistics software cost to maintain each year?"
@@ -28,6 +28,8 @@ sources:
     url: "https://www.glideappsagency.com/blog/logistics-software-development-cost"
   - title: "GlobeSoft: How Much Does Logistics Software Development Cost in 2026? (19 November 2026)"
     url: "https://globesofts.com/insights/logistics-software-development-cost"
+  - title: "ATRI: New ATRI report details accelerating costs and low profitability despite cuts (15 July 2026)"
+    url: "https://truckingresearch.org/2026/07/new-atri-report-details-accelerating-costs-and-low-profitability-despite-cuts/"
   - title: "Onfleet: Pricing"
     url: "https://onfleet.com/pricing"
   - title: "FreightWaves: Supply chain software has an 18-month go-live problem (19 November 2026, sponsored)"
@@ -44,9 +46,9 @@ Logistics software development cost in 2026 runs from about $35,000 for a tool t
 
 ## How much does custom logistics software development cost?
 
-Scope sets the band and the number of systems it has to talk to sets where you land inside it. A dispatch screen for one depot and a platform that links a warehouse, a fleet and three carriers are different purchases.
+Scope sets the band, and the number of systems it has to talk to sets where you land inside it.
 
-Most published figures come from development agencies, so we used three that show their working. JustSoftware prices by scope tier. LOW/CODE Agency prices by build approach and app type. Omega ran its own census of ranking pages in September 2026 and found that six of seven started at exactly $30,000, which tells you how much of this content is copied.
+Most published figures come from development agencies, so we used three that show their working. Omega's own census of ranking pages in September 2026 found that six of seven started at exactly $30,000, which tells you how much of this content is copied.
 
 | What you are building | Typical cost (2026) | Typical timeline | Biggest cost driver |
 | --- | --- | --- | --- |
@@ -70,7 +72,7 @@ Most buyers price a named system, such as a transport management system (TMS) or
 | Warehouse management system (WMS) | $40,000 to $180,000 | 4 to 8 months | Scanning, inventory logic, ERP link |
 | Supply chain visibility or control tower | $180,000 to $500,000+ | 7 to 12 months | Live data from many sources |
 
-GlobeSoft bases its TMS range on an offshore team and says a US or Western European shop at $120 to $200 an hour costs two to three times as much for the same system. Its point about quotes is worth keeping: two companies asking for "a TMS" can get prices three times apart, because one needs a single carrier connection and the other needs forty.
+GlobeSoft bases these on an offshore team and says a US or Western European shop at $120 to $200 an hour costs two to three times as much. Two companies asking for "a TMS" can get prices three times apart, because one needs a single carrier connection and the other needs forty.
 
 ### Why the same build can cost $24,000 or $240,000
 
@@ -85,7 +87,7 @@ It then priced those hours at rates other firms publish. The result runs from $2
 | Western Europe | $80 to $180 | $76,800 to $172,800 |
 | US and Canada | $100 to $250 | $96,000 to $240,000 |
 
-Rates are the ones Omega collected from App Verticals and Saigon Technology. A cheaper rate is fine when the scope is written down and someone on your side reviews the work every week. It gets expensive when the spec is loose, because the hours grow and the time zone slows every answer.
+Rates are the ones Omega collected from App Verticals and Saigon Technology. A cheaper rate works when the scope is written down and someone on your side reviews the work every week.
 
 Hiring is a third option. The US Bureau of Labor Statistics puts the [median software developer wage](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) at $135,980 a year in May 2025, before benefits and recruiting. Our [in-house vs agency](/in-house-vs-agency) page walks through that choice.
 
@@ -93,7 +95,7 @@ Hiring is a third option. The US Bureau of Labor Statistics puts the [median sof
 
 For standard delivery work, a subscription is usually cheaper for the first three years. Building wins when the workflow itself is your edge or no product fits how you operate.
 
-Take a regional distributor running about 4,000 local deliveries a month that wants dispatch, route planning, driver apps and proof of delivery. [Onfleet's pricing page](https://onfleet.com/pricing) lists its Scale plan from $1,349 a month for 5,000 tasks, with route optimization and an API. At that list price, three years is about $48,600, before text message charges, which Onfleet bills separately.
+Take a regional distributor running about 4,000 local deliveries a month that wants dispatch, route planning, driver apps and proof of delivery. [Onfleet's pricing page](https://onfleet.com/pricing) lists its Scale plan from $1,349 a month for 5,000 completed deliveries, with route optimization and an API. At that starting price, three years is about $48,600, before text messages, which Onfleet bills by use at $0.013 per US message segment (checked 14 December 2026).
 
 Against that, we priced two custom options from JustSoftware's tiers: the build in year one, then two years of upkeep at 15 to 25 percent of the build.
 
@@ -101,18 +103,32 @@ Against that, we priced two custom options from JustSoftware's tiers: the build 
 { "title": "Three year cost of delivery dispatch software", "unit": "$", "data": [ { "label": "Onfleet Scale, list price", "value": 48564 }, { "label": "Focused custom tool (low)", "value": 45500 }, { "label": "Focused custom tool (high)", "value": 112500 }, { "label": "Connected platform (low)", "value": 130000 }, { "label": "Connected platform (high)", "value": 330000 } ], "highlight": 0, "note": "Our calculation: Onfleet Scale at $1,349 a month for 36 months; custom builds use JustSoftware's tiers plus two years of upkeep at 15% (low) or 25% (high)" }
 ```
 
-Only the cheapest custom case comes close to the subscription, and it would cover one workflow rather than everything Onfleet ships. That is why we tell most operators to subscribe for commodity jobs (dispatch, telematics, proof of delivery) and spend their build budget on the part no product does well for them. That might be a pricing engine, a customer portal tied to your own contracts, or the integration layer that joins the systems you already pay for.
+Only the cheapest custom case comes close to the subscription, and it covers one workflow. That is why we tell most operators to subscribe for commodity jobs (dispatch, telematics, proof of delivery) and spend their build budget on the part no product does well for them. That might be a pricing engine, a customer portal tied to your own contracts, or the integration layer that joins the systems you already pay for.
 
-The sum flips at higher volume. Subscription prices climb with tasks, vehicles or drivers, while a custom tool's running cost mostly does not. Run the same three year sum at your volume, or try our [software development cost calculator](/resources/software-development-cost-calculator) for the build side.
+The sum flips at higher volume, because subscription prices climb with deliveries or vehicles. Run the same sum at your volume, or try our [software development cost calculator](/resources/software-development-cost-calculator) for the build side.
+
+## What is logistics software worth to a US carrier?
+
+Work out what a build has to save before you price it. For a US fleet the yardstick is cost per mile, because routing and dispatch software pays by cutting miles.
+
+The American Transportation Research Institute (ATRI) [reported on 15 July 2026](https://truckingresearch.org/2026/07/new-atri-report-details-accelerating-costs-and-low-profitability-despite-cuts/) that running a truck cost $2.336 a mile on average in 2025, a record, and that truckload and refrigerated carriers ran operating margins below 1 percent. With margins that thin, a build is paid for by the cost it removes. Here is what cutting 1 percent of miles is worth.
+
+| Fleet miles a year | Cost at $2.336 a mile | Saved by cutting 1% of miles |
+| --- | --- | --- |
+| 1 million | $2,336,000 | $23,360 a year |
+| 5 million | $11,680,000 | $116,800 a year |
+| 10 million | $23,360,000 | $233,600 a year |
+
+The arithmetic is ours, from ATRI's average; swap in your own cost per mile. A $100,000 to $220,000 platform needs millions of miles, or savings well above 1 percent, to pay back inside three years. Our [ROI and payback calculator](/resources/roi-payback-calculator) runs the same test on your figures.
 
 ## What moves the number most?
 
 Four things decide whether you land at the bottom or the top of a range.
 
 1. Integrations. JustSoftware notes that one modern API might add weeks, while several partners with different electronic data interchange (EDI) maps can shape a whole release. LOW/CODE Agency prices each major integration at $8,000 to $20,000 on low-code, and a new carrier API or data field later at $5,000 to $15,000.
-2. Legacy data and live cutover. Moving years of orders and customer records while trucks keep running is where enterprise budgets go. JustSoftware adds a 15 to 20 percent contingency when legacy integrations or a live migration are involved. Our guide to [data migration risks](/blog/data-migration-risks) covers how to plan that cutover. Our [ERP integration guide](/insights/erp-integration) covers the systems most logistics tools have to read from.
+2. Legacy data and live cutover. JustSoftware adds a 15 to 20 percent contingency when legacy integrations or a live migration are involved. Our guide to [data migration risks](/blog/data-migration-risks) covers how to plan that cutover. Our [ERP integration guide](/insights/erp-integration) covers the systems most logistics tools have to read from.
 3. Optimization and tracking. Route optimization, load planning and live device data move a project up a tier. Buy these as components when you can.
-4. Running costs. Budget upkeep as a yearly line from day one. On LOW/CODE Agency's figures, a production low-code app needs $5,000 to $15,000 a month of ongoing work, and a traditional mid-complexity app $20,000 to $60,000 a month.
+4. Running costs. On LOW/CODE Agency's figures, a production low-code app needs $5,000 to $15,000 a month of ongoing work, and a traditional mid-complexity app $20,000 to $60,000.
 
 ## How long does logistics software take to build?
 
@@ -120,7 +136,7 @@ A single workflow tool takes weeks. A connected platform takes months. A multi-s
 
 LOW/CODE Agency puts low-code builds at 6 to 12 weeks and traditional custom code at 4 to 12 months. At the large end, Nate Watson of Vantage 9 told [FreightWaves](https://www.freightwaves.com/news/vantage-9-supply-chain-software-go-live) on 19 November that traditional supply chain system projects take 18 to 24 months and often run late. The piece is sponsored and Vantage 9 sells an alternative, but the warning is fair: by month 18, your carriers, customers and volumes have changed.
 
-The fix is a phased release. Ship the one workflow that saves the most hours first, run it at one site, then add modules. Our [supply chain visibility guide](/insights/supply-chain-visibility) shows where that first release usually pays back fastest.
+The fix is a phased release: ship the workflow that saves the most hours at one site, then add modules. Our [supply chain visibility guide](/insights/supply-chain-visibility) shows where that first release usually pays back fastest.
 
 ## What changes in the UK, UAE and Europe?
 
@@ -128,7 +144,7 @@ The engineering costs much the same everywhere. What differs is the paperwork yo
 
 In the EU, the [electronic freight transport information (eFTI) regulation](https://transport.ec.europa.eu/transport-themes/logistics-and-multimodal-transport/efti-regulation_en) applies in full from 9 July 2027. From then, authorities in every member state must accept freight documents shared electronically from certified eFTI platforms. The Commission plans to adopt the certification rules by December 2026. If you move goods in Europe, ask any vendor whether their platform will be certified, or whether your custom build will connect to one.
 
-For the UK and the UAE we found no rule in the same window that changes the build budget on its own. Treat customs, data protection and hosting location as items to check with your adviser rather than as a fixed cost line.
+For the UK and the UAE we found no rule in the same window that changes the build budget on its own.
 
 ## Questions to ask a vendor before you sign
 
@@ -138,11 +154,11 @@ Ask for an itemized quote, then ask these. The answers tell you more than the to
 ["Which tier is this priced as, and what is explicitly out of scope?", "How many hours does the estimate assume, at what rate, and from which country?", "Which carrier, customer, ERP and warehouse integrations are included, and are they EDI, API or file based?", "Is there an existing product that does 80 percent of this, and why are we not using it?", "What is the release plan, and what goes live at one site first?", "What will hosting, support and upkeep cost each year, priced against a named scope?", "Who owns the source code, data, infrastructure accounts and documentation when the work ends?"]
 ```
 
-Red flags: a single fixed price with no hours behind it, a plan with one big go-live date a year or more away, and an integration line that does not name the systems. If you have not decided whether to build at all, read [build vs buy](/build-vs-buy) first.
+Red flags: a fixed price with no hours behind it, one big go-live a year away, and an integration line that names no systems. If you have not decided whether to build at all, read [build vs buy](/build-vs-buy) first.
 
 ## How we would approach this
 
-We would start with research: map the workflow, count the systems it touches and price the subscriptions that already cover it. That usually shows which part is worth building and which is better rented. If nothing needs building, we say so, since we only recommend what we can deliver and have no reseller deals.
+We would start with research: map the workflow, count the systems it touches, price the subscriptions that already cover it and set the saving a build must reach. If nothing needs building, we say so, since we only recommend what we can deliver and have no reseller deals.
 
 Where a build makes sense, our [technology and engineering service](/services/technology-and-engineering) covers the software, data and integration work, released in phases and handed over with documentation so your team can run it. If you want an independent read first, [Prism](/products) answers build, buy, partner or not yet in two weeks.
 
