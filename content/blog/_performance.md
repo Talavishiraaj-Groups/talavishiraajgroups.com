@@ -8,6 +8,28 @@ How to read the positions: Google returned 9 to 10 organic results per page thro
 
 United States and United Kingdom first: none of the nine buyer, statistics and news posts we checked is in Google's US or UK top 19 to 30 for its head phrase, including this week's CRM cost model, the UK app cost post and the insurance cost post. Search Console still grows: 9,070 impressions and 58 clicks in 28 days (from 6,350 and 46), US impressions 3,149 (from 2,077) but only 8 US clicks, UK 527 impressions and 5 clicks. The click rate keeps falling (0.6%) because our impressions come from long questions that Google's AI answer handles first. The one bright signal on a buyer post: Exa returned /blog/pcb-design-cost first of ten for "pcb design cost" five days after it went live. AI visibility: Google showed an AI Overview for all 8 tracked questions checked (20 to 27) and named us in none; Exa named us for none of 3. SerpApi hit its rate limit after about 65 successful calls, so UAE, Germany, India, Bing, the German posts, the `site:` check, People also ask and most Trends checks are not measured this week. Improved this run: /blog/logistics-software-development-cost (US cost per mile figures from ATRI, Onfleet price recheck).
 
+## Evening update: checks filled in on 14 December
+
+SerpApi's first account stayed rate limited all day. These checks were run at about 21:30 IST on the second account (connector Serpapi1), with the same engines and settings. Where this section and the tables below disagree, this section is newer.
+
+- UAE, Germany (English) and India, first page for the newest 4 (crm development cost, app development cost uk, nemesiis vulnerability, pcb design cost): we are not on page one in any of the 12 checks.
+- Bing US, first 10 for the newest 6 (adds hashicorp breach, insurance software development cost): not in the top 10 for any.
+- German posts: "ki schulungspflicht" not in the Google top 10 in Germany (top: banert-stb.de, ber-it.de, steuertutor.de), Austria (ots.at, kanzlei-neuendorff.de, digitalisierungsrecht.eu) or Switzerland (YouTube, artificialintelligenceact.ch, connective-digital.ch). "produkthaftungsgesetz 2026 software" and "produkthaftung ki software" (Germany): not in the top 10; LinkedIn posts and ResearchGate fill it. The Produkthaftung post earns its clicks on longer questions (Search Console position 8.9), not on these head phrases.
+- `site:talavishiraajgroups.com/blog`: the first page returned 10 of our blog URLs (google_light returns one page only), so the blog is in Google's index; Search Console's 97 indexed pages remains the count to trust.
+- Google Trends, 12 months, average weekly interest (weeks with any interest of 53):
+  - Spain: verifactu 12.5 (53), kit digital 18.8 (53), factura electronica obligatoria 0.0 (1), desarrollo de software a medida 0.0 (0), cuanto cuesta un erp 0.0 (0).
+  - Mexico: cfdi 4.0 66.9 (53), factura electronica 46.1 (53), desarrollo de software a medida 0.4 (3), cuanto cuesta una app 0.1 (2), erp para pymes 0.0 (1).
+  - Germany: e-rechnung pflicht 33.9 (46), last four weeks 38, 87, 100, 74 (peaking ahead of 1 January); ki agentur 38.8 (50); software abschreibung 3.5 (12); individualsoftware kosten 0.0; erp einfuehrung kosten 0.0.
+- People also ask and the US top 10 for the top 3 Monday buyer phrases (all show a Google AI Overview; we are not in the top 9 for any):
+  - construction software development cost: "How much does construction software cost?", "How much does software development typically cost?". Top: scnsoft.com, reddit.com, planradar.com, yusmpgroup.com, constructioncoverage.com.
+  - saas development cost: "How much does a SaaS cost?", "Is SaaS pricing dead?", "What is replacing SaaS?". Top: seedium.io, nustechnology.com, reddit.com, rorixtech.com, blackthorn-vision.com.
+  - manufacturing software development cost: "How much does an ERP cost?", "What is the best ERP for manufacturing?". Top: intuites.com, codesclue.com, vegam.ai, yusmpgroup.com, trudosys.com.
+
+What this changes for the writer:
+- Saturday 19 December (Spanish): write Spanish idea 1, Verifactu for Spain. It has steady search interest every week; "desarrollo de software a medida" shows almost none in Spain or Mexico, so drop Spanish idea 2. A Mexico post on CFDI 4.0 is the strongest Spanish backup.
+- E-Rechnung: German interest is at its yearly peak now. If a Thursday slot fits before 1 January, the English post on Germany's e-invoicing deadline (German idea 1) is timely.
+- Monday buyer posts: answer the People also ask questions above as headings; Reddit ranks in two of the three top 5s, so add a short "what buyers on forums get wrong" section.
+
 ## Engines
 
 - Client engine: off track on rankings, unchanged from last week. 0 of 9 head phrases on US or UK page one to three. The only buyer phrase Google shows on page one is "chatbot software quote" (293 impressions, position 9.5, 0 clicks) for /blog/ai-chatbot-cost-for-business. Healthcare cost earned 4 clicks. No enquiry data was available to this review.
@@ -225,14 +247,14 @@ Sunday 20 December is week 3: a benchmark or research piece built from public da
 
 ## German ideas
 
-The next German Saturday is 9 January (the 5th Saturday rule gives none in December after the 12th). Google Trends for Germany was not measured this week (rate limit).
+The next German Saturday is 9 January (the 5th Saturday rule gives none in December after the 12th). Google Trends for Germany: see the evening update (e-rechnung pflicht at its yearly peak).
 
 1. E-Rechnung Pflicht 2027: what changes on 1 January and what your ERP must do. From the Federal Finance Ministry FAQ (page dated 30 November 2026, read through Exa; the direct fetch returned 503): from 1 January 2027 businesses can no longer choose paper or PDF over an e-invoice, except issuers with prior year turnover of 800,000 euros or less, who may continue until the end of 2027. Open the BMF letter of 15 October 2026 before writing. Because 9 January falls after the deadline, consider an English Thursday post on it before 1 January. Twin: erp-integration-cost.
 2. Individualsoftware Kosten und Abschreibung (_german-keywords.md item 4), with the official BMF guidance on software useful life. Alternative: KI-Agentur beauftragen (Trends Germany 49.0, 52 of 53 weeks on 7 Dec).
 
 ## Spanish ideas
 
-The first Spanish Saturday is 19 December. Trends for Spain and Mexico not measured this week.
+The first Spanish Saturday is 19 December. Trends for Spain and Mexico: see the evening update (verifactu steady; desarrollo de software a medida near zero).
 
 1. Factura electrónica obligatoria y Verifactu: qué software necesita su empresa y cuándo (Spain). Real Decreto-ley 43/2026 (BOE, 25 November 2026) moves the deadline for adapting invoicing software (Verifactu) to 6 October 2028 for all taxpayers; mandatory B2B e-invoicing under RD 238/2026 starts 6 October 2027 for businesses above 8 million euros turnover and 6 October 2028 for the rest; the decree-law still awaits ratification. Sources: the AEAT note (https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html, updated 10 Dec 2026); open both BOE texts before writing. Timely and practical; links /blog/erp-integration-cost.
 2. Desarrollo de software a medida: precio para empresas en España (kept). Trends Spain spiked to 100 in late November (12 month average 3.0); Mexico 0.3. Sources: published Spanish rate surveys, opened at write time.
