@@ -57,7 +57,7 @@
    },
    {
     "q": "Do you take on manufacturing projects?",
-    "a": "Yes. Our founder wrote control scripts for industrial robots at Bosch Rexroth India before moving into software. We begin on the line, with the people who run it, and work back to the systems. We do not name clients or publish a client list."
+    "a": "Yes. We begin on the line, with the people who run it, and work back to the systems. We do not name clients or publish a client list."
    }
   ],
   "name": "Manufacturing"
@@ -176,7 +176,7 @@
    },
    {
     "q": "Do you take on SaaS projects?",
-    "a": "Yes. Our founder has worked on both sides of it, as a software engineer on SaaS products and as chief operating officer of a freelancing platform. We start with your release history and the part of the code people avoid. We do not name clients or publish a client list."
+    "a": "Yes. We start with your release history and the part of the code people avoid. We do not name clients or publish a client list."
    }
   ],
   "name": "SaaS"
@@ -294,7 +294,7 @@
    },
    {
     "q": "Do you take on research and development projects?",
-    "a": "Yes. Our founder worked as a mechanical design engineer on precision instruments for scientific research. We agree what result would stop the project before we agree what would continue it. We do not name clients or publish a client list."
+    "a": "Yes. We agree what result would stop the project before we agree what would continue it. We do not name clients or publish a client list."
    }
   ],
   "name": "Research and development"
@@ -352,7 +352,7 @@
    },
    {
     "q": "Do you take on electric vehicles and charging projects?",
-    "a": "Yes. Our founder spent time as a software engineer at WattWorker, a company building battery swapping for electric trucks. We start with the charger, the vehicle and the back office, and where the messages between them fail. We do not name clients or publish a client list."
+    "a": "Yes. We start with the charger, the vehicle and the back office, and where the messages between them fail. We do not name clients or publish a client list."
    }
   ],
   "name": "Electric vehicles and charging"

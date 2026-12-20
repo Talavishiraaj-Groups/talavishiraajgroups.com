@@ -79,6 +79,17 @@ Read the whole post as a customer would, on a phone. Then make changes a returni
 
 Set `updated:` only when the post really changed. Never change a date alone, and never change the URL or title without ranking data. Commit as `Improve: <title>`.
 
+### Publishing time
+
+The owner wants posts to go out at a different time each day. The routine starts at 9:40 PM IST, so when the post is finished, checked and committed, and before `git push`:
+
+1. Pick the wait once: `echo $((RANDOM % 91))` gives 0 to 90 minutes.
+2. Wait in separate steps of at most 9 minutes each (`sleep 540`), because one command may not run longer than 10 minutes.
+3. Never push later than 11:40 PM IST, so the date on the post is still today. If that time is near, or a wait fails, push at once. A post that is published on time matters more than the random wait.
+4. Then run `git fetch` and, if main has moved, `git pull --rebase origin main` before the push.
+
+Fixes to a broken post or page never wait. Say the publishing time in the report.
+
 ### Dhiraj's part
 
 Dhiraj is the named author, so each run report ends with "Dhiraj, please check:" and three short items: the two claims that matter most, with their source links, and one question only a practitioner can answer (for example "Have you seen this happen on a project?"). When Dhiraj replies, their own words go into the post. Never write a personal experience, an opinion or an "I" sentence for Dhiraj that Dhiraj did not give, and never say a person reviewed a post unless Dhiraj did.

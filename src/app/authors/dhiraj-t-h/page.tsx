@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Crumbs } from '@/components/PageHero';
-import { AUTHOR, CAREER, authorLd } from '@/lib/author';
+import { AUTHOR, authorLd } from '@/lib/author';
 import { formatDate, getPosts } from '@/lib/blog';
 import { JsonLd, breadcrumbLd } from '@/lib/schema';
 import { withLegacySeo } from '@/lib/seo';
@@ -47,22 +47,6 @@ export default function AuthorPage() {
             </div>
           </div>
         </div>
-      </section>
-
-      <section className="wrap pt-20">
-        <h2 className="text-h2 font-medium">Background</h2>
-        <ol className="mt-8 divide-y divide-line border-y border-line">
-          {CAREER.map((c) => (
-            <li key={c.org} className="grid gap-1 py-5 md:grid-cols-[160px_1fr] md:gap-6">
-              <span className="text-[14px] text-muted">{c.when}</span>
-              <div>
-                <p className="text-[17px] font-medium tracking-tight">{c.role}, {c.org}</p>
-                <p className="mt-1 text-[15px] leading-relaxed text-ink/75">{c.what}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-        <p className="mt-5 text-[15px] text-muted">The full profile is on <a href={AUTHOR.linkedin} target="_blank" rel="me noopener" className="text-signal underline-offset-4 hover:underline">LinkedIn</a>.</p>
       </section>
 
       <section className="wrap py-20">
