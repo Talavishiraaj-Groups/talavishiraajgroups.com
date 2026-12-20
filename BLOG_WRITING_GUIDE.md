@@ -2,6 +2,16 @@
 
 This is the brief for every post on /blog, including the ones written by the daily scheduled routine. A post that does not pass `npm run blog:check` does not get published.
 
+## Google's rules (checked 20 December 2026, they override everything else here and in the routine prompts)
+
+1. **No automated rank checking on Google.** Google's spam policies name "scraping results for rank-checking purposes" as a violation. The weekly review therefore skips step 3's Google rankings and the Google searches in step 3b of its prompt: never look up our own position, or whether we appear, with SerpApi's Google engines or a `site:` search. Take positions, queries and countries from `content/blog/_search-console.md` (real Google data) and say its date. Bing, Exa and asking assistants are fine. Keep SerpApi for a small number of topic checks before writing a post, never for our own rankings.
+2. **Value, not volume.** No post goes out only because a day is free. See the value test.
+3. **No copying.** Facts are restated in our own words with a link. A quote is short and marked as one. Pictures come from sources that allow reuse, with credit.
+4. **Links.** Never buy, sell or swap links. A paid or sponsored link would need `rel="sponsored"`; we publish none.
+5. **Honest authorship.** Never invent a person, an experience, a review or a client, and never state that a person wrote or checked something unless that happened.
+6. **Natural wording.** Use the keyword where it reads naturally. If a sentence sounds odd read aloud, drop the keyword.
+7. **Honest dates.** `updated:` moves only with a real change.
+
 ## Why the blog exists
 
 To bring founders, operators and technology leaders to the site from search engines and AI assistants (Google, Bing, ChatGPT, Perplexity, Gemini), and to turn some of them into enquiries and booked calls. Every post should leave a reader thinking "these people understand my situation, I should talk to them."
