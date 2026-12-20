@@ -16,6 +16,8 @@ export function AuthorBox() {
         <p className="mt-3 text-[14px] text-muted">
           <Link href={AUTHOR.path} className="text-signal underline-offset-4 hover:underline">All posts and how they are made</Link>
           {' · '}
+          <a href={AUTHOR.linkedin} target="_blank" rel="me noopener" className="text-signal underline-offset-4 hover:underline">LinkedIn</a>
+          {' · '}
           <Link href="/contact" className="text-signal underline-offset-4 hover:underline">Report a mistake</Link>
         </p>
       </div>

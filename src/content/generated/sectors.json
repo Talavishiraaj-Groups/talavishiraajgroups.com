@@ -22,11 +22,11 @@
   "faqs": [
    {
     "q": "What does supply chain and logistics technology work involve?",
-    "a": "Movements tracked in three systems that disagree, and a planner reconciling them by hand before anyone can act. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Movements tracked in three systems that disagree, and a planner reconciling them by hand before anyone can act. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in supply chain and logistics before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on supply chain and logistics projects?",
+    "a": "Yes. We start with one shipment and follow it through your order, warehouse and carrier systems, because the places where the records disagree show what to fix first. We do not name clients or publish a client list."
    }
   ],
   "name": "Supply chain and logistics"
@@ -53,11 +53,11 @@
   "faqs": [
    {
     "q": "What does manufacturing technology work involve?",
-    "a": "Line and quality data that exists but never reaches the people deciding what to run next, or arrives a shift too late. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Line and quality data that exists but never reaches the people deciding what to run next, or arrives a shift too late. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in manufacturing before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on manufacturing projects?",
+    "a": "Yes. Our founder wrote control scripts for industrial robots at Bosch Rexroth India before moving into software. We begin on the line, with the people who run it, and work back to the systems. We do not name clients or publish a client list."
    }
   ],
   "name": "Manufacturing"
@@ -84,11 +84,11 @@
   "faqs": [
    {
     "q": "What does healthcare technology work involve?",
-    "a": "Clinical and administrative systems that were bought separately, where the integration work is the project and the interface is the easy part. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Clinical and administrative systems that were bought separately, where the integration work is the project and the interface is the easy part. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in healthcare before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on healthcare projects?",
+    "a": "Yes. The first questions are which patient data the system touches, which rules apply to it and who signs off a clinical change. Those answers set the design before any screen is drawn. We do not name clients or publish a client list."
    }
   ],
   "name": "Healthcare"
@@ -114,11 +114,11 @@
   "faqs": [
    {
     "q": "What does financial services technology work involve?",
-    "a": "Decisions made by a handful of experienced people, under review requirements that make an unexplainable model useless however accurate it is. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Decisions made by a handful of experienced people, under review requirements that make an unexplainable model useless however accurate it is. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in financial services before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on financial services projects?",
+    "a": "Yes. We ask early who has to approve a change, what an auditor will want to see and which system holds the official balance. Fitting controls in afterwards is the expensive way to do it. We do not name clients or publish a client list."
    }
   ],
   "name": "Financial services"
@@ -144,11 +144,11 @@
   "faqs": [
    {
     "q": "What does iot and connected devices technology work involve?",
-    "a": "Firmware, gateway and cloud built by teams that are not talking to each other, with the integration failures visible months before anyone acts. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Firmware, gateway and cloud built by teams that are not talking to each other, with the integration failures visible months before anyone acts. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in iot and connected devices before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on IoT and connected devices projects?",
+    "a": "Yes. Firmware, cloud software and the hardware around them are handled by one team here, so a fault that could sit in any of the three is ours to find. We start with how devices are updated and what they do when the network drops. We do not name clients or publish a client list."
    }
   ],
   "name": "IoT and connected devices"
@@ -172,11 +172,11 @@
   "faqs": [
    {
     "q": "What does saas technology work involve?",
-    "a": "A product that works and an operation around it that does not, where onboarding, support and reporting are still held together by people. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "A product that works and an operation around it that does not, where onboarding, support and reporting are still held together by people. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in saas before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on SaaS projects?",
+    "a": "Yes. Our founder has worked on both sides of it, as a software engineer on SaaS products and as chief operating officer of a freelancing platform. We start with your release history and the part of the code people avoid. We do not name clients or publish a client list."
    }
   ],
   "name": "SaaS"
@@ -200,11 +200,11 @@
   "faqs": [
    {
     "q": "What does agritech technology work involve?",
-    "a": "Sensor and field data collected faithfully and used for very little, because nobody has defined the decision it should change. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Sensor and field data collected faithfully and used for very little, because nobody has defined the decision it should change. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in agritech before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on agritech projects?",
+    "a": "Yes. We begin with the decision a grower or agronomist has to make and when, then check whether the sensors, coverage and power on site can support it through a season. We do not name clients or publish a client list."
    }
   ],
   "name": "Agritech"
@@ -231,11 +231,11 @@
   "faqs": [
    {
     "q": "What does ecommerce technology work involve?",
-    "a": "Catalogue, stock and fulfilment that each hold a different version of the truth, which customers discover before the business does. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Catalogue, stock and fulfilment that each hold a different version of the truth, which customers discover before the business does. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in ecommerce before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on ecommerce projects?",
+    "a": "Yes. We look first at stock, orders and returns, since a storefront can only be as accurate as the systems behind it. Work is planned around your peak trading weeks. We do not name clients or publish a client list."
    }
   ],
   "name": "Ecommerce"
@@ -262,11 +262,11 @@
   "faqs": [
    {
     "q": "What does agetech and care technology work involve?",
-    "a": "Monitoring that generates alerts nobody can triage, where the cost of a false alarm is measured in trust rather than money. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Monitoring that generates alerts nobody can triage, where the cost of a false alarm is measured in trust rather than money. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in agetech and care before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on agetech and care projects?",
+    "a": "Yes. We start with the carer on shift: what they see, how many alerts they get and which ones they have stopped trusting. Consent and privacy for the person being cared for are part of the first scope. We do not name clients or publish a client list."
    }
   ],
   "name": "Agetech and care"
@@ -290,11 +290,11 @@
   "faqs": [
    {
     "q": "What does research and development technology work involve?",
-    "a": "An investment decision waiting on a technical answer that does not exist yet, with internal capacity already committed to the roadmap. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "An investment decision waiting on a technical answer that does not exist yet, with internal capacity already committed to the roadmap. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in research and development before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on research and development projects?",
+    "a": "Yes. Our founder worked as a mechanical design engineer on precision instruments for scientific research. We agree what result would stop the project before we agree what would continue it. We do not name clients or publish a client list."
    }
   ],
   "name": "Research and development"
@@ -318,11 +318,11 @@
   "faqs": [
    {
     "q": "What does biotechnology and life sciences technology work involve?",
-    "a": "Research code that works in a notebook, in the hands of the person who wrote it, and cannot yet be relied on by anyone else. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Research code that works in a notebook, in the hands of the person who wrote it, and cannot yet be relied on by anyone else. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in biotechnology and life sciences before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on bIoTechnology and life sciences projects?",
+    "a": "Yes. Your scientists own the science. Our part is making the analysis repeatable, tracked by version and usable by someone who did not write it, with validation needs settled at the start. We do not name clients or publish a client list."
    }
   ],
   "name": "Biotechnology and life sciences"
@@ -348,11 +348,11 @@
   "faqs": [
    {
     "q": "What does electric vehicles and charging technology work involve?",
-    "a": "A network of hardware in the field, reporting unevenly, where uptime is the product and visibility arrives after the complaint. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "A network of hardware in the field, reporting unevenly, where uptime is the product and visibility arrives after the complaint. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in electric vehicles and charging before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on electric vehicles and charging projects?",
+    "a": "Yes. Our founder spent time as a software engineer at WattWorker, a company building battery swapping for electric trucks. We start with the charger, the vehicle and the back office, and where the messages between them fail. We do not name clients or publish a client list."
    }
   ],
   "name": "Electric vehicles and charging"
@@ -378,11 +378,11 @@
   "faqs": [
    {
     "q": "What does water and utilities technology work involve?",
-    "a": "Long lived assets with telemetry added later, where detection has to work against a baseline nobody has validated. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Long lived assets with telemetry added later, where detection has to work against a baseline nobody has validated. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in water and utilities before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on water and utilities projects?",
+    "a": "Yes. Assets in this field outlive several generations of software, so we begin with what is installed, what it can report and who is allowed to change it. Control networks stay separate from anything we add for reporting. We do not name clients or publish a client list."
    }
   ],
   "name": "Water and utilities"
@@ -408,11 +408,11 @@
   "faqs": [
    {
     "q": "What does chemical and process industries technology work involve?",
-    "a": "Process data, compliance evidence and maintenance history held in separate places, assembled by hand whenever anyone asks a question. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Process data, compliance evidence and maintenance history held in separate places, assembled by hand whenever anyone asks a question. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in chemical and process industries before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on chemical and process industries projects?",
+    "a": "Yes. We work alongside your process safety people, never around them. The first step is usually read-only: bring process, maintenance and compliance records together before anything touches control. We do not name clients or publish a client list."
    }
   ],
   "name": "Chemical and process industries"
@@ -439,11 +439,11 @@
   "faqs": [
    {
     "q": "What does insurance technology work involve?",
-    "a": "Assessment decisions concentrated in a few experienced people, where consistency matters as much as speed and every call has to be explainable. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Assessment decisions concentrated in a few experienced people, where consistency matters as much as speed and every call has to be explainable. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in insurance before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on insurance projects?",
+    "a": "Yes. We take one claim or one policy and trace it from first contact to settlement. The manual steps it passes through tell us more than a system diagram does. We do not name clients or publish a client list."
    }
   ],
   "name": "Insurance"
@@ -467,11 +467,11 @@
   "faqs": [
    {
     "q": "What does real estate and proptech technology work involve?",
-    "a": "Portfolio, tenancy and building systems bought at different times, where a simple question takes a week because nothing reconciles. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Portfolio, tenancy and building systems bought at different times, where a simple question takes a week because nothing reconciles. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in real estate and proptech before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on real estate and proptech projects?",
+    "a": "Yes. We start with which record of a unit, lease or tenant is the true one, because most property systems hold several. Integrations with your accounting and access systems come next. We do not name clients or publish a client list."
    }
   ],
   "name": "Real estate and proptech"
@@ -495,11 +495,11 @@
   "faqs": [
    {
     "q": "What does education and edtech technology work involve?",
-    "a": "Learner data spread across enrolment, delivery and assessment tools, so nobody can see a cohort end to end while there is still time to act. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Learner data spread across enrolment, delivery and assessment tools, so nobody can see a cohort end to end while there is still time to act. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in education and edtech before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on education and edtech projects?",
+    "a": "Yes. Student data rules, accessibility and the academic calendar shape the plan from day one. We also ask who will support teachers after launch, since that decides whether the tool gets used. We do not name clients or publish a client list."
    }
   ],
   "name": "Education and edtech"
@@ -523,11 +523,11 @@
   "faqs": [
    {
     "q": "What does construction and infrastructure technology work involve?",
-    "a": "Site reality and the plan diverging quietly, reported upward in documents written after the fact rather than from what the systems hold. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Site reality and the plan diverging quietly, reported upward in documents written after the fact rather than from what the systems hold. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in construction and infrastructure before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on construction and infrastructure projects?",
+    "a": "Yes. We design for the site first: poor signal, gloves, shared devices and people who have ten seconds to record something. The office reports are then built from what was actually captured. We do not name clients or publish a client list."
    }
   ],
   "name": "Construction and infrastructure"
@@ -551,11 +551,11 @@
   "faqs": [
    {
     "q": "What does telecommunications technology work involve?",
-    "a": "Network and customer systems at different speeds, where the operational picture is assembled nightly and the questions are asked hourly. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Network and customer systems at different speeds, where the operational picture is assembled nightly and the questions are asked hourly. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "Have you worked in telecommunications before?",
-    "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
+    "q": "Do you take on telecommunications projects?",
+    "a": "Yes. We begin with one service order and follow it through provisioning, billing and support. Where staff retype data between those systems is normally where the work should start. We do not name clients or publish a client list."
    }
   ],
   "name": "Telecommunications"

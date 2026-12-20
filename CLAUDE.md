@@ -13,7 +13,7 @@ Target markets in priority order: United States, United Kingdom, United Arab Emi
 
 - Posts are Markdown in `content/blog/*.md`. Rules in `BLOG_WRITING_GUIDE.md`; quality gate `npm run blog:check`; IndexNow ping `npm run blog:ping -- /blog/<slug>`.
 - Covers are generated from each post (`src/lib/cover.ts`); in-post `chart`, `stats` and `steps` blocks render as visuals (`src/lib/blog-visuals.ts`).
-- A daily cloud routine writes or improves one post at 7:30 PM IST; a weekly routine (Mondays 9:00 AM IST) checks rankings and trends and writes `content/blog/_performance.md`.
+- A daily cloud routine (9:40 PM IST) publishes three new posts a week (Monday, Thursday, Sunday, plus German or Spanish Saturdays) and improves an existing post on the other days; a weekly routine (Mondays 9:00 AM IST) checks rankings and trends and writes `content/blog/_performance.md`.
 
 ## House rules
 

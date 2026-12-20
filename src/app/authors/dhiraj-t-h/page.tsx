@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Crumbs } from '@/components/PageHero';
-import { AUTHOR, authorLd } from '@/lib/author';
+import { AUTHOR, CAREER, authorLd } from '@/lib/author';
 import { formatDate, getPosts } from '@/lib/blog';
 import { JsonLd, breadcrumbLd } from '@/lib/schema';
 import { withLegacySeo } from '@/lib/seo';
@@ -13,7 +13,7 @@ export const metadata: Metadata = withLegacySeo(AUTHOR.path, { title: 'Dhiraj T 
 const method = [
   { t: 'Sources first', d: 'Facts and figures come from pages that were opened and read: regulators, government statistics, vendor price lists and status reports. They are linked where they are used and listed at the end of the post.' },
   { t: 'Our own arithmetic, labeled', d: 'Cost models and worked examples are calculated for the post. Assumptions are written next to the result, so you can swap in your own numbers.' },
-  { t: 'A routine and a quality gate', d: 'Posts are researched and drafted by software, a writing routine that runs on a schedule and follows our written guide. Automated checks on sources, length and readability run before a post goes out.' },
+  { t: 'One written standard', d: 'Every post follows the same written guide on sources, plain language and length, and is checked against it before it goes out. Each one has to add something its sources do not have, such as our own calculation or comparison.' },
   { t: 'Corrections', d: 'When a fact changes, the post is updated at the same address and carries the date of the update. If you find a mistake, tell us and we will check it against the source.' },
 ];
 
@@ -40,11 +40,29 @@ export default function AuthorPage() {
               <p className="mt-4 text-[15px]">
                 <Link href="/about" className="text-signal underline-offset-4 hover:underline">About the company</Link>
                 {' · '}
+                <a href={AUTHOR.linkedin} target="_blank" rel="me noopener" className="text-signal underline-offset-4 hover:underline">LinkedIn</a>
+                {' · '}
                 <Link href="/contact" className="text-signal underline-offset-4 hover:underline">Send a question</Link>
               </p>
             </div>
           </div>
         </div>
+      </section>
+
+      <section className="wrap pt-20">
+        <h2 className="text-h2 font-medium">Background</h2>
+        <ol className="mt-8 divide-y divide-line border-y border-line">
+          {CAREER.map((c) => (
+            <li key={c.org} className="grid gap-1 py-5 md:grid-cols-[160px_1fr] md:gap-6">
+              <span className="text-[14px] text-muted">{c.when}</span>
+              <div>
+                <p className="text-[17px] font-medium tracking-tight">{c.role}, {c.org}</p>
+                <p className="mt-1 text-[15px] leading-relaxed text-ink/75">{c.what}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-5 text-[15px] text-muted">The full profile is on <a href={AUTHOR.linkedin} target="_blank" rel="me noopener" className="text-signal underline-offset-4 hover:underline">LinkedIn</a>.</p>
       </section>
 
       <section className="wrap py-20">
@@ -57,9 +75,6 @@ export default function AuthorPage() {
             </div>
           ))}
         </dl>
-        <p className="mt-6 max-w-2xl text-[15px] leading-relaxed text-muted">
-          The case study on <Link href="/case-studies/own-website-search-and-ai-visibility" className="text-signal underline-offset-4 hover:underline">building this website</Link> explains the publishing system in more detail.
-        </p>
       </section>
 
       <section className="wrap pb-24">

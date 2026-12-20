@@ -40,7 +40,7 @@ Follow the Mix strategy below: it says which lane each day's topic comes from. A
 1. Look at what happened in the last 72 hours in technology and in our sectors. Use primary sources first: official announcements from companies, cloud and software vendors, release notes, regulator and government publications, standards bodies, industry associations, earnings calls. Then reputable press (Reuters, The Verge, TechCrunch, Ars Technica, FT, WSJ, Bloomberg, trade publications for the sector such as Supply Chain Dive, Manufacturing Dive, Healthcare Dive, Payments Dive, Utility Dive, Construction Dive, Finextra, and Economic Times, Mint, Inc42 for India).
 2. Pick the one development that changes a business decision for our readers. Examples: a regulation or compliance deadline in a sector (FDA, CMS, SEC, EU rules, UAE rules), a tariff or supply chain shift, a major outage or security incident, a vendor price or licensing change (cloud, ERP, CRM), a platform end of life, a new standard (for example in EV charging, healthcare data or payments), a big company's results showing where technology spend is going, a model price cut or new AI capability. Skip pure research results with no business consequence, rumours and funding gossip.
 3. Check `content/blog` so you do not repeat a topic from the last 30 days. If the obvious news is already covered, find a different angle (for example, the cost side, the UK or EU side, the risk side) or pick the next story.
-4. Follow the weekly rhythm below: most days are for buyer posts, not news.
+4. Follow "The week since 21 December 2026" below: three new posts a week, the other days improve old ones.
 
 ## Mix strategy: three engines
 
@@ -52,7 +52,38 @@ Set on 1 December 2026 from the supply and demand check in `outreach/market-anal
 | Traffic engine | Readers, links and AdSense income | Trending (Tue, Thu), evergreen (Saturdays), business calculators under /tools | Yes, once AdSense is approved (positions in outreach/adsense-plan.md) | Impressions, page views, ad earnings, bounce |
 | Citation engine | Being the source Google's AI answers and assistants such as ChatGPT, Gemini and Perplexity quote and name | Sunday signature posts with original numbers, calculators, and every post's short answer | Signature posts may carry ads only if they are not buyer topics | Whether assistants name or cite us (weekly check) |
 
-### Lanes by day
+### The week since 21 December 2026: three new posts, the other days make old posts better
+
+Google rejected the site for AdSense twice in December 2026 for low value content, and its spam policy names many pages made without adding value. So the routine still works every day, but it publishes less and improves more. **This table overrides any other day plan in this guide.**
+
+| Day (India time) | Job |
+| --- | --- |
+| Monday | **New buyer post.** Rotate the lanes by week: sector cost or choice, product engineering or business systems, decision post (every other decision post UK first) |
+| Tuesday, Wednesday, Friday | **Improve one existing post** (see "Improvement days") |
+| Thursday | **New trending post** from the last 72 hours, AI and non-AI news on alternate weeks, only if a buyer will still search its question in three months. Otherwise improve a post |
+| Saturday | German on days 8 to 14 and 29 to 31, Spanish on days 15 to 21. On days 1 to 7 and 22 to 28, improve a post |
+| Sunday | **New signature post** (kind by week of the month). Evergreen topics may take this slot when no signature idea is strong |
+
+### Improvement days
+
+Pick one post, in this order: a fact that has changed or a date that has passed; the posts `_performance.md` lists as close to page one; posts with no picture from `public/blog-images`; posts with many impressions and few clicks. Skip a post improved in the last 14 days unless a fact changed.
+
+Dated job: on 23 December 2026 update `/es/blog/verifactu-2028` with the result of the vote in the Spanish parliament on Real Decreto-ley 43/2026 (expected 22 December), from the BOE, the Congreso or the Agencia Tributaria. If there is no result yet, do it on the next improvement day.
+
+Read the whole post as a customer would, on a phone. Then make changes a returning reader would notice, at least two of these:
+
+1. Add a real picture that proves a point (see "Real pictures").
+2. Add something new: a worked example, a calculation, a comparison, an answer to a real question from Search Console.
+3. Rebuild the order so it starts with what this reader needs first. Cut sections that repeat another post and link to that post instead.
+4. Replace weak or second-hand sources with the original document, and recheck every figure against it.
+
+Set `updated:` only when the post really changed. Never change a date alone, and never change the URL or title without ranking data. Commit as `Improve: <title>`.
+
+### Dhiraj's part
+
+Dhiraj is the named author, so each run report ends with "Dhiraj, please check:" and three short items: the two claims that matter most, with their source links, and one question only a practitioner can answer (for example "Have you seen this happen on a project?"). When Dhiraj replies, their own words go into the post. Never write a personal experience, an opinion or an "I" sentence for Dhiraj that Dhiraj did not give, and never say a person reviewed a post unless Dhiraj did.
+
+### Lanes by day (topic ideas for each kind of post)
 
 | Day | Lane | Rule |
 | --- | --- | --- |
