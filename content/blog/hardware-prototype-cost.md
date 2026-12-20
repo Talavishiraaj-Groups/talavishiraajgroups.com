@@ -2,7 +2,7 @@
 title: "Hardware prototype cost in 2026: what a working device costs"
 description: "Hardware prototype cost by stage, from $30,000 for a simple sensor to $250,000 for a connected product, with a worked example and vendor questions."
 date: 2026-11-22
-updated: 2026-12-07
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: hardware prototype cost
 tags: [Cost, Hardware, Product development]
@@ -117,7 +117,7 @@ RMBG estimates EU plus US market access for [a typical connected consumer device
 
 ## Questions to ask a vendor before you sign
 
-Ask for an itemized quote and then ask these. The answers tell you more than the total does.
+With an itemized quote in hand, work through this list:
 
 ```steps
 ["Which prototype does this price cover: looks-like, works-like or a validation build of 10 to 50 units?", "How many board revisions are included, and what does each extra one cost?", "Is firmware bring-up and bench testing a separate line, and how many hours?", "Are you using a pre-certified radio module, and what certification route does that give us?", "Who owns the schematics, board files, CAD and firmware source when the work ends?", "What is fixed price and what is billed by the hour?"]
@@ -127,8 +127,8 @@ Cad Crowd suggests paying by the hour during early design, then switching to a f
 
 Our recommendation for a first product is to fund the works-like prototype on its own, with modules and development kits wherever they do the job, and decide on tooling and full certification only once it works. RMBG adds a fifth to its own budgets for contingency, which is a sensible habit.
 
-## How we would approach this
+## Decide what the first prototype must prove
 
-We would start by pinning down what the first prototype has to prove, before anyone draws a board: which question it answers, for whom, and what result would stop the project. Then we would price only that stage, using modules and development kits wherever they do the job, and leave tooling and full certification until the device works. One team covers the electronics, firmware and the software behind it, so nothing stalls between suppliers. You keep the schematics, board files, CAD and firmware source, documented so another team could pick them up.
+Write one sentence before you request a quote: what will this prototype prove, to whom, and which result would stop the project? Price only that stage. Use modules and development kits wherever they do the job, and leave tooling and full certification until the device works.
 
-If you are still choosing who should build it, our [scorecard for choosing a product development firm](/blog/how-to-choose-a-product-development-firm) lists what to check. If you want a second opinion on a quote or a plan, our [product engineering and R&D service](/services/product-engineering-and-rd) covers hardware, embedded work and prototyping, and our [connected devices page](/sectors/iot-connected-devices) covers the firmware and cloud side. For the software that runs a fleet once it ships, see [IoT device management](/insights/iot-device-management), and for software budgets in general, [what it costs](/what-it-costs).
+Ask for the schematics, board files, CAD and firmware source at each stage, so another team could continue. Our [scorecard for choosing a product development firm](/blog/how-to-choose-a-product-development-firm) helps compare bidders, and [product engineering and R&D](/services/product-engineering-and-rd) is the service behind this post. If your device will report to the cloud, read [IoT device management](/insights/iot-device-management) and our [connected devices page](/sectors/iot-connected-devices) before you fix the electronics; software ranges are in [what it costs](/what-it-costs).

@@ -2,6 +2,7 @@
 title: "AI agent cost vs employee: the monthly math for 2026"
 description: "AI agent cost vs employee, worked in dollars: tokens, review time and upkeep against BLS pay data, with the build budget that still pays back in a year."
 date: 2026-12-18
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: ai agent cost vs employee
 tags: [AI agents, Cost, Decision]
@@ -104,6 +105,8 @@ Turn the question around: work out the monthly saving, then decide how many mont
 
 Twelve months of that saving is about $60,600. If a credible quote to build, test and connect the agent to your accounting system comes in under that, it pays back inside a year on these assumptions. If the quote is $150,000, payback stretches to about 30 months, and the case rests on volume growth.
 
+![Our ROI calculator with a $150,000 agent build, 200 clerk hours a month at $34.80 and $1,906 of running cost, showing payback in 29.7 months](/blog-images/ai-agent-payback-example.png "Worked example in our calculator | The $150,000 case from this section, entered in our ROI and payback calculator.")
+
 Now test the weak assumption. If 40% of invoices need a person rather than 15%, review rises to about 67 hours, the agent costs $3,356 a month, and the saving falls to $3,604. The 12 month build budget drops to about $43,200. Run your own numbers in our [ROI and payback calculator](/resources/roi-payback-calculator) before you ask anyone for a quote.
 
 ## What should you ask a vendor before you buy or build?
@@ -119,8 +122,8 @@ Ask for numbers that let you rebuild the comparison yourself:
 
 A vendor who cannot answer the first two is guessing, and so is your business case. For where the legal risk sits when an agent gets a payment wrong, see [who is liable when an AI agent makes a mistake](/blog/ai-agent-liability).
 
-## How we would approach this
+## Run the comparison on one task first
 
-We would start with the task, not the agent: two weeks of real volumes, handling times and error rates from your own system, because research comes before engineering. Then we would build the monthly comparison above with your numbers and set the build budget from the saving.
+Pick a single task and pull two weeks of real figures for it: volume, minutes per item and error rate. Put them into the monthly table above. The saving that comes out is your ceiling for the build, and it is often smaller than the sales pitch suggests.
 
-If the saving does not cover a sensible build, we will say so and recommend leaving the work with people. Where it does, one team covers the agent, the accounting system integration and the review screen, through our [AI and automation work](/services/artificial-intelligence-and-automation), including [AI agent development](/services/ai-agent-development). If you are still deciding whether to build at all, [Prism](/products) gives a fixed scope, two week independent read.
+If the ceiling is too low for a sensible build, leave the work with people and look again when volume grows. If it holds, scope the agent, the accounting link and the review screen together, since the review screen is where the time is won or lost. That combined scope is what our [AI and automation work](/services/artificial-intelligence-and-automation) covers, down to the [agent itself](/services/ai-agent-development). Teams that are still split on building can get [a two week outside read](/products) first.

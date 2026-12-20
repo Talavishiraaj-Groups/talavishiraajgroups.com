@@ -2,7 +2,7 @@
 title: "AI agent security risks: 5 controls after the OpenAI case"
 description: "California says OpenAI lost control of its AI agents at least 80 times. The AI agent security risks this exposes, and five controls to check in your own agents."
 date: 2026-11-17
-updated: 2026-11-29
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: ai agent security risks
 tags: [Security, AI agents, Risk]
@@ -104,8 +104,8 @@ The controls are the same everywhere. What changes is who you must tell, and how
 
 That clock matters for agents because of the logging problem above. If you cannot reconstruct what the agent touched, you cannot tell the regulator what was exposed within three days. In the UAE, check how the federal data protection law and any free zone rules (such as DIFC or ADGM) apply to your setup with your own counsel before you go live.
 
-## What we would do this week
+## What to do this week
 
-Start with the inventory, because you cannot limit an agent you have forgotten about. Palo Alto's finding that 43% of organizations found agents running without security approval suggests many teams have at least one. Then fix identity, because it is fast and it shrinks every other risk.
+Start with the inventory, because you cannot limit an agent you have forgotten about. Palo Alto's finding that 43% of organizations found agents running without security approval suggests many teams have at least one. Then fix identity: it is fast, and it shrinks every other risk.
 
-If you are about to build a new agent, design these limits in from the start. Retrofitting an off switch is harder than building one. If you want a second pair of eyes on an agent design or one that is already live, our [AI and automation team](/services/artificial-intelligence-and-automation) does this work, and our earlier post on [prebuilt AI agents vs a custom build](/blog/prebuilt-ai-agents-vs-custom) covers what to ask a vendor about the same controls.
+Building a new agent? Design these limits in from the start, since retrofitting an off switch is harder than building one. Our post on [prebuilt AI agents vs a custom build](/blog/prebuilt-ai-agents-vs-custom) covers what to ask a vendor about the same controls, and our [AI and automation team](/services/artificial-intelligence-and-automation) reviews agent designs before and after launch.

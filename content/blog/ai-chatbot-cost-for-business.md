@@ -2,7 +2,7 @@
 title: "AI chatbot cost for business in 2026: pricing for 4 options"
 description: "AI chatbot cost for business, modeled from Intercom, Zendesk and Salesforce price lists and a custom build: $300 to $40,000 a month by volume."
 date: 2026-11-29
-updated: 2026-12-10
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: ai chatbot cost for business
 tags: [Cost, AI chatbots, Build vs buy]
@@ -112,15 +112,13 @@ The vendors sell a resolution rate tuned across thousands of customers. A build 
 
 Each vendor fee buys back a couple of minutes of staff time. The Bureau of Labor Statistics (BLS) puts the [median pay of a US customer service representative](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) at $21.53 an hour (May 2025). Wages are 70% of total employer cost across private industry, according to the [BLS employer cost survey for June 2026](https://www.bls.gov/news.release/ecec.nr0.htm).
 
-Applying that 70% to the representative's wage (our assumption, since the survey does not break out this job) gives a loaded cost of about $30.76 an hour, or $0.51 a minute. So:
-
-- Intercom's $0.99 equals about 1.9 minutes of a representative's time.
-- Zendesk's $1.50 committed rate equals about 2.9 minutes; its $2.00 rate about 3.9 minutes.
-- Salesforce's $2 conversation equals about 3.9 minutes, but it is paid on chats the AI does not resolve too.
+Applying that 70% to the representative's wage (our assumption, since the survey does not break out this job) gives a loaded cost of about $30.76 an hour, or $0.51 a minute. At that rate, Intercom's $0.99 pays for itself if the bot saves just under two minutes of staff time. Zendesk needs about 2.9 minutes on a committed plan and 3.9 on pay as you go. Salesforce's $2 also works out at about 3.9 minutes, with a catch: you pay it on the chats the bot fails to resolve too.
 
 Our decision rule: time your team on the chats the bot would handle, such as order status or password resets. Above about four minutes each, every per-resolution price above beats staff time. Under two minutes, the case rests on speed and out-of-hours cover, not cost.
 
 To turn that into a payback period, use our [ROI and payback calculator](/resources/roi-payback-calculator), and see [how to measure AI ROI](/blog/how-to-measure-ai-roi) for why time saved is not money saved until the hours go somewhere useful.
+
+![Our ROI calculator with a $75,000 custom chatbot saving 167 staff hours a month, showing payback in 19.9 months](/blog-images/custom-chatbot-payback-example.png "Worked example in our calculator | The $75,000 custom build at 5,000 chats a month, half resolved, if each one would have taken staff four minutes. Running cost is our model's maintenance, model fees and helpdesk seats.")
 
 ## What changes in the UK, the EU and the UAE
 
@@ -148,8 +146,8 @@ Red flags: a quote that only shows seats, a resolution rate promised before the 
 
 For the wider budget, including the integration work these price lists leave out, read [what AI integration costs](/insights/what-ai-integration-costs) or try the [AI integration cost calculator](/resources/ai-integration-cost-calculator). Online retailers, where order and delivery questions fill the chat queue, can also see our [ecommerce sector page](/sectors/ecommerce).
 
-## How we would approach this
+## The one number to find before you compare vendors
 
-We would start with your chat history, not a vendor shortlist. Research comes before engineering, so first we establish how many chats a bot could really close and what each one costs you today. We are vendor neutral with no reseller relationships, so the comparison covers every option on equal terms, and if renting is right we will say so and build nothing.
+Export last quarter's chats and tag a few hundred by hand. You are looking for the share a bot could close alone, and the minutes your staff spend on those chats today. With both, the grid above turns into your own budget in an afternoon.
 
-If a build does make sense, our [AI and automation team](/services/artificial-intelligence-and-automation) handles the software, data and integration together, and hands over documentation and training so your team can run it. If you are still deciding whether to do anything at all, [Prism](/products) is a fixed two week independent read on whether to build, buy, partner or wait.
+Most teams below 2,000 chats a month can stop there and rent. Above that, test the resolution rate in a pilot before you price a build, because the whole case for building rests on it. When a build does win, the bot, the help content and the helpdesk link need one owner, which is how our [AI and automation team](/services/artificial-intelligence-and-automation) takes it on. If the choice is still open, [Prism](/products) settles it before money is committed.

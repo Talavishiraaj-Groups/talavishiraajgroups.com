@@ -2,6 +2,7 @@
 title: "Construction software development cost 2026: $40K to $500K+"
 description: "Construction software development cost runs $40,000 for a field app to $500,000+ for a full platform. Ranges by build, accounting sync and a worked example."
 date: 2026-12-14
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: construction software development cost
 tags: [Cost, Construction, Software]
@@ -94,6 +95,8 @@ Four things move a quote from the bottom of a range to the top.
 3. Payroll and subcontractor rules. On contracts over $2,000 for US public buildings or public works, the [Davis-Bacon and Related Acts](https://www.dol.gov/agencies/whd/government-contracts/construction) require locally prevailing wages. The Department of Labor's [Form WH-347 page](https://www.dol.gov/agencies/whd/forms/wh347) says covered contractors must submit payroll information weekly, each certified payroll with a signed Statement of Compliance. In the UK, contractors in the Construction Industry Scheme must verify subcontractors, file monthly returns and deduct 20% from registered subcontractors' payments or 30% from unregistered ones, according to [GOV.UK](https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor). Software that produces these records needs extra fields, checks and tests.
 4. Model and design data. Pulling Revit or Navisworks data in for clash checks or quantity takeoff adds its own data pipeline. Digital Heroes calls it worth it for design build and heavy mechanical work, and not worth it for most general contractors in a first release.
 
+![US Department of Labor instructions on who must sign the Statement of Compliance on Form WH-347](/blog-images/dol-certified-payroll-form-wh-347.png "From the form: US Department of Labor | What the signature on a certified payroll involves, from the Department of Labor's Form WH-347 instructions. Payroll software has to support it every week. Highlight ours.")
+
 One cheap line is worth keeping: discovery. Digital Heroes puts discovery and architecture at about 16% of the budget, and that is where the data model for cost codes gets decided.
 
 ## How long does it take to build construction software?
@@ -104,7 +107,7 @@ Integrations and the field pilot set the pace, not the screens. Digital Heroes t
 
 ## Questions to ask a vendor before you sign
 
-Ask for an itemized quote, then ask these. The answers tell you more than the total.
+Ask each bidder for an itemized quote, then put these to them:
 
 ```steps
 ["How many hours does this assume, at what rate and from which country?", "Which accounting system do you connect to, read only or two way, and who maps our cost codes?", "How does the field app behave with no signal, and what happens when two people edit the same record?", "Do you handle certified payroll for Davis-Bacon jobs, or CIS returns in the UK, and how is that tested?", "What will hosting, platform licences and support cost each year after launch?", "Who owns the code, cloud accounts and data when the work ends?"]
@@ -112,10 +115,8 @@ Ask for an itemized quote, then ask these. The answers tell you more than the to
 
 Red flags: a fixed price with no hours behind it, a quote that does not name your accounting system, and "offline mode" with no answer on conflicts. Before collecting quotes, run your scope through our [software development cost calculator](/resources/software-development-cost-calculator) so you know what a fair number looks like.
 
-## How we would approach this
+## Settle the source of truth first
 
-We would start with research: which job sites, roles and workflows the software changes, and which systems hold the truth for cost codes, commitments and payroll. That usually shows whether you need a build at all or a packaged platform plus one integration. We are vendor neutral with no reseller deals, so if Procore or your existing ERP already does the job, we will say so.
+Decide which system holds the truth for cost codes, commitments and payroll before anyone designs a screen. On many projects that single decision shrinks the job from a new platform to one integration between the ERP and the field tool you already pay for.
 
-Where a build makes sense, our [technology and engineering service](/services/technology-and-engineering) covers the software, data and integration work with one team, and documentation and handover are part of it so your people can run it without us. If you want an independent read before spending anything, [Prism](/products) answers build, buy, partner or not yet in two weeks.
-
-For software budgets in general, see [what it costs](/what-it-costs), and for a related sector cost model, our [CRM development cost](/blog/crm-development-cost) post.
+If Procore or your ERP covers the workflow, buy it and spend the rest on training site teams. If it does not, build the missing piece and keep it small; our [technology and engineering service](/services/technology-and-engineering) takes on that kind of work. A similar model for sales systems is in our [CRM development cost](/blog/crm-development-cost) post, and [what it costs](/what-it-costs) lists wider ranges.

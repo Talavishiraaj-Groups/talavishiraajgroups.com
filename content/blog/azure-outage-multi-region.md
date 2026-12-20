@@ -2,6 +2,7 @@
 title: "Azure outage: why multi-region failover did not help"
 description: "The 13 December Azure outage hit storage in several regions at once. What failed, why geo-redundant storage did not save the day, and what to change now."
 date: 2026-12-15
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: azure outage
 tags: [Outage, Resilience, Cloud]
@@ -106,4 +107,4 @@ Then ask your own vendors. Many SaaS tools your teams use run on Azure: ServiceT
 
 Keep your own record as well. Note which resources failed and when, from your monitoring rather than the status page. Service credits are the only remedy in Microsoft's terms and are paid only when you file a claim, as Gogia pointed out, and our [Microsoft 365 outage teardown](/blog/microsoft-365-outage-teardown) shows how small those credits are next to the cost of a stopped operation.
 
-If you want a second pair of eyes on which systems need a real fallback and which can wait, our [technology and engineering team](/services/technology-and-engineering) does this kind of dependency review before anything gets rebuilt.
+Not every system deserves a second home. Our [technology and engineering team](/services/technology-and-engineering) reviews the dependencies first, so you pay for a fallback only where an outage would stop the business.

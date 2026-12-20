@@ -2,7 +2,7 @@
 title: "Logistics software development cost in 2026: $35K to $550K+"
 description: "Logistics software development cost runs $35,000 to $550,000+ in 2026. See TMS, WMS and fleet system prices, a build vs subscribe budget and vendor questions."
 date: 2026-11-27
-updated: 2026-12-14
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: logistics software development cost
 tags: [Cost, Logistics, Software]
@@ -121,6 +121,8 @@ The American Transportation Research Institute (ATRI) [reported on 15 July 2026]
 
 The arithmetic is ours, from ATRI's average; swap in your own cost per mile. A $100,000 to $220,000 platform needs millions of miles, or savings well above 1 percent, to pay back inside three years. Our [ROI and payback calculator](/resources/roi-payback-calculator) runs the same test on your figures.
 
+![Our ROI calculator with a $220,000 logistics platform saving $9,733 a month, showing payback in 22.6 months](/blog-images/logistics-software-payback-example.png "Worked example in our calculator | A $220,000 platform against the 5 million mile row above ($116,800 a year, or $9,733 a month). Hosting and support are left out, so the real payback is longer.")
+
 ## What moves the number most?
 
 Four things decide whether you land at the bottom or the top of a range.
@@ -148,7 +150,7 @@ For the UK and the UAE we found no rule in the same window that changes the buil
 
 ## Questions to ask a vendor before you sign
 
-Ask for an itemized quote, then ask these. The answers tell you more than the total does.
+Use these in the first call, before you discuss price:
 
 ```steps
 ["Which tier is this priced as, and what is explicitly out of scope?", "How many hours does the estimate assume, at what rate, and from which country?", "Which carrier, customer, ERP and warehouse integrations are included, and are they EDI, API or file based?", "Is there an existing product that does 80 percent of this, and why are we not using it?", "What is the release plan, and what goes live at one site first?", "What will hosting, support and upkeep cost each year, priced against a named scope?", "Who owns the source code, data, infrastructure accounts and documentation when the work ends?"]
@@ -156,10 +158,8 @@ Ask for an itemized quote, then ask these. The answers tell you more than the to
 
 Red flags: a fixed price with no hours behind it, one big go-live a year away, and an integration line that names no systems. If you have not decided whether to build at all, read [build vs buy](/build-vs-buy) first.
 
-## How we would approach this
+## Set the saving a build has to beat
 
-We would start with research: map the workflow, count the systems it touches, price the subscriptions that already cover it and set the saving a build must reach. If nothing needs building, we say so, since we only recommend what we can deliver and have no reseller deals.
+Add up what you pay now: subscriptions, carrier portal fees and the hours planners spend copying data between them. That total is the bar. Decide how many months you will allow a custom system to beat it, and write that down before the quotes arrive.
 
-Where a build makes sense, our [technology and engineering service](/services/technology-and-engineering) covers the software, data and integration work, released in phases and handed over with documentation so your team can run it. If you want an independent read first, [Prism](/products) answers build, buy, partner or not yet in two weeks.
-
-For more on the sector, see our [supply chain and logistics page](/sectors/supply-chain-logistics), and for software budgets in general, [what it costs](/what-it-costs).
+If it clears the bar, release one lane or one depot first and compare it with the rest of the network for a month. Real shipments will find problems no test script does. Our [technology and engineering service](/services/technology-and-engineering) builds in releases like that, and the [supply chain and logistics page](/sectors/supply-chain-logistics) shows where software tends to pay. Ranges for other projects are in [what it costs](/what-it-costs).

@@ -2,6 +2,7 @@
 title: "Verifactu 2028: qué software necesita su empresa y cuándo"
 description: "Verifactu 2028 depende de la votación del 22 de diciembre. Fechas, qué pasa si el decreto decae, multas y qué software elegir en España."
 date: 2026-12-19
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: verifactu 2028
 tags: [Verifactu, Facturación, España]
@@ -44,6 +45,8 @@ Este artículo está escrito para empresas con sede en España. Somos una firma 
 ## ¿Cuándo entra en vigor Verifactu?
 
 Con el texto vigente, antes del 6 de octubre de 2028, para sociedades y autónomos por igual. El [Real Decreto-ley 43/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701), publicado en el Boletín Oficial del Estado (BOE) el 25 de noviembre, hace coincidir el plazo de Verifactu con el último plazo de la factura electrónica obligatoria. La [nota de la Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html) del 10 de diciembre lo confirma.
+
+![Nota de la Agencia Tributaria que fija el 6 de octubre de 2028 como fecha límite de Verifactu](/blog-images/agencia-tributaria-ampliacion-verifactu.png "De la nota: Agencia Tributaria | La nota informativa de la Agencia Tributaria del 10 de diciembre de 2026. Resaltado nuestro.")
 
 El matiz está en la convalidación. Un real decreto-ley se aplica desde su publicación, pero el Congreso debe convalidarlo en los treinta días siguientes. Con las Cortes disueltas tras las elecciones del 29 de noviembre, vota la Diputación Permanente. Según [EFE en El Confidencial](https://www.elconfidencial.com/espana/2026-12-14/congreso-votara-decretos-pensiones-1tps_4484035/), lo hará el 22 de diciembre, junto con otros tres decretos.
 

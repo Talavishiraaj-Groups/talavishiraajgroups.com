@@ -62,8 +62,8 @@ function CapBlock({ c, onActive }: { c: Capability; onActive: () => void }) {
       ref={ref}
       id={c.slug}
       className="scroll-mt-28 border-t border-ink py-14 md:py-20"
-      initial={{ opacity: 0, y: 30 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ y: 30 }}
+      whileInView={{ y: 0 }}
       viewport={{ once: true, margin: '-80px' }}
       transition={{ duration: 0.9, ease }}
     >

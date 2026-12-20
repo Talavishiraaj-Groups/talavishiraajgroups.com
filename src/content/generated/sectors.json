@@ -3,7 +3,7 @@
   "slug": "supply-chain-logistics",
   "title": "Software, data and automation for supply chain and logistics",
   "problem": "Movements tracked in three systems that disagree, and a planner reconciling them by hand before anyone can act.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "We connect transport, warehouse and order systems so one shipment has one status. That usually means mapping each carrier's data once, giving every mapping an owner, and flagging exceptions early enough to reroute or warn the customer. Planners then spend the morning on the loads that need a decision.",
   "signals": [
    "Movements tracked in a TMS, a spreadsheet and somebody’s inbox, reconciled by hand each morning",
    "Exceptions found by a customer calling before the system flags them",
@@ -25,10 +25,6 @@
     "a": "Movements tracked in three systems that disagree, and a planner reconciling them by hand before anyone can act. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in supply chain and logistics before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -39,7 +35,7 @@
   "slug": "manufacturing",
   "title": "Automation, systems and data engineering for manufacturing",
   "problem": "Line and quality data that exists but never reaches the people deciding what to run next, or arrives a shift too late.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "The useful question on a factory floor is what to run next, and it has a short shelf life. We move machine, quality and maintenance data off the line and into the hands of schedulers and supervisors within the shift. Where a sensor or controller is missing, our engineers can specify and build that part too.",
   "signals": [
    "Line data that exists on the floor and never reaches the people scheduling the next run",
    "Quality issues traced back days later, by which point the batch has shipped",
@@ -60,10 +56,6 @@
     "a": "Line and quality data that exists but never reaches the people deciding what to run next, or arrives a shift too late. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in manufacturing before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -74,7 +66,7 @@
   "slug": "healthcare",
   "title": "Software, integration and data engineering for healthcare",
   "problem": "Clinical and administrative systems that were bought separately, where the integration work is the project and the interface is the easy part.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Most healthcare software projects are integration projects. We work on the exchange of data between records, scheduling, billing, laboratory and imaging systems, with access rules and audit trails designed in from the first week. Before rollout we agree who decides when an output looks wrong, because that gap stalls more launches than code does.",
   "signals": [
    "Clinical and administrative systems bought separately, with integration treated as an afterthought",
    "Reporting assembled by hand for people who need it daily",
@@ -95,10 +87,6 @@
     "a": "Clinical and administrative systems that were bought separately, where the integration work is the project and the interface is the easy part. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in healthcare before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -109,7 +97,7 @@
   "slug": "financial-services",
   "title": "Software, AI and decision systems for financial services",
   "problem": "Decisions made by a handful of experienced people, under review requirements that make an unexplainable model useless however accurate it is.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "In finance, a model has to survive a review as well as a test set. We build decision support that records its inputs, shows its reasons and leaves the final call with a named person. The same discipline applies to controls: what the policy says and what the system enforces should be one thing.",
   "signals": [
    "Assessment decisions concentrated in a few experienced people who cannot be cloned",
    "A model that performs well and cannot be explained to a reviewer",
@@ -129,10 +117,6 @@
     "a": "Decisions made by a handful of experienced people, under review requirements that make an unexplainable model useless however accurate it is. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in financial services before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -143,7 +127,7 @@
   "slug": "iot-connected-devices",
   "title": "Hardware, firmware and cloud for connected devices",
   "problem": "Firmware, gateway and cloud built by teams that are not talking to each other, with the integration failures visible months before anyone acts.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "A connected product fails at its seams, between the board, the firmware, the gateway and the cloud. We can take on one of those layers or all of them, and we test them together early, on real hardware and poor networks. Fleet updates, device identity and a trusted baseline are planned before the first unit ships.",
   "signals": [
    "Firmware, gateway and cloud built by teams on different schedules",
    "Integration failures visible months before anyone has time to act",
@@ -163,10 +147,6 @@
     "a": "Firmware, gateway and cloud built by teams that are not talking to each other, with the integration failures visible months before anyone acts. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in iot and connected devices before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -177,7 +157,7 @@
   "slug": "saas",
   "title": "Product engineering and operating systems for SaaS",
   "problem": "A product that works and an operation around it that does not, where onboarding, support and reporting are still held together by people.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Growth exposes whatever your team has been doing by memory. We build the parts around the product that let a SaaS company add customers without adding the same number of people: onboarding flows, support context, billing links and usage data that shows which accounts need attention this week.",
   "signals": [
    "A product that works and an operation around it held together by people",
    "Onboarding, support and reporting each depending on someone remembering",
@@ -195,10 +175,6 @@
     "a": "A product that works and an operation around it that does not, where onboarding, support and reporting are still held together by people. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in saas before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -209,7 +185,7 @@
   "slug": "agritech",
   "title": "Sensing, data and software for agritech",
   "problem": "Sensor and field data collected faithfully and used for very little, because nobody has defined the decision it should change.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Fields are hard on technology. Networks drop, sensors drift and no two seasons match. We start with one decision, such as when to irrigate or which block to harvest, then work back to the readings, models and offline behavior needed to support it. Anything that does not change that decision can wait.",
   "signals": [
    "Sensor and field data collected faithfully and acted on rarely",
    "Models built against a season that will not repeat exactly",
@@ -227,10 +203,6 @@
     "a": "Sensor and field data collected faithfully and used for very little, because nobody has defined the decision it should change. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in agritech before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -241,7 +213,7 @@
   "slug": "ecommerce",
   "title": "Platform, data and automation for ecommerce",
   "problem": "Catalogue, stock and fulfilment that each hold a different version of the truth, which customers discover before the business does.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "A shopper sees one store, while the business behind it may run on six systems. We build the links between storefront, stock, orders, warehouse and payments so that what the page promises is what ships. Once orders reconcile, marketing spend can be tied to margin instead of clicks.",
   "signals": [
    "Catalogue, stock and fulfilment each holding a different version of the truth",
    "Customers discovering the discrepancy before the business does",
@@ -262,10 +234,6 @@
     "a": "Catalogue, stock and fulfilment that each hold a different version of the truth, which customers discover before the business does. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in ecommerce before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -276,7 +244,7 @@
   "slug": "agetech-care",
   "title": "Devices, monitoring and software for agetech and care",
   "problem": "Monitoring that generates alerts nobody can triage, where the cost of a false alarm is measured in trust rather than money.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Care technology is judged at three in the morning by someone with other residents to look after. We design monitoring around who responds, how quickly, and what they need to see first. Thresholds are tuned with the people on shift, and devices are built for users who will never open a settings menu.",
   "signals": [
    "Monitoring that generates more alerts than anyone can triage",
    "False alarms costing trust rather than money",
@@ -297,10 +265,6 @@
     "a": "Monitoring that generates alerts nobody can triage, where the cost of a false alarm is measured in trust rather than money. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in agetech and care before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -311,7 +275,7 @@
   "slug": "research-development",
   "title": "Prototyping, validation and applied research",
   "problem": "An investment decision waiting on a technical answer that does not exist yet, with internal capacity already committed to the roadmap.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Some questions need an experiment before they need a budget. We run feasibility studies, build prototypes and test the assumption that the investment rests on, with pass and fail criteria written down first. You get an answer you can take to a board, including when the answer is to stop.",
   "signals": [
    "An investment decision waiting on a technical answer nobody has produced",
    "Internal capacity fully committed to the roadmap",
@@ -329,10 +293,6 @@
     "a": "An investment decision waiting on a technical answer that does not exist yet, with internal capacity already committed to the roadmap. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in research and development before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -343,7 +303,7 @@
   "slug": "biotechnology-life-sciences",
   "title": "Research software and production systems for life sciences",
   "problem": "Research code that works in a notebook, in the hands of the person who wrote it, and cannot yet be relied on by anyone else.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Good science often sits in a script that only its author can run. We turn that work into software others can rely on: versioned data, recorded parameters, automated checks and links to instruments and laboratory systems. Scientists keep their methods, and the next person can repeat the result.",
   "signals": [
    "Research code that runs in a notebook and nowhere else",
    "Analysis that cannot be reproduced by the next person",
@@ -361,10 +321,6 @@
     "a": "Research code that works in a notebook, in the hands of the person who wrote it, and cannot yet be relied on by anyone else. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in biotechnology and life sciences before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -375,7 +331,7 @@
   "slug": "electric-vehicles-charging",
   "title": "Telemetry, software and systems for EV and charging networks",
   "problem": "A network of hardware in the field, reporting unevenly, where uptime is the product and visibility arrives after the complaint.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "A charger that is offline earns nothing and costs a driver's goodwill. We build the telemetry, fault detection and back office links that tell an operator a unit is failing before a driver does. Session, billing and support records are matched, so a disputed charge can be settled from one screen.",
   "signals": [
    "Hardware in the field where uptime is the product",
    "Faults reported by users before telemetry surfaces them",
@@ -395,10 +351,6 @@
     "a": "A network of hardware in the field, reporting unevenly, where uptime is the product and visibility arrives after the complaint. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in electric vehicles and charging before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -409,7 +361,7 @@
   "slug": "water-utilities",
   "title": "Telemetry, detection and reporting for water and utilities",
   "problem": "Long lived assets with telemetry added later, where detection has to work against a baseline nobody has validated.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Pipes and pumps outlive every software system attached to them. We add detection and reporting to assets that were never designed for it, and begin by checking what normal looks like at each site. Regulatory evidence is then collected as the work happens instead of rebuilt at the end of the period.",
   "signals": [
    "Long lived assets with telemetry retrofitted later",
    "Detection running against a baseline nobody has validated",
@@ -429,10 +381,6 @@
     "a": "Long lived assets with telemetry added later, where detection has to work against a baseline nobody has validated. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in water and utilities before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -443,7 +391,7 @@
   "slug": "chemical-process-industries",
   "title": "Process data, compliance and systems for chemical industries",
   "problem": "Process data, compliance evidence and maintenance history held in separate places, assembled by hand whenever anyone asks a question.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "When yield moves, the reason is usually recorded somewhere: in the historian, a lab result, a work order or a changed procedure. We bring those records together by batch and time so an engineer can trace a cause in hours. Change control and compliance evidence come from the same trail.",
   "signals": [
    "Process data, compliance evidence and maintenance history in separate systems",
    "A simple question taking a week to answer",
@@ -463,10 +411,6 @@
     "a": "Process data, compliance evidence and maintenance history held in separate places, assembled by hand whenever anyone asks a question. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in chemical and process industries before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -477,7 +421,7 @@
   "slug": "insurance",
   "title": "Software, AI and decision systems for insurance",
   "problem": "Assessment decisions concentrated in a few experienced people, where consistency matters as much as speed and every call has to be explainable.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Two similar claims should get two similar answers, whoever picks them up. We build tools that gather the file, apply the agreed rules and set out the reasoning for an underwriter or handler to accept or overrule. Each decision is stored with its evidence, ready for a customer complaint or an audit.",
   "signals": [
    "Assessment decisions concentrated in a few experienced people, with no way to delegate the judgement",
    "A model that performs well and cannot be explained to a reviewer who asks why",
@@ -498,10 +442,6 @@
     "a": "Assessment decisions concentrated in a few experienced people, where consistency matters as much as speed and every call has to be explainable. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in insurance before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -512,7 +452,7 @@
   "slug": "real-estate-proptech",
   "title": "Platform, data and integration for real estate",
   "problem": "Portfolio, tenancy and building systems bought at different times, where a simple question takes a week because nothing reconciles.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "Ask which leases expire next year in buildings with rising energy costs, and you find out how joined up a portfolio is. We connect property, tenancy, finance and building data around a shared record of each asset. Owners, managers and site teams then work from the same numbers.",
   "signals": [
    "Portfolio, tenancy and building systems bought at different times and never reconciled",
    "A simple portfolio question taking a week because three teams have to be asked",
@@ -530,10 +470,6 @@
     "a": "Portfolio, tenancy and building systems bought at different times, where a simple question takes a week because nothing reconciles. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in real estate and proptech before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -544,7 +480,7 @@
   "slug": "education-edtech",
   "title": "Platform, data and reporting for education",
   "problem": "Learner data spread across enrolment, delivery and assessment tools, so nobody can see a cohort end to end while there is still time to act.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "The time to help a learner is during the term. We join enrolment, attendance, coursework and assessment data so that tutors can see who is slipping while they can still do something about it. Funder and regulator returns are produced from the same records, with privacy rules for young people respected.",
   "signals": [
    "Learner data split across enrolment, delivery and assessment tools",
    "Cohort problems visible only after the term, when nothing can be done about them",
@@ -562,10 +498,6 @@
     "a": "Learner data spread across enrolment, delivery and assessment tools, so nobody can see a cohort end to end while there is still time to act. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in education and edtech before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -576,7 +508,7 @@
   "slug": "construction-infrastructure",
   "title": "Software, data and field systems for construction",
   "problem": "Site reality and the plan diverging quietly, reported upward in documents written after the fact rather than from what the systems hold.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "A project can be late for weeks before the report says so. We link schedules, cost, site records, equipment and subcontractor data so that progress is read from the work itself. Field tools are built for gloves, sunlight and no signal, because a form nobody fills in helps nobody.",
   "signals": [
    "Site reality and the plan diverging quietly between reporting cycles",
    "Progress reported in documents written after the fact rather than from the systems",
@@ -594,10 +526,6 @@
     "a": "Site reality and the plan diverging quietly, reported upward in documents written after the fact rather than from what the systems hold. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
    },
    {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
-   },
-   {
     "q": "Have you worked in construction and infrastructure before?",
     "a": "Yes. Our published case studies are anonymized at our clients' request, so the engagements in this sector are not listed by name, and we will not imply otherwise. What we can do on a call is talk through the specific problem shape, what the work involved and what it took to make it hold up in production."
    }
@@ -608,7 +536,7 @@
   "slug": "telecommunications",
   "title": "Network, customer and operational systems for telecom",
   "problem": "Network and customer systems at different speeds, where the operational picture is assembled nightly and the questions are asked hourly.",
-  "intro": "That problem is rarely solved by one more tool. It is solved by making the systems you already run agree with each other, deciding which numbers can be trusted, and putting the answer where someone acts on it. We do that work end to end, across software, data, AI and the hardware side where it reaches that far.",
+  "intro": "A network changes by the second, and the systems that bill for it often catch up overnight. We build the event pipelines and shared identifiers that let operations, field and customer teams see the same fault at the same time. Alarms are grouped by probable cause, so engineers start with the source.",
   "signals": [
    "Network and customer systems running at different speeds",
    "An operational picture assembled nightly for questions asked hourly",
@@ -624,10 +552,6 @@
    {
     "q": "What does telecommunications technology work involve?",
     "a": "Network and customer systems at different speeds, where the operational picture is assembled nightly and the questions are asked hourly. The work is usually less about building something new and more about making what already exists agree with itself: integrating the systems holding the data, establishing which numbers can be trusted, and putting the result where a decision gets made. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
-   },
-   {
-    "q": "How do you know whether this is worth building?",
-    "a": "We look at volume, repeatability and what an error costs before proposing anything, and we say so when the work does not justify itself. Published data puts projects that defined the requirement before committing within about 10 to 15 percent of budget, against 30 to 60 percent over for projects that skipped it. The assessment is deliberately structured so that it can end in a no."
    },
    {
     "q": "Have you worked in telecommunications before?",

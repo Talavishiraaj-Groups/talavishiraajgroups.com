@@ -18,6 +18,21 @@ export const toolGuides: Record<string, { title: string; text: string }[]> = {
     },
   ],
 
+  '/tools/hourly-to-salary-calculator': [
+    {
+      title: 'Start from paid hours, not calendar hours',
+      text: 'The usual shortcut is 2,080 hours: 40 hours a week for 52 weeks. It only holds when every week is paid in full. If breaks are unpaid, enter the hours you are paid for. If some weeks are unpaid, as in many hourly, seasonal and contract jobs, enter them too, because each one removes a full week from the year.\n\nFor a job with changing shifts, add up the paid hours from the last eight to twelve weeks and use the average.',
+    },
+    {
+      title: 'Comparing a salaried offer with an hourly one',
+      text: 'Turn the salary into an hourly rate using the hours you expect to work, not the hours in the contract. A $75,000 salary is $36.06 an hour at 40 hours a week and $28.85 at 50. An hourly job with paid overtime can come out ahead of a salary that looks larger.\n\nThen compare what sits outside the pay: paid holidays, health cover, retirement contributions and how steady the hours are. This calculator leaves those out, so write them down next to the result.',
+    },
+    {
+      title: 'Overtime rules depend on where you work',
+      text: 'The calculator applies the multiplier you enter to the overtime hours you enter. In the US, the Fair Labor Standards Act sets at least time and a half after 40 hours in a week for covered workers who are not exempt, and some states add daily limits. Other countries set their own rules or leave it to the contract.\n\nOvertime is rarely the same every week. Work out the year once without it and once with it, and plan on the lower figure.',
+    },
+  ],
+
   '/tools/contractor-vs-employee-cost-calculator': [
     {
       title: 'Counting what an employee really costs',

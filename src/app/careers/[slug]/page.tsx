@@ -202,7 +202,6 @@ export default async function RolePage({ params }: { params: Promise<{ slug: str
             <li key={r.slug}>
               <Link href={`/careers/${r.slug}`} className="group block h-full rounded-2xl border border-line p-5 transition-colors hover:border-ink/40">
                 <span className="font-medium tracking-tight group-hover:text-signal">{r.title}</span>
-                <span className="mt-2 block text-sm leading-relaxed text-muted">{r.summary}</span>
               </Link>
             </li>
           ))}

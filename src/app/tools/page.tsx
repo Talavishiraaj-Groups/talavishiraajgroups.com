@@ -13,6 +13,7 @@ export const metadata: Metadata = withLegacySeo('/tools', {
 
 /** The free tools, newest first. Business calculators live under /tools; project cost calculators under /resources. */
 const tools = [
+  { href: '/tools/hourly-to-salary-calculator', name: 'Hourly to salary calculator', d: 'Hourly rate to yearly, monthly and two-week pay with overtime, or a salary back to an hourly rate.', kind: 'Business' },
   { href: '/tools/contractor-vs-employee-cost-calculator', name: 'Contractor vs employee cost calculator', d: 'What a hire costs all in against a contractor rate, and the rate at which they cost the same.', kind: 'Business' },
   { href: '/tools/saas-metrics-calculator', name: 'SaaS metrics calculator', d: 'Lifetime value, LTV to CAC and the months it takes to earn back what a customer cost to win.', kind: 'Business' },
   { href: '/tools/break-even-calculator', name: 'Break-even calculator', d: 'Units and sales you need each month to cover costs, and to hit a profit target.', kind: 'Business' },

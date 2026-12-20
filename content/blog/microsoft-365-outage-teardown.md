@@ -2,6 +2,7 @@
 title: "Microsoft 365 outage: what failed and what a credit covers"
 description: "A teardown of the 12 November Microsoft 365 outage from Microsoft's own report, what the SLA credit is worth (claims close 31 December) and what to change."
 date: 2026-12-06
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: microsoft 365 outage
 tags: [Outage, Resilience, Vendor risk]
@@ -162,8 +163,8 @@ Plan a fallback for mail itself. Companies running Exchange on their own servers
 
 We covered the vendor side in our post on [third party data breaches](/blog/bazaarvoice-third-party-data-breach), and the cost of switching providers in [what vendor lock-in is](/insights/what-is-vendor-lock-in).
 
-## How we would approach this
+## Price one hour of your own downtime
 
-We would start by mapping which of your systems depend on one provider's mail, identity or messaging, including the integrations nobody remembers until they break. Then we would measure what an hour of outage costs you, with your own wage and revenue figures, so the decision rests on a number.
+List every system that relies on one provider for mail, sign in or messaging, including the alerts and integrations people forget. Then put your wage and revenue figures against a single hour without them.
 
-Research comes before engineering, so we establish how your systems really fail before deciding what to build. One team covers the software, the infrastructure and the business side, so the fix can be a configuration change, a small build or a better runbook, and we say so when nothing needs building. If your own product needs failover that holds under load, that is the [technology and engineering](/services/technology-and-engineering) work we would scope next.
+A small number means a printed contact list and a status page habit are enough. A large one justifies a second route for the two or three functions you cannot lose, tested twice a year. Products that have to stay up under load need failover designed in, which is a job for [technology and engineering](/services/technology-and-engineering) rather than a setting in an admin panel.

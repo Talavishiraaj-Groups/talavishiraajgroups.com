@@ -5,7 +5,7 @@ export const sectorLinks: Record<string, { services: string[]; posts?: string[] 
   manufacturing: { services: ['crm-and-erp-implementation', 'iot-and-embedded-development', 'machine-learning-and-forecasting', 'computer-vision', 'hardware-product-development'], posts: ['predictive-maintenance-cost-savings'] },
   healthcare: { services: ['web-application-development', 'mobile-app-development', 'api-and-systems-integration', 'application-security', 'system-rollout-and-migration', 'operations-dashboards'], posts: ['healthcare-software-development-cost'] },
   'financial-services': { services: ['application-security', 'legacy-system-modernization', 'document-processing-automation', 'ai-agent-development', 'governance-and-risk-frameworks'] },
-  'iot-connected-devices': { services: ['data-engineering', 'application-security', 'hardware-product-development', 'iot-and-embedded-development', 'machine-learning-and-forecasting'], posts: ['pcb-design-cost', 'hardware-prototype-cost'] },
+  'iot-connected-devices': { services: ['data-engineering', 'application-security', 'hardware-product-development', 'iot-and-embedded-development', 'machine-learning-and-forecasting'], posts: ['cyber-resilience-act-requirements', 'pcb-design-cost', 'hardware-prototype-cost'] },
   saas: { services: ['web-application-development', 'data-engineering', 'seo-and-aeo', 'crm-and-revenue-operations', 'operations-dashboards'] },
   agritech: { services: ['mobile-app-development', 'computer-vision', 'machine-learning-and-forecasting', 'iot-and-embedded-development'] },
   ecommerce: { services: ['website-development', 'api-and-systems-integration', 'crm-and-erp-implementation', 'ai-chatbot-development', 'seo-and-aeo'] },
@@ -18,6 +18,6 @@ export const sectorLinks: Record<string, { services: string[]; posts?: string[] 
   insurance: { services: ['web-application-development', 'legacy-system-modernization', 'document-processing-automation', 'ai-agent-development', 'governance-and-risk-frameworks'], posts: ['insurance-software-development-cost'] },
   'real-estate-proptech': { services: ['web-application-development', 'mobile-app-development', 'crm-and-erp-implementation', 'operations-dashboards', 'document-processing-automation'] },
   'education-edtech': { services: ['web-application-development', 'mobile-app-development', 'application-security', 'ai-chatbot-development', 'seo-and-aeo'] },
-  'construction-infrastructure': { services: ['mobile-app-development', 'crm-and-erp-implementation', 'iot-and-embedded-development', 'operations-dashboards'] },
+  'construction-infrastructure': { services: ['mobile-app-development', 'crm-and-erp-implementation', 'iot-and-embedded-development', 'operations-dashboards'], posts: ['construction-software-development-cost'] },
   telecommunications: { services: ['api-and-systems-integration', 'legacy-system-modernization', 'ai-agent-development', 'system-rollout-and-migration'] },
 };

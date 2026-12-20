@@ -2,6 +2,7 @@
 title: "Insurance software development cost in 2026: $40K to $500K+"
 description: "Insurance software development cost runs $40,000 to $500,000+ by system type. Costs for claims, policy admin and portals, a worked example and vendor questions."
 date: 2026-12-07
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: insurance software development cost
 tags: [Cost, Insurance, Software]
@@ -111,7 +112,7 @@ In the EU, the [Digital Operational Resilience Act](https://www.eiopa.europa.eu/
 
 ## Questions to ask a vendor before you sign
 
-Ask for an itemized quote, then ask these. The answers tell you more than the total does.
+Send these with the brief, so every bidder answers in writing:
 
 ```steps
 ["Which system is this priced as, how many hours does it assume, at what rate and from which country?", "Which core platforms does it connect to, read only or read and write, and who pays for the core vendor's sandbox and licences?", "How many product lines and states are in scope, and what does each extra one cost?", "What evidence will you give us for our third-party due diligence: security policies, access controls, background checks and an incident process?", "If there is a cybersecurity event on your side, how fast will you tell us, given our 72 hour notice duty?", "What will hosting, monitoring, integration fees and support cost each year after launch?", "Who owns the code, cloud accounts and data when the work ends?"]
@@ -119,10 +120,8 @@ Ask for an itemized quote, then ask these. The answers tell you more than the to
 
 Red flags: one fixed price with no hours behind it, a quote that does not name your core system, and "compliant" offered as a checkbox with no evidence behind it. Before you collect quotes, run your scope through our [software development cost calculator](/resources/software-development-cost-calculator) so you know what a fair number looks like.
 
-## How we would approach this
+## Name the system you are really buying
 
-We would start with research: which process the software changes, which product lines and states it covers, and which core systems it has to read from and write to. That settles whether you need a build at all, and if so which of the six systems in the table you are really buying. Where a packaged core already does the job, we say so; we are vendor neutral and have no reseller deals.
+Go back to the six systems in the first table and circle one. Circling three means three budgets, because each system brings its own rules, integrations and reviews. Write down the product lines and states for version one, and leave the rest for a later release.
 
-Where a build makes sense, our [technology and engineering service](/services/technology-and-engineering) covers the software, data, integration and security work, with documentation and handover so your team can run it without us. If you want an independent read first, [Prism](/products) answers build, buy, partner or not yet in two weeks.
-
-For more on the sector, see our [insurance page](/sectors/insurance), and for software budgets in general, [what it costs](/what-it-costs).
+Then check whether a packaged core already handles it. Buying the core and building only the portal or the rules your underwriters argue about is often the better split. That second part is work for our [technology and engineering service](/services/technology-and-engineering). Our [insurance page](/sectors/insurance) covers the regulatory side, and [what it costs](/what-it-costs) gives ranges outside insurance.

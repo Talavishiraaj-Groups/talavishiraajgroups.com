@@ -122,7 +122,6 @@ This is a starting list for planning, not legal advice. Confirm which obligation
                       <Link href={`/services/${c.slug}`} className="font-medium tracking-tight after:absolute after:inset-0 group-hover:text-signal">{c.name}</Link>
                       <ArrowUpRight className="h-4 w-4 text-ink/30 group-hover:text-signal" />
                     </div>
-                    <p className="mt-2 text-sm leading-relaxed text-muted">{c.summary}</p>
                     {named.some((n) => n.area === c.slug) && (
                       <ul className="relative z-10 mt-5 flex flex-wrap gap-2">
                         {named.filter((n) => n.area === c.slug).map((n) => (

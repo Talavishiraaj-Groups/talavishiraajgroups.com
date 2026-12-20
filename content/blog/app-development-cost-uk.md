@@ -2,6 +2,7 @@
 title: "App development cost in the UK: 2026 prices from day rates"
 description: "App development cost in the UK for 2026: £12,000 to £250,000+ by scope, UK developer day rates of £400 to £450, a worked example, VAT and R&D relief rules."
 date: 2026-12-11
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: app development cost uk
 tags: [Cost, Mobile apps, UK]
@@ -105,6 +106,8 @@ The offshore column needs one warning that most UK cost guides leave out, and it
 
 Yes, if any of the work would count as research and development. For accounting periods beginning on or after 1 April 2024, contractor payments for R&D done outside the UK are excluded from both the merged R&D expenditure credit (RDEC) scheme and enhanced R&D intensive support, according to HM Revenue and Customs (HMRC) in its manual at [CIRD150500](https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual/cird150500).
 
+![HMRC manual paragraph excluding overseas contractor payments from research and development tax relief](/blog-images/hmrc-overseas-rd-contractors.png "From the manual: HMRC | HMRC manual CIRD150500, general rule. EPW means externally provided worker. Highlight ours. Contains public sector information licensed under the Open Government Licence v3.0.")
+
 There is an exception for work that has to happen abroad, for example because of a regulator's requirement. HMRC says conditions that relate to the cost of the R&D or to the availability of workers are disregarded, so "it was cheaper abroad" does not qualify.
 
 Most app builds will not be R&D at all. HMRC's test is that the project seeks an advance in science or technology by resolving an uncertainty a competent professional could not readily solve. Where an app does qualify, the [merged RDEC scheme](https://www.gov.uk/guidance/research-and-development-rd-tax-relief-the-merged-scheme-and-enhanced-rd-intensive-support) pays a 20% credit, which is taxable. This is not tax advice; ask your accountant before you pick a supplier on the strength of it.
@@ -128,8 +131,8 @@ Ask for days by role before you compare totals. These questions show whether a q
 
 For a rough number on your own scope, our [software development cost calculator](/resources/software-development-cost-calculator) works from the same inputs, and [what it costs](/what-it-costs) sets out how we price work.
 
-## How we would approach this
+## Before you ask for a UK quote
 
-We would start with research, not code: write down the one job the app has to do and the systems it must talk to, then count the days. If a web app or an off the shelf tool would do the job, we would say so before quoting a build. One team covers the app, the backend and the integrations, so the link to your existing systems has a single owner.
+Write one page: the job the app has to do, who uses it, and every system it must talk to. Count the days against the table above. Then ask whether a web app would do the same job, since it removes the app stores from the plan.
 
-The source code, store accounts and documentation come to you at handover, so you can run the app without us. Our [technology and engineering work](/services/technology-and-engineering) includes [mobile app development](/services/mobile-app-development) for iOS and Android.
+Two items belong in any contract you sign. The developer accounts should be in your company's name from day one, and the source code should sit in a repository you control. Our [technology and engineering](/services/technology-and-engineering) team works that way on the app, the backend and the integrations, including [mobile app projects](/services/mobile-app-development).

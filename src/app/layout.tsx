@@ -85,7 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     'Healthcare software',
                     'Build vs buy decisions',
                   ],
-                  founder: { '@type': 'Person', name: 'Dhiraj T H', url: 'https://www.talavishiraajgroups.com/about' },
+                  founder: { '@type': 'Person', '@id': 'https://www.talavishiraajgroups.com/authors/dhiraj-t-h#person', name: 'Dhiraj T H', url: 'https://www.talavishiraajgroups.com/authors/dhiraj-t-h' },
                   sameAs: ['https://www.linkedin.com/company/talavishiraaj-groups/'],
                   contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: 'info@talavishiraajgroups.com', url: 'https://www.talavishiraajgroups.com/contact' },
                 },

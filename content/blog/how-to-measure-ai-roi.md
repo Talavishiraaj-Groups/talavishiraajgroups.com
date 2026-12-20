@@ -2,7 +2,7 @@
 title: "How to measure AI ROI before and after you build"
 description: "How to measure AI ROI with one business number, a baseline and the full cost, plus a worked example showing why time saved is not money saved."
 date: 2026-11-20
-updated: 2026-12-06
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: how to measure ai roi
 tags: [Cost, AI strategy, ROI]
@@ -98,6 +98,8 @@ That is 30 hours a week, or about 1,500 hours over 50 working weeks, worth $60,0
 | Year 1, half the saved hours drift away | $30,000 | $56,000 | -46% |
 | Year 2, all saved hours used, build already paid | $60,000 | $18,000 | 233% |
 
+![Our ROI calculator with the support team example, showing payback in 10.9 months](/blog-images/measure-ai-roi-support-example.png "Worked example in our calculator | The same example in our ROI and payback calculator. It measures return against the $38,000 spent up front, so year one reads 11% here and 7% in the table, which counts every first year cost.")
+
 Two lessons come out of this. Most AI projects look weak in year one, because the build cost lands up front, so judge them over a sensible period. And the same tool swings from a loss to a gain depending on what happens to the time it frees up.
 
 ## Why is time saved not the same as money saved?
@@ -122,8 +124,8 @@ Published surveys show how wide the spread is. Among technology companies, [EY f
 
 Our rule of thumb: set a payback period your finance team would accept for any other investment, often 12 to 24 months, and a kill threshold before launch. If the pilot has not moved the business number by the first review, stop or change course. [Gartner found](https://www.gartner.com/en/articles/genai-project-failure) that at least 50% of generative AI projects were abandoned after proof of concept by the end of 2025. Dropping a weak pilot early is cheaper than funding it for another year.
 
-## How we would approach this
+## Record the baseline this week
 
-We would start with the baseline, not the model: the one business number the project should move, measured as it is today. Then we would check whether AI is the right tool for that number at all, and say so when a simpler fix would pay back faster. Before a larger build, [Prism](/products) gives a fixed scope, two week independent read on whether to build, buy, partner or not yet. Whatever gets built is documented and handed over, so your team can run and measure it without us.
+Pick the one business number your AI project should move and start logging it now, before any model exists. Four weeks of baseline is worth more than any forecast, and nobody can rebuild it later.
 
-Before scaling a pilot, our [AI production readiness checklist](/resources/ai-production-readiness-checklist) covers the operational questions that sink returns later. If you want a second pair of eyes on the numbers, our [AI and automation team](/services/artificial-intelligence-and-automation) can review a business case before you commit. The next step costs nothing: pick the one number your AI project should move, and start recording its baseline this week.
+While you collect it, test the cheap fix. A clearer form or a removed approval step sometimes moves the number on its own, and then you have saved a project. Before a pilot scales, go through the [AI production readiness checklist](/resources/ai-production-readiness-checklist), since running costs are where returns sink. Our [AI and automation team](/services/artificial-intelligence-and-automation) can check a business case before you commit to it, and [Prism](/products) covers the earlier question of whether to build.

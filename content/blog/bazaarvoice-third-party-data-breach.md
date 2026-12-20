@@ -2,6 +2,7 @@
 title: "Third party data breach: what Bazaarvoice teaches retailers"
 description: "A third party data breach at Bazaarvoice exposed shoppers' names, emails and order values at retailers never hacked. Who must notify, and what to do first."
 date: 2026-12-03
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: third party data breach
 tags: [Security, Vendor risk, Ecommerce]
@@ -114,4 +115,4 @@ If you build your own integrations, the same logic applies inside your code: pas
 
 Treat every marketing and review tool as a copy of your customer database. A one-page inventory (vendor, data fields sent, retention, contract notice period, who owns the relationship) is the cheapest control there is.
 
-If you want a second pair of eyes on which tools see your order data, our [ecommerce sector page](/sectors/ecommerce) sets out how we work with retailers. Our [technology and engineering team](/services/technology-and-engineering) reviews integrations and data flows. A good first step this week: list every vendor that received customer emails in the last 90 days, and ask each one the five questions above.
+To see how we work with retailers on this, read our [ecommerce sector page](/sectors/ecommerce) sets out how we work with retailers. Our [technology and engineering team](/services/technology-and-engineering) reviews integrations and data flows. A good first step this week: list every vendor that received customer emails in the last 90 days, and ask each one the five questions above.

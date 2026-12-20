@@ -19,14 +19,19 @@ const nextConfig = {
       // Carried over from the previous vercel.json
       { source: '/technology', destination: '/services#technology-and-engineering', permanent: true },
       { source: '/systems', destination: '/products', permanent: true },
+      { source: '/cookie-notice', destination: '/cookies', permanent: true },
     ];
   },
   async headers() {
     // Share images and the feed are files, not pages: keep them out of Google's page index
     // so Search Console stops listing them as "Crawled - currently not indexed".
     const noindex = [{ key: 'X-Robots-Tag', value: 'noindex' }];
+    // A baseline security policy. It leaves scripts and frames open, so booking, analytics and ads keep working.
+    const csp = [{ key: 'Content-Security-Policy', value: "base-uri 'self'; object-src 'none'; frame-ancestors 'self'" }];
     return [
-      { source: '/:path*/opengraph-image', headers: noindex },
+      { source: '/:path*', headers: csp },
+      // Blog share images stay indexable: the posts name them as their article image, which Google asks to be able to index.
+      { source: '/:section((?!blog|de|es)[^/]+)/:rest*/opengraph-image', headers: noindex },
       { source: '/:path*/twitter-image', headers: noindex },
       { source: '/opengraph-image', headers: noindex },
       { source: '/blog/rss.xml', headers: noindex },

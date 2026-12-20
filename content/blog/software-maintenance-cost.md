@@ -2,6 +2,7 @@
 title: "Software maintenance cost: what to budget each year"
 description: "Software maintenance cost per year, split into the fixed floor you pay even if nothing changes and the change budget, with a worked $300,000 example."
 date: 2026-12-16
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: software maintenance cost
 tags: [Cost, Software, Modernization]
@@ -99,6 +100,8 @@ For most systems under about $1 million, a retainer is the cheaper choice. One d
 
 The rate differs by market. A UK or UAE team should run the same split with local salaries; our [contractor vs employee cost calculator](/tools/contractor-vs-employee-cost-calculator) does the arithmetic. For a first build estimate, use the [software development cost calculator](/resources/software-development-cost-calculator), then add the yearly floor before you approve the project.
 
+![Our contractor vs employee calculator comparing a developer on $135,980 with a contractor billing 52 hours a month at an example rate of $120](/blog-images/maintenance-contractor-vs-employee-example.png "Worked example in our calculator | The 624 hours from the worked budget, spread over a year. The $120 contractor rate is an example, and the employee figure adds $6,000 of overhead to the loaded salary.")
+
 ## Questions to ask a maintenance vendor
 
 A good vendor answers these without hesitation:
@@ -109,8 +112,8 @@ A good vendor answers these without hesitation:
 
 The third question is the one most owners never ask. If the vendor cannot name your framework's end of support date, they are not planning for it, and you will pay for the upgrade as an emergency.
 
-## How we would approach this
+## Split next year's budget in two
 
-We would start by listing what the system runs on and the support end date of each part, because that sets the fixed floor before anyone debates features. Then we would split the budget into the floor and a capped change budget, so a finance lead can see which part is optional. We are vendor neutral, so the advice on retainer, hire or a rebuild does not depend on what we sell. Documentation and handover are part of the work, so another team could take the system over.
+List what your system runs on and the date each part loses support. Those dates give you the fixed floor, and no one gets to negotiate them. Everything else goes into a second, capped line for changes, which a finance lead can trim without creating a security problem.
 
-Our [technology and engineering service](/services/technology-and-engineering) covers ongoing support for custom systems, and [legacy system modernization](/services/legacy-system-modernization) covers the cases where maintaining old code costs more than replacing it. For build budgets in general, see [what it costs](/what-it-costs).
+Review the floor every January. For custom systems that just need steady care, our [technology and engineering service](/services/technology-and-engineering) covers ongoing support. If the floor keeps rising while the system does the same job, price a replacement next to it; [legacy system modernization](/services/legacy-system-modernization) explains the staged options. Build ranges are in [what it costs](/what-it-costs).

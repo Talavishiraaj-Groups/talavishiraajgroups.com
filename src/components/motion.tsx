@@ -25,8 +25,9 @@ export function Reveal({
     <M
       data-reveal
       className={className}
-      initial={reduced ? false : { opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
+      // Never start at opacity 0: the text must be readable before scripts run, for visitors and for crawlers.
+      initial={reduced ? false : { y }}
+      whileInView={{ y: 0 }}
       viewport={{ once: true, margin: '-60px' }}
       transition={{ duration: 0.9, delay, ease }}
     >
@@ -52,8 +53,8 @@ export function Stagger({ children, className, gap = 0.08 }: { children: ReactNo
 }
 
 export const item = {
-  hidden: { opacity: 0, y: 24 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease } },
+  hidden: { y: 24 },
+  show: { y: 0, transition: { duration: 0.8, ease } },
 };
 
 export function StaggerItem({ children, className }: { children: ReactNode; className?: string }) {

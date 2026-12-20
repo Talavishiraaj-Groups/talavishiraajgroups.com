@@ -2,6 +2,7 @@
 title: "CRM development cost: a 3-year build vs buy model"
 description: "CRM development cost modeled over three years against HubSpot, Dynamics 365 and Salesforce list prices, and the seat count where a custom build pays off."
 date: 2026-12-13
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: crm development cost
 tags: [Cost, CRM, Build vs buy]
@@ -154,8 +155,8 @@ Whichever way you lean, these questions expose the numbers that change the model
 
 If the build estimate arrives as a single figure with no hours behind it, treat it the way you would treat a CRM price page with no per user number. Our [software development cost calculator](/resources/software-development-cost-calculator) gives a rough second opinion on any quote, and our [ERP integration cost model](/blog/erp-integration-cost) covers the cost of connecting the CRM to your finance system, which neither option includes.
 
-## How we would approach this
+## Map how your team sells, then price it
 
-We would start by writing down how your team actually sells today, because that decides whether a bought CRM fits or fights you. Then we would run this model with your real user count, renewal prices and process, and we would tell you plainly if the answer is to buy HubSpot or Dynamics and configure it well. We are vendor neutral, with no reseller relationships, so the recommendation does not depend on what we sell.
+Sit with two salespeople and write down what they actually do between first call and signed deal. A process that looks like everyone else's belongs in HubSpot or Dynamics, configured well. A process that wins you deals because it is different is the part worth building.
 
-If you are not sure whether to build anything at all, [Prism](/products) is a fixed scope, two week independent read on build, buy, partner or not yet. If a build is right, our [business and operating systems](/services/business-and-operating-systems) team, which also handles [CRM and ERP implementation](/services/crm-and-erp-implementation), builds it with documentation and training included, so you can run it without us.
+Rerun the model above with your real user count and your renewal price, since renewals are where bought CRMs get expensive. Either route ends in the same work: clean data, agreed stages and training. Our [business and operating systems](/services/business-and-operating-systems) team does this as part of [CRM and ERP implementation](/services/crm-and-erp-implementation), and [Prism](/products) is there if buy or build is still an argument inside the company.

@@ -2,6 +2,7 @@
 title: "Freelance developer vs agency: real costs and when each wins"
 description: "Freelance developer vs agency for business software: 2026 hourly rates, a 1,000 hour cost example, who owns the code, and how to pick the right one."
 date: 2026-12-04
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: freelance developer vs agency
 tags: [Decision, Cost, Software]
@@ -117,11 +118,13 @@ With an agency, check one step further. The agency's employees' work belongs to 
 
 In the UK the bigger issue is tax status. HMRC's [off-payroll working rules (IR35)](https://www.gov.uk/guidance/understanding-off-payroll-working-ir35) apply when a contractor works through their own limited company but would have been an employee if hired directly.
 
+![HMRC guidance on when the off-payroll working rules apply to contractors](/blog-images/hmrc-off-payroll-rules.png "From the guidance: HMRC | When IR35 applies, and who decides, in HMRC's own words. PSC means personal service company. Highlight ours. Contains public sector information licensed under the Open Government Licence v3.0.")
+
 If your business is medium or large, you must decide the contractor's employment status for tax and give them a status determination statement with your reasons. If you are a small business outside the public sector, that decision falls to the contractor's own company instead. HMRC says the rules are unlikely to apply when the worker is employed by an umbrella company. Many UK firms prefer an agency or a fixed scope project for exactly this reason, because it takes the question off their desk.
 
 ## Questions to ask before you sign
 
-Whichever you choose, these answers tell you more than a portfolio:
+Put these to both, and compare what comes back with their portfolios:
 
 1. Who exactly will write the code, and what happens if that person leaves?
 2. Will we have access to the code repository and hosting accounts from the first week?
@@ -132,8 +135,8 @@ Whichever you choose, these answers tell you more than a portfolio:
 
 If the answers are vague, that tells you something too. Our guide to [choosing a product development firm](/blog/how-to-choose-a-product-development-firm) covers the same checks in more depth.
 
-## How we would approach this
+## A rule for choosing
 
-We would start by working out whether the software should be built at all, since research comes before engineering and an existing product sometimes does the job. If a build makes sense, one team covers the software, data and integration work, and we only recommend what we can deliver ourselves; when a freelancer is the better fit for a small task, we say so.
+Hire a freelancer when one person can hold the whole job in their head, the scope fits in a few weeks, and someone on your side can read the code. Go to an agency when the work needs several skills at once, or when the system has to keep running if one person leaves.
 
-Documentation, training and handover are part of every project, so you could hand the system to a freelancer or your own hire afterwards. If you are not yet sure what to build, [Prism](/products) gives a fixed two week read on whether to build, buy or wait. When you are ready for a build, our [technology and engineering service](/services/technology-and-engineering) is where to start. For a wider comparison of routes, see [in-house vs agency](/in-house-vs-agency).
+Whichever you pick, own the repository, the hosting account and the documentation from the first day. That makes switching possible later, in either direction. For larger builds, see what our [technology and engineering service](/services/technology-and-engineering) takes on, or weigh up hiring your own team in [in-house vs agency](/in-house-vs-agency). Not sure the software should exist at all? [Prism](/products) answers that first.

@@ -72,8 +72,16 @@ for (const file of files) {
   const local = de || es;
   const all = raw.replace(/^---[\s\S]*?---/, '') + '\n' + [data.title, data.description, data.answer, ...(data.faq || []).flatMap((f) => [f.q, f.a])].join('\n');
   const lower = all.toLowerCase();
-  const words = content.replace(/```[\s\S]*?```/g, '').split(/\s+/).filter(Boolean).length;
+  const words = content.replace(/```[\s\S]*?```/g, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').split(/\s+/).filter(Boolean).length;
 
+  // Endings must be written for the post: the same closing section on every post was one reason AdSense called the site low value.
+  if (/^## how we would approach/im.test(content)) errors.push('closing heading "How we would approach this" is retired; write one that only fits this post (guide, buyer rule 7)');
+  for (const s of ['no reseller deals', 'second pair of eyes', 'run it without us', 'the answers tell you more than the total'])
+    if (lower.includes(s)) errors.push(`stock line "${s}"; say something specific to this post instead`);
+  for (const [, alt, src] of content.matchAll(/!\[([^\]]*)\]\(([^)\s]+)/g)) {
+    if (alt.trim().split(/\s+/).length < 4) errors.push(`image ${src} needs alt text that says what it shows`);
+    if (!src.startsWith('/blog-images/') || !fs.existsSync(path.join('public', src))) errors.push(`image ${src} must be a file in public/blog-images`);
+  }
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 70) errors.push('file name must be a short lowercase-hyphen slug (max 70 chars)');
   const key = (de ? 'de:' : es ? 'es:' : '') + slug;
   if (slugs.has(key)) errors.push('duplicate slug');
@@ -148,7 +156,7 @@ for (const file of files) {
   if (!blocks.length && !/^\|.*\|\s*\n\|\s*-/m.test(content)) errors.push('add at least one visual: a table, or a chart, stats, steps, flow, compare or timeline block (see the guide)');
 
   // Plain language: short sentences and paragraphs, readable words, no unexplained acronyms.
-  const prose = content.replace(/```[\s\S]*?```/g, '').replace(/^\|.*$/gm, '').replace(/^#.*$/gm, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+  const prose = content.replace(/```[\s\S]*?```/g, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/^\|.*$/gm, '').replace(/^#.*$/gm, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
   const paras = prose.split(/\n\s*\n/).map((p) => p.trim()).filter((p) => p && !/^[-*\d]/.test(p));
   const longParas = paras.filter((p) => p.split(/\s+/).length > 95).length;
   if (longParas) errors.push(`${longParas} paragraph(s) over 95 words; split them`);

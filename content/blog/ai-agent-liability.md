@@ -2,7 +2,7 @@
 title: "AI agent liability: why your company pays, not the vendor"
 description: "AI agent liability, answered: who pays for agent purchases, trades, wrong fees and payments, per banks, PayPal, exchanges and US law. Plus insurance."
 date: 2026-11-19
-updated: 2026-11-30
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: ai agent liability
 tags: [Risk, AI agents, Payments]
@@ -81,6 +81,8 @@ One detail is worth noticing. Citi's terms say the AI agents Citi itself provide
 Usually the business that gave the agent its access and its instructions. Think of an agent like a new temp with a company card. If the temp overspends, the card issuer does not care which staffing agency sent them; it bills you, and you argue with the agency afterwards.
 
 US consumer law points the same way. Regulation E caps a consumer's loss from an unauthorized transfer at $50 or $500, depending on how fast it is reported. But the [definition from the Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/rules-policy/regulations/1005/2/) of an unauthorized transfer excludes one made by a person "furnished the access device" by the consumer. Hand an agent your login and those caps may not protect you. Regulation E is written for consumer accounts, so for a company account your bank agreement is the document to read.
+
+![Regulation E text defining an unauthorized electronic fund transfer, with the furnished access device exception highlighted](/blog-images/cfpb-regulation-e-unauthorized-transfer.png "From the regulation: CFPB | The exception in the CFPB's own text of Regulation E, section 1005.2(m). Highlight ours.")
 
 Lawyers at Mayer Brown, in an advisory [summarized by PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/when-ai-agents-break-rules-who-pays/), expect regulators to look first at the company that deployed the agent. Their example is a sales agent that pushes New York shoppers toward scooters over an applicable speed limit. The retailer could face enforcement, and the fight with the AI vendor comes later.
 

@@ -3,7 +3,7 @@ title: "Prebuilt AI agents vs custom builds: costs and when to build"
 description: "Prebuilt AI agents vs custom builds: buy when the work is common and lives in one tool, build when it runs on your own data or crosses systems. How to decide."
 keyword: prebuilt ai agents vs custom
 date: 2026-11-14
-updated: 2026-12-06
+updated: 2026-12-20
 author: Dhiraj T H
 tags: [AI agents, Build vs buy, Cost]
 cover: { motif: network, palette: signal, layout: number }
@@ -121,8 +121,8 @@ In practice, for a mid-size company, that means:
 
 Our [AI production readiness checklist](/resources/ai-production-readiness-checklist) covers the rest of what we check before an agent goes near live data.
 
-## What we would do this quarter
+## What to do this quarter
 
 Pick the two or three internal request types that eat the most time and are the same everywhere, and trial a prebuilt agent on them using the tools you already pay for. Measure resolutions and wrong answers for a month.
 
-In parallel, write down the one process where your own rules and data matter most. That is the candidate for a custom build, and it is worth scoping properly before anyone writes code. If you would like a second opinion on where your line between buying and building should sit, that is the kind of question our [AI and automation team](/services/artificial-intelligence-and-automation) answers every week.
+In parallel, write down the one process where your own rules and data matter most. That is the candidate for a custom build, and it deserves proper scoping before anyone writes code. Where that line should sit is the question our [AI and automation team](/services/artificial-intelligence-and-automation) starts with.

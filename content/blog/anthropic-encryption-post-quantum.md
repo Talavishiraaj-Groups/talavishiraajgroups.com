@@ -2,6 +2,7 @@
 title: "Anthropic encryption findings: keep your post-quantum plan"
 description: "The Anthropic encryption findings show a theoretical quantum attack on the math behind ML-KEM and ML-DSA. Why it is no threat today, and what to change."
 date: 2026-12-01
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: anthropic encryption
 tags: [Security, Post-quantum, AI research]
@@ -88,6 +89,8 @@ Map where you use encryption, then fix the long-lived parts first. You do not ne
 
 Regulators give you the calendar. The UK National Cyber Security Centre's [NCSC timeline](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines) asks organizations to finish discovery and a migration plan by 2028, complete the highest priority moves by 2031 and finish everything by 2035. The NCSC told The Record that the main goal remains to "design and execute a plan for migration to post-quantum cryptography." In the US, NIST published the final version of its transition report, IR 8547, on 27 October 2026, supporting federal orders that tell agencies to migrate their most sensitive systems first.
 
+![UK National Cyber Security Centre table of post-quantum migration steps for 2028, 2031 and 2035](/blog-images/ncsc-post-quantum-timeline.png "From the source: UK NCSC | The NCSC timeline for moving to post-quantum cryptography (PQC). Highlight ours. Contains public sector information licensed under the Open Government Licence v3.0.")
+
 Embedded and connected products need the earliest attention. A sensor, meter or vehicle module shipped in 2027 may still be in service in 2040, and if its keys are fixed at the factory, they stay with it. If you build hardware, the choice of firmware update path and key storage is a design decision now, not a patch later. Our [product engineering and R&D](/services/product-engineering-and-rd) work starts from exactly that kind of question.
 
 Financial services and healthcare teams have the most data that must stay secret for decades. For them, the [financial services](/sectors/financial-services) and healthcare question is which records an attacker could copy today and read later, and those systems go to the top of the list.
@@ -96,4 +99,4 @@ Financial services and healthcare teams have the most data that must stay secret
 
 If you run a small business on mainstream cloud software and keep your systems updated, there is nothing to do this week. Your providers carry the migration.
 
-The teams that should act are the ones who write their own encryption code paths, ship devices, or hold data that must stay private past 2035. For them, the lesson from 30 November is about design: build so one algorithm can be swapped for another without rewriting the product. That is the same advice we give on [avoiding vendor lock in](/insights/what-is-vendor-lock-in), applied to math. If your team wants a second pair of eyes on where encryption sits in your systems, our [technology and engineering](/services/technology-and-engineering) team can map it with you.
+The teams that should act are the ones who write their own encryption code paths, ship devices, or hold data that must stay private past 2035. For them, the lesson from 30 November is about design: build so one algorithm can be swapped for another without rewriting the product. That is the same advice we give on [avoiding vendor lock in](/insights/what-is-vendor-lock-in), applied to math. Our [technology and engineering](/services/technology-and-engineering) team can map where encryption sits in your systems if nobody has that list today.

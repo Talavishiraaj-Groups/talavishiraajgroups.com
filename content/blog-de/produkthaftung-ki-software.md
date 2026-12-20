@@ -2,7 +2,7 @@
 title: "Produkthaftungsgesetz 2026: Was für KI und Software gilt"
 description: "Das neue Produkthaftungsgesetz 2026 gilt ab 9. Dezember auch für Software und KI. Wer haftet, welche Schäden zählen und was Hersteller jetzt tun sollten."
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: produkthaftungsgesetz 2026 software
 tags: [Haftung, KI, Software]
@@ -47,6 +47,8 @@ Wir lesen das Gesetz hier als Technikfirma, nicht als Kanzlei. Für Ihren Einzel
 Software wird ausdrücklich zum Produkt. Bisher galt das Gesetz für körperliche Dinge wie den Staubsauger oder das Auto. Nun nennt § 2 auch Software, mit Ausnahme von freier Open-Source-Software außerhalb einer Geschäftstätigkeit.
 
 Die EU-Richtlinie, die das Gesetz umsetzt, geht noch weiter. Sie stellt klar, dass es keine Rolle spielt, wie die Software bereitgestellt wird. Ob sie auf einem Gerät liegt, aus der Cloud kommt oder als Software-as-a-Service läuft, macht keinen Unterschied. Anbieter von KI-Systemen im Sinne der KI-Verordnung gelten ausdrücklich als Hersteller, so steht es in [Erwägungsgrund 13 der Richtlinie (EU) 2024/2853](https://eur-lex.europa.eu/eli/dir/2024/2853/oj?eliuri=eli%3Adir%3A2024%3A2853%3Aoj&locale=de).
+
+![Erwägungsgrund 13 der Richtlinie (EU) 2024/2853 zu Software und KI-Systemen als Produkt](/blog-images/produkthaftungsrichtlinie-erwaegungsgrund-13.png "Aus der Richtlinie: EUR-Lex | Erwägungsgrund 13 im Wortlaut, Quelle: EUR-Lex. Hervorhebung von uns. © Europäische Union.")
 
 Der Bundestag hat das Gesetz am 8. Oktober 2026 in zweiter Beratung angenommen, laut [Bundestakt](https://www.bundestakt.de/gesetze/gesetz-zur-modernisierung-des-produkthaftungsrechts-329483). Ausgefertigt wurde es am 22. Oktober.
 

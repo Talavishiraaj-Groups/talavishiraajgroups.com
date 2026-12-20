@@ -54,6 +54,7 @@ export default function ResourcesPage() {
               { h: '/resources/ai-integration-cost-calculator', t: 'AI integration cost calculator', d: 'Three questions: build range, integration share, three year total.' },
               { h: '/tools/break-even-calculator', t: 'Break-even calculator', d: 'Units and revenue needed to cover fixed costs.' },
               { h: '/tools/saas-metrics-calculator', t: 'SaaS metrics calculator', d: 'Lifetime value, LTV to CAC and CAC payback.' },
+              { h: '/tools/hourly-to-salary-calculator', t: 'Hourly to salary calculator', d: 'Hourly rate to yearly pay and back.' },
               { h: '/tools/contractor-vs-employee-cost-calculator', t: 'Contractor vs employee cost calculator', d: 'All-in hire cost against a contractor rate.' },
               { h: '/build-vs-buy', t: 'Build vs buy framework', d: 'Seven questions, about two minutes.' },
               { h: '/what-it-costs', t: 'What it costs', d: 'Published market figures, every source named.' },

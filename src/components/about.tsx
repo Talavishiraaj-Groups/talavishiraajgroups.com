@@ -16,8 +16,8 @@ export function LayersDiagram() {
             {layers.map((l, i) => (
         <motion.div
           key={l.l}
-          initial={{ opacity: 0, y: 30, rotateX: 40 }}
-          whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
+          initial={{ y: 30 }}
+          whileInView={{ y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: i * 0.2, ease }}
           className="relative flex items-center justify-between rounded-2xl border border-line bg-white p-6 shadow-[0_20px_40px_-30px_rgba(10,11,13,0.4)]"
@@ -31,7 +31,7 @@ export function LayersDiagram() {
           </div>
         </motion.div>
       ))}
-      <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ delay: 0.9 }} className="relative mt-4 text-center text-[11px] text-muted">
+      <motion.div className="relative mt-4 text-center text-[11px] text-muted">
         Solve one layer and the friction moves to the next
       </motion.div>
     </div>

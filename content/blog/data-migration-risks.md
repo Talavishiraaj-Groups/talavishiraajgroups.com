@@ -2,6 +2,7 @@
 title: "Data migration risks: lessons from Capita's pension failure"
 description: "The data migration risks that sink a switch to a new vendor or system, what the Capita pensions failure shows, and the go-live checks to run before cutover."
 date: 2026-11-24
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: data migration risks
 tags: [Migration, Operations, Vendor risk]
@@ -44,6 +45,8 @@ A large, live service moved from one provider to another, and the new provider c
 Here is what the public record shows. The Cabinet Office awarded Capita a seven-year contract worth £239 million (about $310 million) in 2023. Capita replaced MyCSP as administrator on 1 December 2025, after a two-year transition period, according to the [NAO](https://www.nao.org.uk/work-in-progress/transfer-of-the-civil-service-pension-scheme-to-capita/). In October 2025, Parliament's Public Accounts Committee had warned of a clear risk that Capita would not be ready.
 
 By January 2026 a troubleshooter from HM Revenue and Customs (HMRC), the UK tax authority, was leading a recovery plan, with 150 HMRC staff moved across, Computer Weekly reported. Some retired civil servants waited close to a year for their pensions. On 30 September 2026, 1,311 bereavement cases were still more than 100 days old, according to the [Cabinet Office's own update](https://www.gov.uk/government/publications/civil-service-pension-recovery-plan-updates/civil-service-pension-recovery-plan-update-5-october-2026).
+
+![Cabinet Office table showing 1,311 bereavement pension cases more than 100 days old](/blog-images/civil-service-pension-recovery-update.png "From the update: UK Cabinet Office | The backlog table in the Cabinet Office update of 5 October 2026. Highlight ours. Contains public sector information licensed under the Open Government Licence v3.0.")
 
 In October, a Cabinet Office minister told members of Parliament what an independent adviser, Grant Thornton, had found. In a service that relied on automation, Capita "did not deliver the promised technology". It had not used the right methods to understand demand and capacity. And it "had not put in place effective mechanisms to detect and escalate failure", as quoted in the [House of Commons Library briefing](https://commonslibrary.parliament.uk/research-briefings/cbp-10479/).
 

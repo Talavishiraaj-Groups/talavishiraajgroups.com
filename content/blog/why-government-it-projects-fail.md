@@ -72,6 +72,8 @@ Self-rated projects were Green 23 times out of 91 (25%) and Red 10 times (11%). 
 
 Be fair about what this shows. It does not prove that project leaders inflate their scores. NISTA reviews are not random: a project in trouble is more likely to get NISTA support, and so more likely to carry NISTA's rating. Some of the gap is selection. But the pattern holds inside every category. Among transformation projects, 1 of 30 self-rated projects was Red against 8 of 27 rated by NISTA. Among infrastructure projects, 10 of 35 self-rated were Green against 2 of 26 rated by NISTA.
 
+![NISTA report paragraph explaining which major projects are rated by NISTA and which by their own leaders](/blog-images/nista-delivery-confidence-ratings.png "From the report: NISTA | Who gives each rating, from section 9 of the NISTA annual report 2025-26. Highlight ours. Contains public sector information licensed under the Open Government Licence v3.0.")
+
 The lesson for a company is simple. The person who owns a project is the worst-placed person to grade it, however honest they are. They see the plan they wrote, the team they hired and the fixes already under way. An outsider sees the gap between the plan and the evidence.
 
 ## Underspending is the warning sign
@@ -136,8 +138,8 @@ Ask what the first usable release is and when it arrives; a three-year program w
 
 If you want to sanity check the budget itself before any of that, our [software development cost calculator](/resources/software-development-cost-calculator) gives a range by project type, and our [build vs buy guide](/build-vs-buy) covers whether you should build at all.
 
-## How we would approach this
+## Get a rating from someone outside the project
 
-We would start with research before engineering: read the business case, the plan and the spend to date, and establish what is actually true before anyone decides what to build next. For a decision that has not been made yet, [Prism](/products) is a fixed scope, two week independent read on whether to build, buy, partner or wait, and it is the outside rating this data says most projects lack.
+The clearest lesson in this data is about who holds the pen. If the only status you see is written by the team delivering the work, arrange one review by people with nothing riding on the answer. Give them the business case, the plan and the spend to date, and let them report to whoever controls the money.
 
-We are vendor neutral with no reseller ties, so the review has no product to sell, and we say so when the answer is not to build anything. Where delivery is already under way, our [implementation and delivery](/services/implementation-and-delivery) team sets up the monthly plan against actual tracking and the release plan described above, and hands it over so your team can run it without us.
+Do it before the next large commitment, while stopping is still cheap. For a decision not yet made, [Prism](/products) is our version of that review. For a project already moving, our [implementation and delivery](/services/implementation-and-delivery) team sets up the plan against actual tracking described above.

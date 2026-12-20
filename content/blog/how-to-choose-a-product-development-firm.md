@@ -2,7 +2,7 @@
 title: "How to choose a product development firm: a 2026 scorecard"
 description: "How to choose a product development firm: a weighted scorecard, US rates of $100 to $200 an hour, red flags, IP terms and the questions to ask before you sign."
 date: 2026-11-23
-updated: 2026-11-24
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: how to choose a product development firm
 tags: [Product development, Hardware, Vendor choice]
@@ -95,6 +95,8 @@ The UK has a similar rule for accounting periods starting on or after 1 April 20
 
 You should, but only if the contract says so. Under US copyright law, work by an outside firm is a "work made for hire" only if it fits one of nine listed categories and both sides sign a written agreement saying so, according to the [U.S. Copyright Office](https://www.copyright.gov/circs/circ30.pdf). Firmware, circuit board files and CAD models usually do not fit those categories, so the contract needs a clause that assigns the rights to you. Have your lawyer check it.
 
+![US Copyright Office circular listing the categories of commissioned work that can be a work made for hire](/blog-images/copyright-office-work-made-for-hire.png "From the circular: US Copyright Office | Part of the list in the US Copyright Office's Circular 30. Firmware and CAD files are not named in it. Highlight ours.")
+
 Cardinal Peak warns about firms that keep a "predeveloped" piece of the design and use it to keep you tied to them. Unbox's list of manufacturing questions adds who owns the tooling, who controls the CAD and production documents, and whether the product can move to another factory if the first one fails.
 
 ## Red flags and questions to ask before you sign
@@ -109,8 +111,8 @@ Send every shortlisted firm the same brief and ask the same questions:
 
 On pricing, Cad Crowd suggests paying hourly during early design and switching to a fixed price once the scope is defined. Sprout makes the related point that the billing model matters less than what the estimate assumes.
 
-## How we would approach this
+## Use the scorecard on us too
 
-If you asked us to quote, we would first check what is true about the idea: what the first prototype has to prove, what can be bought off the shelf, and what has to be designed. We only quote for work we can deliver ourselves, and we will say so when a module or an existing product makes a custom design unnecessary. The same team handles hardware, firmware and the software around them. Every stage ends with editable source files and documentation in your hands, so you could take the next stage elsewhere.
+Give three firms the same one page brief and score the replies the same day, while the differences are fresh. Watch which firm asks what the prototype has to prove, and which one goes straight to a price.
 
-Comparing firms for a device, an instrument or a research prototype? Our [product engineering and R&D service](/services/product-engineering-and-rd) covers hardware, embedded and prototyping work. Our [research and development sector page](/sectors/research-development) explains how we work with R&D teams. If the product is mostly software, our guide on [how to choose a software development partner](/insights/how-to-choose-a-software-development-partner) uses a similar approach, and [in-house vs agency](/in-house-vs-agency) helps if you are still deciding whether to hire your own team.
+Hold us to it as well. Our [product engineering and R&D service](/services/product-engineering-and-rd) covers hardware, embedded and prototyping work, and each stage should end with editable files in your hands. For lab and feasibility work, see our [research and development page](/sectors/research-development). Mostly software? Use [how to choose a software development partner](/insights/how-to-choose-a-software-development-partner) instead, or [in-house vs agency](/in-house-vs-agency) if hiring is still an option.

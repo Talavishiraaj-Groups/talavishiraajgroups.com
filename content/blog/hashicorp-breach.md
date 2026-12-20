@@ -2,6 +2,7 @@
 title: "HashiCorp breach: what Terraform and Vault users should do"
 description: "The HashiCorp breach put release signing keys at risk. What happened on 5 December, what to pin and pause now, and what to ask every vendor that ships you code."
 date: 2026-12-08
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: hashicorp breach
 tags: [Security, Supply chain, DevOps]
@@ -109,6 +110,8 @@ Ask how a single compromised account could ship code to you, and what stops it. 
 | When did you last rehearse rotating your signing keys? | A date and the time it took |
 
 US buyers can also ask for the [secure software development attestation form](https://www.cisa.gov/secure-software-attestation-form) from the Cybersecurity and Infrastructure Security Agency (CISA), which federal software suppliers already sign. In the UK, the voluntary [Software Security Code of Practice](https://www.gov.uk/government/publications/software-security-code-of-practice/software-security-code-of-practice), built with the National Cyber Security Centre, sets 14 principles for vendors that sell software to businesses. In the EU, the [Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cra-summary) has required manufacturers to report certain incidents since 11 September 2026, and applies in full from 11 December 2027.
+
+![Opening of the UK voluntary Software Security Code of Practice with its 14 principles in 4 themes](/blog-images/uk-software-security-code-of-practice.png "From the code: UK government | The opening of the UK code. Its four themes make a ready list of questions for a vendor. Highlight ours. Contains public sector information licensed under the Open Government Licence v3.0.")
 
 ## What does this mean for the software you build yourself?
 

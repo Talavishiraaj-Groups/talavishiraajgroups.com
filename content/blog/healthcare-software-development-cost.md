@@ -2,7 +2,7 @@
 title: "Healthcare app development cost in 2026: $60K to $250K+"
 description: "Healthcare app development cost runs $60,000 to $250,000+ in the US by app type. Cost breakdown, a worked telehealth budget, HIPAA work and vendor questions."
 date: 2026-11-25
-updated: 2026-12-06
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: healthcare app development cost
 tags: [Cost, Healthcare, Software]
@@ -130,7 +130,7 @@ In the EU, [Article 9 of the General Data Protection Regulation (GDPR)](https://
 
 ## Questions to ask a vendor before you sign
 
-Ask for an itemized quote, then ask these. The answers tell you more than the total does.
+A vendor who has shipped in healthcare can answer these without checking:
 
 ```steps
 ["Which system type is this priced as, and what is explicitly out of scope?", "How many hours does the estimate assume, at what rate, and from which country?", "Which electronic health record integrations are included, read only or read and write, and who pays for the vendor's sandbox and sign off?", "Will you sign a business associate agreement, and how do you meet the proposed HIPAA Security Rule controls?", "How will the system answer a patient record request within 15 days, including through a personal health app?", "What will hosting, monitoring and penetration testing cost each year after launch?", "Who owns the source code, infrastructure accounts and documentation when the work ends?"]
@@ -138,10 +138,8 @@ Ask for an itemized quote, then ask these. The answers tell you more than the to
 
 Red flags: a single fixed price with no hours behind it, "HIPAA compliant" offered as a checkbox with no business associate agreement, and an integration line that does not name the record system. If you have not decided whether to build at all, read [build vs buy](/build-vs-buy) first, because a certified product may already do most of what you need.
 
-## How we would approach this
+## Follow the patient data
 
-We would start with research: which workflow the software changes, which patient data it touches, and which record systems it has to talk to. That decides the system type and most of the budget before anyone writes code. If an existing product covers most of the need, we say so, since we only recommend what we can deliver and have no reseller deals.
+Trace one patient record through the workflow you want to change. Note every system it enters, who can see it and what law covers it at each step. That drawing sets the system type, the compliance work and most of the budget, and it takes days rather than months.
 
-Where a build makes sense, our [technology and engineering service](/services/technology-and-engineering) covers the software, data and security work, with documentation and handover so your team can run it. If you want an independent read first, [Prism](/products) answers build, buy, partner or not yet in two weeks.
-
-For more on the sector, see our [healthcare page](/sectors/healthcare), and for software budgets in general, [what it costs](/what-it-costs).
+Show it to two vendors of packaged products before you talk to a developer. If a product covers most of the route, buy it and pay only for the missing link. Our [technology and engineering service](/services/technology-and-engineering) builds those links and full systems, the [healthcare page](/sectors/healthcare) sets out the rules we plan around, and [what it costs](/what-it-costs) has ranges for other software.

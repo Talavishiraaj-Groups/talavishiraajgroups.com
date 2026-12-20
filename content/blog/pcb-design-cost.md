@@ -2,6 +2,7 @@
 title: "PCB design cost in 2026: $500 to $25,000+ per board"
 description: "PCB design cost by board type, from about $500 for a simple board to $25,000+ for a dense one, with hourly rates, a worked budget and vendor questions."
 date: 2026-12-09
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: pcb design cost
 tags: [Cost, Hardware, Product development]
@@ -128,8 +129,8 @@ Ask for hours by phase before you compare totals. These questions show whether t
 
 Cad Crowd suggests paying by the hour while the design is still being defined, then moving to a fixed price once the scope is clear. That is how we would buy it too.
 
-## How we would approach this
+## What to write down before you request quotes
 
-We would start by writing down what the board has to do and the limits it must fit (size, power, connectors, radio, environment) before anyone prices layout hours. Then we would price the board and its firmware together, because one team covers the electronics, firmware and the software behind them, so a fault between board and code has one owner. You would get the native design files, Gerbers, bill of materials and firmware source, documented so another team could take them over.
+Put five limits on one page: size, power, connectors, radio and environment. Designers price uncertainty, so each blank line raises the quote. Add the quantity you expect to build, since it changes the layer count and the parts a sensible designer will choose.
 
-Our [product engineering and R&D service](/services/product-engineering-and-rd) covers board design, embedded work and prototyping. For devices that report to the cloud, see our [connected devices page](/sectors/iot-connected-devices), and for software budgets in general, [what it costs](/what-it-costs).
+Have the board and its firmware quoted together, or at least reviewed together, because faults between the two are the slowest to find. Your contract should list the native design files, Gerbers, bill of materials and firmware source as deliverables. [Product engineering and R&D](/services/product-engineering-and-rd) is where we do this work; see also our [connected devices page](/sectors/iot-connected-devices) and [what it costs](/what-it-costs) for the software side.

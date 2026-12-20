@@ -4,10 +4,29 @@ import matter from 'gray-matter';
 import { marked } from 'marked';
 import { renderVisual } from './blog-visuals';
 
+/** Width and height from a PNG header in public/, or null when the file is not a local PNG. */
+const pngSize = (href: string) => {
+  const file = path.join(process.cwd(), 'public', href);
+  if (!href.startsWith('/blog-images/') || !href.endsWith('.png') || !fs.existsSync(file)) return null;
+  const b = fs.readFileSync(file);
+  if (b.length < 24) return null;
+  return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+};
+
 marked.use({
   renderer: {
     code(token) {
       return renderVisual((token.lang || '').trim(), token.text) ?? false;
+    },
+    // Pictures from public/blog-images, framed like the chart cards. The Markdown title is "Label | Caption".
+    // Captures are taken at 1.5x, so the frame shows them at their real size and text reads the same from picture to picture.
+    // Spans, not a figure: Markdown wraps the picture in a paragraph, which cannot hold a figure.
+    image(token) {
+      const size = pngSize(token.href);
+      const alt = token.text.replace(/"/g, '&quot;');
+      const [label, caption] = token.title?.includes(' | ') ? token.title.split(' | ') : ['', token.title ?? ''];
+      const dims = size ? ` width="${size.w}" height="${size.h}" style="max-width:${Math.round(size.w / 1.5)}px"` : '';
+      return `<span class="shot not-prose"><span class="shot-bar"><span class="shot-label">${label}</span><a href="${token.href}" target="_blank" rel="noopener" class="shot-open">Full size</a></span><a href="${token.href}" target="_blank" rel="noopener" class="shot-img" aria-label="Open the picture at full size"><img src="${token.href}" alt="${alt}"${dims} loading="lazy" decoding="async"></a>${caption ? `<span class="shot-cap">${caption}</span>` : ''}</span>`;
     },
   },
 });
@@ -60,12 +79,12 @@ function load(file: string, lang: Lang): Post {
   let html = marked.parse(content, { async: false, gfm: true }) as string;
   html = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner: string) => {
     const id = slugify(inner);
-    toc.push({ id, label: inner.replace(/<[^>]+>/g, '') });
+    toc.push({ id, label: inner.replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&') });
     return `<h2 id="${id}">${inner}</h2>`;
   });
   // External links open in a new tab and pass no referrer weight.
   html = html.replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener nofollow"');
-  const words = content.replace(/```[\s\S]*?```/g, '').split(/\s+/).filter(Boolean).length;
+  const words = content.replace(/```[\s\S]*?```/g, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').split(/\s+/).filter(Boolean).length;
   const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date);
   const updated = data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : data.updated ? String(data.updated) : undefined;
   return {

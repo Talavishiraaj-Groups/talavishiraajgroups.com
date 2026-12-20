@@ -2,7 +2,7 @@
 title: "Fireworks AI breach: what leaked, who was hit, what to ask"
 description: "The Fireworks AI breach reached Notion, Uber and Cursor customers through one AI vendor. What happened, and the questions to ask your own AI vendors this week."
 date: 2026-11-15
-updated: 2026-12-06
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: fireworks ai breach
 tags: [Security, AI vendors, Risk]
@@ -138,8 +138,8 @@ The vendor questions are the same everywhere, but the paperwork differs. Under t
 
 Article 28 of the GDPR also says a processor cannot bring in another processor without your written authorization. If a vendor passes your customers' data to an AI provider like Fireworks, that provider should be on the subprocessor list in your contract. UK companies should check the guidance from the Information Commissioner's Office (ICO), and UAE companies their obligations under the federal data protection law, before relying on a vendor's notice period.
 
-## What we would do on Monday
+## What to do on Monday
 
 Start with a list. Write down every tool your team uses that has an AI feature, who the AI provider behind it is (ask if it is not published), and what data goes into it.
 
-Then send the five questions above to the vendors that touch customer data first. Our [AI production readiness checklist](/resources/ai-production-readiness-checklist) covers the controls we check before an AI system goes near live data. If you want a second pair of eyes on your AI vendors or on a system you are building, our [AI and automation team](/services/artificial-intelligence-and-automation) can help.
+Send the five questions above to the vendors that touch customer data first, and set a date for their answers. A vendor that cannot name its model provider has told you something useful. For systems you run yourself, our [AI production readiness checklist](/resources/ai-production-readiness-checklist) lists the controls to check before live data goes near them, and our [AI and automation team](/services/artificial-intelligence-and-automation) can go through it with you.

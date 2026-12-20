@@ -2,6 +2,7 @@
 title: "Predictive maintenance: costs, savings and how to start"
 description: "What predictive maintenance costs and saves, from US Department of Energy, NIST and Siemens data, and a five step plan to start on your most critical machines."
 date: 2026-12-07
+updated: 2026-12-20
 catchup: true
 author: Dhiraj T H
 keyword: predictive maintenance
@@ -66,6 +67,8 @@ NIST's survey of US manufacturers is more sober and more recent. In [its report]
 ```
 
 The NIST comparison is the useful part. The plants that leaned hardest on reactive repair lost 13% of planned production time to downtime. The plants that relied on it least lost 4%. Among plants that mainly used planned maintenance, those doing the most predictive work had 15% less downtime and an 87% lower defect rate. The sample was small (85 responses), and NIST says many differences are not statistically significant. The direction is still clear.
+
+![Page of the NIST manufacturing maintenance study linking predictive maintenance with 15 percent less downtime](/blog-images/nist-maintenance-study-findings.png "From the study: NIST | The finding in NIST's own report (AMS 100-34). Highlight ours.")
 
 Siemens adds the cost of a stopped line. Its [True Cost of Downtime 2024](https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024%5Foriginal.pdf) report puts an hour of downtime in a large automotive plant at $2.3 million. It estimates the world's 500 biggest companies lose about $1.4 trillion a year, 11% of revenue. Siemens sells predictive maintenance software, so read its totals with that in mind. Its survey also found that almost half of firms now have predictive maintenance teams, twice the share in 2019.
 

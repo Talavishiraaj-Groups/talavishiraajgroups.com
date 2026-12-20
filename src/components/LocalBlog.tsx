@@ -1,3 +1,4 @@
+import { authorLd } from '@/lib/author';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -174,7 +175,7 @@ export function LocalBlogPost({ lang, slug }: { lang: LocalLang; slug: string })
     description: p.description,
     datePublished: p.date,
     dateModified: p.updated || p.date,
-    author: { '@type': 'Person', name: 'Dhiraj T H', jobTitle: 'Founder and Strategy', url: `${BASE}/about`, image: `${BASE}/dhiraj-th-founder.jpg`, worksFor: { '@id': `${BASE}/#org` } },
+    author: authorLd,
     publisher: { '@type': 'Organization', '@id': `${BASE}/#org`, name: 'Talavishiraaj Groups', logo: { '@type': 'ImageObject', url: `${BASE}/logo.png` } },
     about: p.keyword,
     mainEntityOfPage: url,
@@ -208,7 +209,7 @@ export function LocalBlogPost({ lang, slug }: { lang: LocalLang; slug: string })
             <Crumbs items={[{ href: `/${lang}/blog`, label: t.blog }, { label: p.tags[0] || t.post }]} />
             <h1 className="mt-8 max-w-5xl text-h1 font-medium md:mt-10">{p.title}</h1>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-muted">
-              <Link href="/about" className="inline-flex items-center gap-2 text-ink hover:text-signal">
+              <Link href={authorLd.url.replace(BASE, '')} rel="author" className="inline-flex items-center gap-2 text-ink hover:text-signal">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/dhiraj-th-founder.jpg" alt="" width={24} height={24} className="h-6 w-6 rounded-full object-cover" />
                 {t.founder}

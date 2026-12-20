@@ -5,11 +5,11 @@ import { ArrowUpRight } from 'lucide-react';
 import { BlogCover } from '@/components/BlogCover';
 import { Crumbs } from '@/components/PageHero';
 import { ReadingProgress, Toc } from '@/components/insights';
-import { CtaBand } from '@/components/ui';
 import { AskAuthor } from '@/components/AskAuthor';
-import { ReadNudge } from '@/components/ReadNudge';
+import { AuthorBox } from '@/components/AuthorBox';
 import { SubscribeBox } from '@/components/SubscribeBox';
 import { formatDate, getPost, getPosts, localVersionsOf } from '@/lib/blog';
+import { AUTHOR, authorLd } from '@/lib/author';
 import { withLegacySeo } from '@/lib/seo';
 import { serviceBySlug } from '@/content/service-catalog';
 
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         ? { languages: { en: `/blog/${p.slug}`, ...Object.fromEntries(local.map((v) => [v.lang, `/${v.lang}/blog/${v.slug}`])), 'x-default': `/blog/${p.slug}` } }
         : {}),
     },
-    authors: [{ name: p.author }],
+    authors: [{ name: p.author, ...(p.author === AUTHOR.name ? { url: AUTHOR.path } : {}) }],
     keywords: p.keyword ? [p.keyword, ...p.tags] : p.tags,
     openGraph: { type: 'article', publishedTime: p.date, modifiedTime: p.updated || p.date, tags: p.tags, images: [{ url: `${BASE}/blog/${p.slug}/opengraph-image`, width: 1200, height: 630, alt: p.title }] },
     twitter: { images: [`${BASE}/blog/${p.slug}/opengraph-image`] },
@@ -140,7 +140,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     dateModified: p.updated || p.date,
     author:
       p.author === 'Dhiraj T H'
-        ? { '@type': 'Person', name: 'Dhiraj T H', jobTitle: 'Founder and Strategy', url: `${BASE}/about`, image: `${BASE}/dhiraj-th-founder.jpg`, worksFor: { '@id': `${BASE}/#org` } }
+        ? authorLd
         : { '@type': 'Organization', name: p.author, url: BASE, '@id': `${BASE}/#org` },
     publisher: { '@type': 'Organization', '@id': `${BASE}/#org`, name: 'Talavishiraaj Groups', logo: { '@type': 'ImageObject', url: `${BASE}/logo.png` } },
     about: p.keyword,
@@ -177,7 +177,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             <h1 className="mt-8 max-w-5xl text-h1 font-medium md:mt-10">{p.title}</h1>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-muted">
               {p.author === 'Dhiraj T H' ? (
-                <Link href="/about" className="inline-flex items-center gap-2 text-ink hover:text-signal">
+                <Link href={AUTHOR.path} rel="author" className="inline-flex items-center gap-2 text-ink hover:text-signal">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src="/dhiraj-th-founder.jpg" alt="" width={24} height={24} className="h-6 w-6 rounded-full object-cover" />
                   Dhiraj T H, Founder
@@ -224,14 +224,13 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                     <div className="prose-tj" dangerouslySetInnerHTML={{ __html: first }} />
                     {rest && <AskAuthor title={p.title} tool={toolFor(p.html, p.tags)} />}
                     {rest && <div className="prose-tj" dangerouslySetInnerHTML={{ __html: rest }} />}
-                    <ReadNudge next={(() => { const t = toolFor(p.html, p.tags); return t ? { href: t.href, label: 'Try the calculator' } : undefined; })()} ask={rest ? '#ask' : '/contact'} />
                   </>
                 );
               })()}
 
               <div className="my-14 rounded-3xl bg-ink p-8 text-paper md:p-10">
-                <p className="text-2xl font-medium tracking-tight">Thinking about this for your own team?</p>
-                <p className="mt-3 max-w-lg text-[15px] leading-relaxed text-paper/65">Tell us what you are trying to do. We reply within one business day with how we would approach it, including when the answer is not to build anything.</p>
+                <p className="text-2xl font-medium tracking-tight">{closer?.title ?? 'Have a decision like this on the table?'}</p>
+                <p className="mt-3 max-w-lg text-[15px] leading-relaxed text-paper/65">{closer?.body ?? 'Describe the situation and we will tell you how we would approach it.'}</p>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <Link href="/contact" className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-signal px-6 text-[15px] font-medium text-white transition-colors hover:bg-white hover:text-ink">
                     Describe your situation <ArrowUpRight className="h-4 w-4" />
@@ -252,7 +251,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                   );
                 })()}
                 {(() => {
-                  const links = servicesFor(p.tags, p.slug);
+                  const links = [...(closer ? [{ href: closer.href, label: closer.label }] : []), ...servicesFor(p.tags, p.slug)].slice(0, 3);
                   return links.length > 0 ? (
                     <p className="mt-3 text-[14px] text-paper/65">
                       How we help:{' '}
@@ -317,6 +316,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 </section>
               )}
 
+              {p.author === AUTHOR.name && <AuthorBox />}
+
               {p.tags.includes('Statistics') && (
                 <section className="mt-10 rounded-2xl border border-line bg-paper2/60 p-6" id="cite">
                   <p className="text-[13px] text-muted">Cite this page</p>
@@ -338,20 +339,6 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         </div>
       </article>
 
-
-      {closer ? (
-        <CtaBand
-          title={closer.title}
-          body={closer.body}
-          note={
-            <>
-              Or read how we work: <Link href={closer.href} className="underline underline-offset-4">{closer.label}</Link>
-            </>
-          }
-        />
-      ) : (
-        <CtaBand title="Have a decision like this on the table?" body="Describe the situation and we will tell you how we would approach it." />
-      )}
     </>
   );
 }

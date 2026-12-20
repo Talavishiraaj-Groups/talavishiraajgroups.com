@@ -2,6 +2,7 @@
 title: "Cyber Resilience Act requirements: a plan for the final year"
 description: "Cyber Resilience Act requirements apply in full on 11 December 2027, and reporting already applies. What US and UK makers selling into the EU must do this year."
 date: 2026-12-17
+updated: 2026-12-20
 author: Dhiraj T H
 keyword: cyber resilience act requirements
 tags: [Regulation, Security, Connected devices]
@@ -88,6 +89,8 @@ Integrating a class I component, such as a security microcontroller, does not by
 ## What must you report today?
 
 Article 14 already applies. When you learn that a vulnerability in your product is being actively exploited, or that a severe incident has hit its security, the clock starts. Reports go to ENISA, the EU cybersecurity agency, through its Single Reporting Platform. The [Commission's reporting page](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting) sets the steps:
+
+![European Commission page listing the 24 hour, 72 hour and 14 day Cyber Resilience Act reporting deadlines](/blog-images/cra-reporting-steps.png "From the source: European Commission | The reporting steps on the European Commission's Cyber Resilience Act (CRA) page. Highlight ours. © European Union, CC BY 4.0.")
 
 ```timeline
 { "title": "Reporting an exploited vulnerability under the Cyber Resilience Act", "items": [
