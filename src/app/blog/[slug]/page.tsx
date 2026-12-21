@@ -365,7 +365,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     <section className="my-14 scroll-mt-28 rounded-2xl border border-line bg-paper2/60 p-6" id="cite">
                   <p className="text-[13px] text-muted">Cite this page</p>
                   <p className="mt-2 text-[14px] leading-relaxed">
-                    Every figure above links to its original source, so you can quote it with confidence. If you use these numbers, please cite: Talavishiraaj Groups, &ldquo;{p.title},&rdquo; updated {formatDate(p.updated || p.date)}, {`${BASE}/blog/${p.slug}`}
+                    Every figure above links to its original source, so you can quote it with confidence. If you use these numbers, please cite: Talavishiraaj Groups, &ldquo;{p.title},&rdquo; published {formatDate(p.date)}, {`${BASE}/blog/${p.slug}`}
                   </p>
                 </section>
   );
