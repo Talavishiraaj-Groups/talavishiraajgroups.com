@@ -50,7 +50,7 @@ Follow the Mix strategy below: it says which lane each day's topic comes from. A
 1. Look at what happened in the last 72 hours in technology and in our sectors. Use primary sources first: official announcements from companies, cloud and software vendors, release notes, regulator and government publications, standards bodies, industry associations, earnings calls. Then reputable press (Reuters, The Verge, TechCrunch, Ars Technica, FT, WSJ, Bloomberg, trade publications for the sector such as Supply Chain Dive, Manufacturing Dive, Healthcare Dive, Payments Dive, Utility Dive, Construction Dive, Finextra, and Economic Times, Mint, Inc42 for India).
 2. Pick the one development that changes a business decision for our readers. Examples: a regulation or compliance deadline in a sector (FDA, CMS, SEC, EU rules, UAE rules), a tariff or supply chain shift, a major outage or security incident, a vendor price or licensing change (cloud, ERP, CRM), a platform end of life, a new standard (for example in EV charging, healthcare data or payments), a big company's results showing where technology spend is going, a model price cut or new AI capability. Skip pure research results with no business consequence, rumours and funding gossip.
 3. Check `content/blog` so you do not repeat a topic from the last 30 days. If the obvious news is already covered, find a different angle (for example, the cost side, the UK or EU side, the risk side) or pick the next story.
-4. Follow "The week since 21 December 2026" below: three new posts a week, the other days improve old ones.
+4. Follow "The week since 22 December 2026" below: a new post every day, improving an old post only when nothing clears the bar.
 
 ## Mix strategy: three engines
 
@@ -62,17 +62,21 @@ Set on 1 December 2026 from the supply and demand check in `outreach/market-anal
 | Traffic engine | Readers, links and AdSense income | Trending (Tue, Thu), evergreen (Saturdays), business calculators under /tools | Yes, once AdSense is approved (positions in outreach/adsense-plan.md) | Impressions, page views, ad earnings, bounce |
 | Citation engine | Being the source Google's AI answers and assistants such as ChatGPT, Gemini and Perplexity quote and name | Sunday signature posts with original numbers, calculators, and every post's short answer | Signature posts may carry ads only if they are not buyer topics | Whether assistants name or cite us (weekly check) |
 
-### The week since 21 December 2026: three new posts, the other days make old posts better
+### The week since 22 December 2026: a new post every day
 
-Google rejected the site for AdSense twice in December 2026 for low value content, and its spam policy names many pages made without adding value. So the routine still works every day, but it publishes less and improves more. **This table overrides any other day plan in this guide.**
+The owner decided on 21 December 2026: a new post every day, at least until the AdSense resubmission on 11 January 2027; the owner then decides whether daily stays. Google has no rule against posting daily; its spam policy is about many pages that add nothing. So every post must still pass the value test, and on a day when nothing clears the bar the routine improves an existing post instead of publishing a weak one. **This table overrides any other day plan in this guide.**
 
 | Day (India time) | Job |
 | --- | --- |
-| Monday | **New buyer post.** Rotate the lanes by week: sector cost or choice, product engineering or business systems, decision post (every other decision post UK first) |
-| Tuesday, Wednesday, Friday | **Improve one existing post** (see "Improvement days") |
-| Thursday | **New trending post** from the last 72 hours, AI and non-AI news on alternate weeks, only if a buyer will still search its question in three months. Otherwise improve a post |
-| Saturday | German on days 8 to 14 and 29 to 31, Spanish on days 15 to 21. On days 1 to 7 and 22 to 28, improve a post |
-| Sunday | **New signature post** (kind by week of the month). Evergreen topics may take this slot when no signature idea is strong |
+| Monday | **New buyer post**: one buying decision (see "Lanes by day") |
+| Tuesday | **New trending post**: technology and AI news from the last 72 hours |
+| Wednesday | **New buyer post**: product engineering and hardware one week, business systems the next |
+| Thursday | **New trending post**: non-AI news in our sectors (security, regulation, supply chain, energy, manufacturing, finance) |
+| Friday | **New buyer post**: a decision post, every other Friday UK first |
+| Saturday | German on days 8 to 14 and 29 to 31, Spanish on days 15 to 21, English evergreen on the other Saturdays |
+| Sunday | **New signature post** (kind by week of the month) |
+
+A trending day without a story that buyers will still search in three months becomes an evergreen post, or else an improvement. Improving old posts is mainly the Monday weekly review's job (one post a week). Dated jobs listed under "Improvement days" are done on their day as a separate `Improve:` commit, in addition to the new post. Never improve more than one post in a day.
 
 ### One page for each question
 
