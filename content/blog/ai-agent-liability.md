@@ -2,7 +2,7 @@
 title: "AI agent liability: why your company pays, not the vendor"
 description: "AI agent liability, answered: who pays for agent purchases, trades, wrong fees and payments, per banks, PayPal, exchanges and US law. Plus insurance."
 date: 2026-11-19
-updated: 2026-12-20
+updated: 2026-12-21
 author: Dhiraj T H
 keyword: ai agent liability
 tags: [Risk, AI agents, Payments]
@@ -46,10 +46,12 @@ sources:
     url: "https://www.law.cornell.edu/ucc/4A/4A-202"
   - title: "ARC: What card issuers, lenders, wallets and Visa say about AI agents"
     url: "https://www.arcreport.ai/agent-payment-rules"
-  - title: "USAA: How we protect each other and your finances in an AI world"
-    url: "https://usaa-newsroom.prgloo.com/blog/how-we-protect-each-other-and-your-finances-in-an-ai-world"
   - title: "Tech Times: PayPal excludes AI agent virtual card payments from Seller Protection"
     url: "https://www.techtimes.com/articles/331383/20261123/paypal-excludes-ai-agent-virtual-card-payments-seller-protection-before-black-friday.htm"
+  - title: "FBI: Internet Crime Report 2025"
+    url: "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf"
+  - title: "FCC: Declaratory Ruling FCC 24-17 on AI-generated voices"
+    url: "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf"
   - title: "Armilla AI: AI liability insurance"
     url: "https://www.armilla.ai/ai-insurance"
   - title: "Montague Law: AI agent law, authority and liability"
@@ -74,8 +76,6 @@ The banks say that if you hand an outside AI tool your login, everything it does
 
 PNC changed its terms on 18 November, and Citizens emailed customers that they are "on the hook" for what their AI assistant does. Bank of America's October email, [also reported by TechCrunch](https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-ai-assistant/), told customers never to give credentials to "an AI-enabled tool or agent that offers to act on your behalf."
 
-One detail is worth noticing. Citi's terms say the AI agents Citi itself provides can be used without extra liability. The banks are not against agents. They are against agents they did not build and cannot see.
-
 ## Who is liable when an AI agent makes a mistake?
 
 Usually the business that gave the agent its access and its instructions. Think of an agent like a new temp with a company card. If the temp overspends, the card issuer does not care which staffing agency sent them; it bills you, and you argue with the agency afterwards.
@@ -84,13 +84,13 @@ US consumer law points the same way. Regulation E caps a consumer's loss from an
 
 ![Regulation E text defining an unauthorized electronic fund transfer, with the furnished access device exception highlighted](/blog-images/cfpb-regulation-e-unauthorized-transfer.png "From the regulation: CFPB | The exception in the CFPB's own text of Regulation E, section 1005.2(m). Highlight ours.")
 
-Lawyers at Mayer Brown, in an advisory [summarized by PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/when-ai-agents-break-rules-who-pays/), expect regulators to look first at the company that deployed the agent. Their example is a sales agent that pushes New York shoppers toward scooters over an applicable speed limit. The retailer could face enforcement, and the fight with the AI vendor comes later.
+Lawyers at Mayer Brown, in an advisory [summarized by PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/when-ai-agents-break-rules-who-pays/), expect regulators to look first at the company that deployed the agent. In their example, a sales agent pushes New York shoppers toward scooters over the speed limit; the retailer faces the regulator and fights the vendor later.
 
 ### Can a company blame the AI itself?
 
 No, and a tribunal has already said so. In Moffatt v. Air Canada in February 2024, a British Columbia tribunal held the airline liable for its chatbot's wrong advice on bereavement fares. It rejected the idea that the chatbot was a separate entity, saying "it makes no difference whether the information comes from a static page or a chatbot," as [Mayflower Specialty summarizes](https://mayflowerspecialty.com/guides/agentic-ai-liability).
 
-California has written the same rule into law. According to [Montague Law](https://montague.law/ai-agent-law/), California Civil Code 1714.46, in force since 1 January 2026, says a defendant who developed, modified or used an AI "may not assert" that the AI "autonomously caused the harm." Contracts work the same way: under the federal Electronic Signatures in Global and National Commerce Act (E-SIGN), a deal formed by an electronic agent binds the business it is attributable to.
+California has written the same rule into law. According to [Montague Law](https://montague.law/ai-agent-law/), California Civil Code 1714.46, in force since 1 January 2026, says a defendant who developed, modified or used an AI "may not assert" that the AI "autonomously caused the harm."
 
 | What went wrong | Who most likely carries it first | What decides the rest |
 | --- | --- | --- |
@@ -99,17 +99,19 @@ California has written the same rule into law. According to [Montague Law](https
 | Agent makes an unapproved payment inside your systems | Your company | Whether you set limits and approvals, and can prove it |
 | Defective AI product sold in the EU after 8 December 2026 | The manufacturer, under rules that now cover software and AI | The EU Product Liability Directive and national law |
 
-## Who pays in six situations readers ask about
+## Who pays in seven situations readers ask about
 
 Here is our reading of each case readers ask about, with its source. It is not legal advice.
 
 ### Who is liable when an AI agent makes an unauthorized purchase?
 
-Often you. Regulation Z caps a US cardholder's loss from unauthorized use at $50, but the [rule](https://www.consumerfinance.gov/rules-policy/regulations/1026/12/) only counts use by someone without "actual, implied, or apparent authority" for it. An agent you set up with your card will usually look authorized. ARC read the terms of 23 US card issuers, lenders and wallets in November and found [10 treat an agent's actions as the customer's](https://www.arcreport.ai/agent-payment-rules). A criminal hijacking the agent is a stronger dispute than your own agent choosing badly.
+Often you. Regulation Z caps a US cardholder's loss from unauthorized use at $50, but the [rule](https://www.consumerfinance.gov/rules-policy/regulations/1026/12/) only counts use by someone without "actual, implied, or apparent authority" for it. An agent you set up with your card will usually look authorized. ARC read the terms of 23 US card issuers, lenders and wallets in November and found [10 treat an agent's actions as the customer's](https://www.arcreport.ai/agent-payment-rules). ARC quotes Navy Federal's November terms: a member who shares access is "deemed to expressly authorize that third party to transact."
+
+A criminal hijacking the agent is a stronger dispute than your own agent choosing badly. Sellers carry risk too. From 23 November PayPal excludes some agent purchases paid by virtual card from Seller Protection, [Tech Times reported](https://www.techtimes.com/articles/331383/20261123/paypal-excludes-ai-agent-virtual-card-payments-seller-protection-before-black-friday.htm).
 
 ### Who is liable if an AI assistant quotes customers the wrong fees?
 
-The lender or seller that deployed it. The CFPB's [report on chatbots in consumer finance](https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/) says chatbots "must comply with all applicable federal consumer financial laws," and firms "may be liable" when they do not. Air Canada lost the same argument in Moffatt. Feed the assistant from the fee schedule your disclosures use, and keep every answer it gives.
+The lender or seller that deployed it. The CFPB's [report on chatbots in consumer finance](https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/) says chatbots "must comply with all applicable federal consumer financial laws," and firms "may be liable" when they do not. Air Canada lost the same argument in Moffatt. The same applies when it misstates a customer's contract. Feed the assistant from the fee schedule and contract terms your disclosures use, and keep every answer it gives.
 
 ### If an AI trading agent loses money, can you blame the exchange or the AI company?
 
@@ -119,19 +121,25 @@ Usually neither. The [OKX API agreement](https://www.okx.com/en-us/help/okx-api-
 
 The company usually carries it. For US wire transfers, [UCC 4A-202](https://www.law.cornell.edu/ucc/4A/4A-202) makes a payment order "effective as the order of the customer, whether or not authorized," when the bank followed a commercially reasonable security procedure the customer agreed to. An agent holding valid credentials passes that procedure. A second person approving payments above a set amount is the control that counts.
 
-### What do PayPal, Navy Federal and USAA say?
+### What are the risks of using AI agents in accounts payable?
 
-Navy Federal's November 2026 terms say a member who shares access is "deemed to expressly authorize that third party to transact," [ARC quotes them] as saying(https://www.arcreport.ai/agent-payment-rules). USAA's [20 November post](https://usaa-newsroom.prgloo.com/blog/how-we-protect-each-other-and-your-finances-in-an-ai-world) tells members never to share their login with "an AI assistant or agent" of any kind. PayPal moved risk to sellers: from 23 November some agent purchases are paid with a one time virtual card that is excluded from Seller Protection, [Tech Times reported](https://www.techtimes.com/articles/331383/20261123/paypal-excludes-ai-agent-virtual-card-payments-seller-protection-before-black-friday.htm).
+The main one is paying a fake invoice. Business email compromise, where a fraudster poses as a supplier and asks for payment to new bank details, cost US victims $3.05 billion across 24,768 complaints in 2025, according to the [FBI's Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf). That is about $123,000 per complaint, our division.
+
+An agent that reads supplier email and pays invoices automates the exact step those scams target, and the loss stays with you. Never let an agent change bank details; confirm any change by calling a number you already hold.
+
+### Who is accountable when a vendor's AI voice agent harms a customer?
+
+Your firm, first, because customers hear your brand on the call. In February 2024 the US Federal Communications Commission ruled in [FCC 24-17](https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf) that AI-generated voices count as "artificial" under the Telephone Consumer Protection Act. Outbound AI calls therefore need the called person's prior express consent and must identify the business responsible for the call. The vendor answers only as far as your contract says, so get an indemnity for its own failures and keep the call records yourself.
 
 ### Can you insure against AI agent mistakes?
 
-Yes. Armilla, a Lloyd's coverholder, sells [standalone AI liability cover](https://www.armilla.ai/ai-insurance) that names agent failures, with limits up to $25 million, to US and Canadian companies with at least $2 million in revenue. Munich Re's aiSure pays when a model misses an agreed performance level. Underwriters ask what limits, approvals and logs you run, so set those first.
+Yes. Armilla, a Lloyd's coverholder, sells [standalone AI liability cover](https://www.armilla.ai/ai-insurance) that names agent failures, with limits up to $25 million. Underwriters ask what limits, approvals and logs you run, so set those first.
 
 ## What does the AI vendor answer for?
 
 What it controls, and little else unless your contract says more. Veronica Glick, a partner at Mayer Brown, told [TechTarget](https://www.techtarget.com/news/ai-agents-execute-transactions-but-who-authorizes-them/874828/) that responsibility should follow control: vendors for the model, guardrails and tools, customers for their instructions, configuration and approvals.
 
-In practice that means your instructions and settings are the evidence. When an agent overspends and your setup allowed it, the vendor will point at your setup. Glick also warned that large companies may have little room to negotiate with the major AI providers, so she suggests putting effort into the riskiest uses and pushing for better terms at renewal.
+Your instructions and settings are the evidence. When an agent overspends and your setup allowed it, the vendor will point at your setup.
 
 The EU is moving faster. The European Commission says its [new Product Liability Directive](https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en) covers software, including AI systems, and applies to products placed on the market after 8 December 2026. A manufacturer can be liable for defects that appear later through updates or machine learning. Any company selling an AI product into the EU now carries that exposure too. German readers: see our [German post on the new law](/de/blog/produkthaftung-ki-software).
 
@@ -169,7 +177,7 @@ Before launch, run a simulated incident with the vendor: can you stop the agent,
 
 The bank terms reported so far are all from US banks. UK and UAE companies should check their own online banking agreement for wording about sharing credentials, because that clause is what the US banks are now leaning on.
 
-For EU sales, the Product Liability Directive is the date to plan around: products placed on the market after 8 December 2026 fall under the new rules, which include software and AI. Teams building agents for EU customers should check that their vendor contracts pass that risk back to whoever controls the defective part. Our earlier post on [AI agent security risks](/blog/ai-agent-security-risks) covers the access controls that also cut this exposure.
+For EU sales, check that your vendor contracts pass the new Product Liability Directive risk back to whoever controls the defective part. Our post on [AI agent security risks](/blog/ai-agent-security-risks) covers the access controls that also cut this exposure.
 
 ## Where to start this week
 
