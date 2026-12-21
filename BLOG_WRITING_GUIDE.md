@@ -104,12 +104,12 @@ Never add `updated:` and never change `date:`, even after a real improvement. Ne
 
 ### Publishing time
 
-The owner wants posts to go out at a different time each day. The routine starts at 9:40 PM IST, so when the post is finished, checked and committed, and before `git push`:
+The owner wants posts to go out at a different time each day. The routine starts at 9:40 PM IST, so when the post is finished and checked, and before `git commit` (so the commit time varies too, not only the push):
 
 1. Pick the wait once: `echo $((RANDOM % 91))` gives 0 to 90 minutes.
 2. Wait in separate steps of at most 9 minutes each (`sleep 540`), because one command may not run longer than 10 minutes.
 3. Never push later than 11:40 PM IST, so the date on the post is still today. If that time is near, or a wait fails, push at once. A post that is published on time matters more than the random wait.
-4. Then run `git fetch` and, if main has moved, `git pull --rebase origin main` before the push.
+4. Then commit, run `git fetch` and, if main has moved, `git pull --rebase origin main`, and push.
 
 Fixes to a broken post or page never wait. Say the publishing time in the report.
 
