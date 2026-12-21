@@ -27,6 +27,15 @@ User-agent: CCBot
 Allow: /
 Disallow: /api/
 
+# Google's ad crawlers ignore the "*" group above, so they are named here.
+# Mediapartners-Google reads pages to match ads, Google-Display-Ads-Bot checks the site for AdSense,
+# and AdsBot-Google checks pages used as ad landing pages.
+User-agent: Mediapartners-Google
+User-agent: Google-Display-Ads-Bot
+User-agent: AdsBot-Google
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
 Sitemap: https://www.talavishiraajgroups.com/sitemap.xml
 
 # A short, grouped summary of the site for assistants and agents: https://www.talavishiraajgroups.com/llms.txt
