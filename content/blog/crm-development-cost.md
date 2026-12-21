@@ -2,7 +2,6 @@
 title: "CRM development cost: a 3-year build vs buy model"
 description: "CRM development cost modeled over three years against HubSpot, Dynamics 365 and Salesforce list prices, and the seat count where a custom build pays off."
 date: 2026-12-13
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: crm development cost
 tags: [Cost, CRM, Build vs buy]

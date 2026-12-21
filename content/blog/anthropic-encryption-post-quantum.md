@@ -2,7 +2,6 @@
 title: "Anthropic encryption findings: keep your post-quantum plan"
 description: "The Anthropic encryption findings show a theoretical quantum attack on the math behind ML-KEM and ML-DSA. Why it is no threat today, and what to change."
 date: 2026-12-01
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: anthropic encryption
 tags: [Security, Post-quantum, AI research]

@@ -2,7 +2,6 @@
 title: "Third party data breach: what Bazaarvoice teaches retailers"
 description: "A third party data breach at Bazaarvoice exposed shoppers' names, emails and order values at retailers never hacked. Who must notify, and what to do first."
 date: 2026-12-03
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: third party data breach
 tags: [Security, Vendor risk, Ecommerce]

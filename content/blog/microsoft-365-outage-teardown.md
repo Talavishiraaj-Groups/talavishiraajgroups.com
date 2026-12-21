@@ -2,7 +2,6 @@
 title: "Microsoft 365 outage: what failed and what a credit covers"
 description: "A teardown of the 12 November Microsoft 365 outage from Microsoft's own report, what the SLA credit is worth (claims close 31 December) and what to change."
 date: 2026-12-06
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: microsoft 365 outage
 tags: [Outage, Resilience, Vendor risk]

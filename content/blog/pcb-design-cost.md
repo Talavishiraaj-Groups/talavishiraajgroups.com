@@ -2,7 +2,6 @@
 title: "PCB design cost in 2026: $500 to $25,000+ per board"
 description: "PCB design cost by board type, from about $500 for a simple board to $25,000+ for a dense one, with hourly rates, a worked budget and vendor questions."
 date: 2026-12-09
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: pcb design cost
 tags: [Cost, Hardware, Product development]

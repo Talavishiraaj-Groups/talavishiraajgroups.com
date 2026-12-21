@@ -2,7 +2,6 @@
 title: "Cyber Resilience Act requirements: a plan for the final year"
 description: "Cyber Resilience Act requirements apply in full on 11 December 2027, and reporting already applies. What US and UK makers selling into the EU must do this year."
 date: 2026-12-17
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: cyber resilience act requirements
 tags: [Regulation, Security, Connected devices]

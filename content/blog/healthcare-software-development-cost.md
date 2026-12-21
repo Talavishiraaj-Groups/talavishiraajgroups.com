@@ -2,7 +2,7 @@
 title: "Healthcare app development cost in 2026: $60K to $250K+"
 description: "Healthcare app development cost runs $60,000 to $250,000+ in the US by app type. Cost breakdown, a worked telehealth budget, HIPAA work and vendor questions."
 date: 2026-11-25
-updated: 2026-12-20
+updated: 2026-12-06
 author: Dhiraj T H
 keyword: healthcare app development cost
 tags: [Cost, Healthcare, Software]

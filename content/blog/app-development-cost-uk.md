@@ -2,7 +2,6 @@
 title: "App development cost in the UK: 2026 prices from day rates"
 description: "App development cost in the UK for 2026: £12,000 to £250,000+ by scope, UK developer day rates of £400 to £450, a worked example, VAT and R&D relief rules."
 date: 2026-12-11
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: app development cost uk
 tags: [Cost, Mobile apps, UK]

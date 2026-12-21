@@ -2,7 +2,6 @@
 title: "AI agent cost vs employee: the monthly math for 2026"
 description: "AI agent cost vs employee, worked in dollars: tokens, review time and upkeep against BLS pay data, with the build budget that still pays back in a year."
 date: 2026-12-18
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: ai agent cost vs employee
 tags: [AI agents, Cost, Decision]

@@ -2,7 +2,6 @@
 title: "HashiCorp breach: what Terraform and Vault users should do"
 description: "The HashiCorp breach put release signing keys at risk. What happened on 5 December, what to pin and pause now, and what to ask every vendor that ships you code."
 date: 2026-12-08
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: hashicorp breach
 tags: [Security, Supply chain, DevOps]

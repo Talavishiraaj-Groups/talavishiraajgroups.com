@@ -2,7 +2,6 @@
 title: "Predictive maintenance: costs, savings and how to start"
 description: "What predictive maintenance costs and saves, from US Department of Energy, NIST and Siemens data, and a five step plan to start on your most critical machines."
 date: 2026-12-07
-updated: 2026-12-20
 catchup: true
 author: Dhiraj T H
 keyword: predictive maintenance

@@ -2,7 +2,6 @@
 title: "Software maintenance cost: what to budget each year"
 description: "Software maintenance cost per year, split into the fixed floor you pay even if nothing changes and the change budget, with a worked $300,000 example."
 date: 2026-12-16
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: software maintenance cost
 tags: [Cost, Software, Modernization]

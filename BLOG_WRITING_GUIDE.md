@@ -10,7 +10,7 @@ This is the brief for every post on /blog, including the ones written by the dai
 4. **Links.** Never buy, sell or swap links. A paid or sponsored link would need `rel="sponsored"`; we publish none.
 5. **Honest authorship.** Never invent a person, an experience, a review or a client, and never state that a person wrote or checked something unless that happened.
 6. **Natural wording.** Use the keyword where it reads naturally. If a sentence sounds odd read aloud, drop the keyword.
-7. **Honest dates.** `updated:` moves only with a real change.
+7. **Honest dates.** `updated:` moves only with a real change. A real change is new or corrected facts, a new section, table or worked example: something a returning reader would notice in the text. Adding a picture, rewording an ending, fixing links or a site-wide tidy-up is not one. Never move `updated:` on several posts in one day; on 20 Dec 2026, 27 posts showing the same updated date was read by an audit as automation.
 
 ## Why the blog exists
 

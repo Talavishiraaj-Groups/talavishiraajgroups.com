@@ -2,7 +2,6 @@
 title: "Azure outage: why multi-region failover did not help"
 description: "The 13 December Azure outage hit storage in several regions at once. What failed, why geo-redundant storage did not save the day, and what to change now."
 date: 2026-12-15
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: azure outage
 tags: [Outage, Resilience, Cloud]

@@ -2,7 +2,7 @@
 title: "Logistics software development cost in 2026: $35K to $550K+"
 description: "Logistics software development cost runs $35,000 to $550,000+ in 2026. See TMS, WMS and fleet system prices, a build vs subscribe budget and vendor questions."
 date: 2026-11-27
-updated: 2026-12-20
+updated: 2026-12-14
 author: Dhiraj T H
 keyword: logistics software development cost
 tags: [Cost, Logistics, Software]

@@ -3,7 +3,7 @@ title: "Prebuilt AI agents vs custom builds: costs and when to build"
 description: "Prebuilt AI agents vs custom builds: buy when the work is common and lives in one tool, build when it runs on your own data or crosses systems. How to decide."
 keyword: prebuilt ai agents vs custom
 date: 2026-11-14
-updated: 2026-12-20
+updated: 2026-12-06
 author: Dhiraj T H
 tags: [AI agents, Build vs buy, Cost]
 cover: { motif: network, palette: signal, layout: number }
