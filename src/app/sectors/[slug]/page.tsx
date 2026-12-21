@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { sectorLinks } from '@/content/sector-links';
 import { serviceBySlug } from '@/content/service-catalog';
 import { getPost } from '@/lib/blog';
-import { inSentence } from '@/lib/text';
+import { aOrAn, inSentence } from '@/lib/text';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowUpRight } from 'lucide-react';
@@ -16,6 +16,7 @@ import { CapVisual } from '@/components/visuals';
 import { withLegacySeo } from '@/lib/seo';
 import { BASE, JsonLd, breadcrumbLd, faqLd } from '@/lib/schema';
 import { sectorDepth } from '@/content/depth';
+import { sectorNotes } from '@/content/sector-notes';
 import { ListSection, PointsSection, ProseSection } from '@/components/depth';
 
 export function generateStaticParams() {
@@ -40,26 +41,15 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
   const d = sectorDepth[s.slug];
   const faqs = d ? [...s.faqs, ...d.faqs] : s.faqs;
 
-  return (
-    <>
-      <JsonLd
-        data={[
-          {
-            '@context': 'https://schema.org',
-            '@type': 'Service',
-            name: s.title,
-            serviceType: `Software, data and AI engineering for ${inSentence(s.name)}`,
-            description: s.problem,
-            url: `${BASE}/sectors/${s.slug}`,
-            audience: { '@type': 'BusinessAudience', audienceType: s.name },
-            provider: { '@type': 'Organization', name: 'Talavishiraaj Groups', url: BASE },
-            areaServed: ['United States', 'United Kingdom', 'United Arab Emirates', 'Europe', 'India'],
-          },
-          breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Sectors', path: '/sectors' }, { name: s.name, path: `/sectors/${s.slug}` }]),
-          faqLd(faqs),
-        ]}
-      />
-      <section className="pt-32 md:pt-40">
+  const note = sectorNotes[s.slug];
+  const shape = note.shape;
+  // A handful of related sectors, in a ring, so every sector page is still linked from several others.
+  const family = sectors.filter((o) => sectorNotes[o.slug]?.shape === shape).map((o) => o.slug);
+  const at = family.indexOf(s.slug);
+  const neighbours = [1, 2, 3, 4].map((n) => family[(at + n) % family.length]).filter((x) => x !== s.slug);
+
+  const split = (
+    <section className="pt-32 md:pt-40">
         <div className="wrap">
           <Crumbs items={[{ href: '/sectors', label: 'Sectors' }, { label: s.name }]} />
           <div className="mt-10 grid gap-12 lg:grid-cols-12">
@@ -81,35 +71,63 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
           </div>
         </div>
       </section>
-
-      <section className="wrap py-20">
-        <Eyebrow className="mb-8">Signals you would recognise</Eyebrow>
-        <div className="grid gap-4 md:grid-cols-3">
-          {s.signals.map((sig, i) => (
-            <Reveal key={sig} delay={i * 0.08} className="rounded-3xl border border-line bg-white p-7">
-              <div className="flex items-center gap-3">
-                <span className="text-xs text-muted">Signal {i + 1}</span>
-              </div>
-              <p className="mt-8 text-lg leading-snug tracking-tight">{sig}</p>
-            </Reveal>
-          ))}
+  );
+  const wide = (
+    <section className="pt-32 md:pt-40">
+      <div className="wrap">
+        <Crumbs items={[{ href: '/sectors', label: 'Sectors' }, { label: s.name }]} />
+        <h1 className="mt-10 max-w-5xl text-h1 font-medium">
+          <SplitWords text={s.title} />
+        </h1>
+        <div className="mt-10 grid gap-8 border-t border-ink/15 pt-8 lg:grid-cols-12">
+          <p className="text-[clamp(1.2rem,1.9vw,1.6rem)] font-medium leading-snug tracking-tight lg:col-span-6">{s.problem}</p>
+          <p className="text-[17px] leading-relaxed text-ink/70 lg:col-span-6">{s.intro}</p>
         </div>
-      </section>
-
-      {d && (
-        <>
-          <ProseSection title={`How ${inSentence(s.name)} businesses run on software`} text={d.landscape} />
-          <PointsSection tinted title={`Where software pays off in ${inSentence(s.name)}`} points={d.uses} />
-          <ProseSection title={`Rules that shape ${inSentence(s.name)} projects`} text={`${d.rules}
-
-This is a starting list for planning, not legal advice. Confirm which obligations apply to you with your legal and compliance advisers.`} />
-          <ListSection tinted title="Questions to settle first" items={d.questions} />
-        </>
-      )}
-
-      <section className="border-y border-line bg-paper2/60 py-20 md:py-24">
+      </div>
+    </section>
+  );
+  const plain = (
+    <section className="pt-32 md:pt-40">
+      <div className="wrap">
+        <Crumbs items={[{ href: '/sectors', label: 'Sectors' }, { label: s.name }]} />
+        <div className="mt-10 grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+            <h1 className="text-h1 font-medium">
+              <SplitWords text={s.title} />
+            </h1>
+            <p className="mt-6 border-l-2 border-signal pl-5 text-[clamp(1.1rem,1.7vw,1.35rem)] leading-relaxed tracking-tight">{s.problem}</p>
+            <p className="mt-6 text-[17px] leading-relaxed text-ink/70">{s.intro}</p>
+          </div>
+          <aside className="self-start rounded-3xl border border-line bg-white p-7 lg:col-span-5">
+            <p className="text-[13px] text-signal">Does any of this sound like you?</p>
+            <ul className="mt-4 divide-y divide-line">
+              {s.signals.map((x) => (
+                <li key={x} className="py-4 text-[17px] leading-snug tracking-tight first:pt-0 last:pb-0">{x}</li>
+              ))}
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  );
+  const signals = (
+    <section className="wrap py-16 md:py-20">
+      <h2 className="text-h2 font-medium">{shape === 'field' ? 'Signs the data is not reaching people' : 'Signs the systems are the problem'}</h2>
+      <ul className="mt-10 grid gap-4 md:grid-cols-3">
+        {s.signals.map((sig) => (
+          <li key={sig} className="rounded-3xl border border-line bg-white p-7 text-lg leading-snug tracking-tight">{sig}</li>
+        ))}
+      </ul>
+    </section>
+  );
+  const landscape = d && <ProseSection title={`How ${inSentence(s.name)} businesses run on software`} text={d.landscape} />;
+  const uses = d && <PointsSection tinted title={`Where software pays off in ${inSentence(s.name)}`} points={d.uses} />;
+  const rules = d && <ProseSection title={`Rules that shape ${inSentence(s.name)} projects`} text={`${d.rules}\n\nUse this for planning. It is not legal advice, so confirm it with your own advisers.`} />;
+  const settle = d && <ListSection tinted={shape === 'rules'} title={`What to settle before ${aOrAn(inSentence(s.name))} ${inSentence(s.name)} project`} items={d.questions} />;
+  const disciplines = (
+    <section className="border-y border-line bg-paper2/60 py-20 md:py-24">
         <div className="wrap">
-          <h2 className="text-h2 max-w-2xl font-medium">Disciplines, combined around this problem</h2>
+          <h2 className="text-h2 max-w-2xl font-medium">What we would bring to it</h2>
           <div className="mt-12 grid gap-4 md:grid-cols-3">
             {caps.map((c, i) => (
               <Reveal key={c.slug} delay={i * 0.08}>
@@ -126,7 +144,7 @@ This is a starting list for planning, not legal advice. Confirm which obligation
                       <ul className="relative z-10 mt-5 flex flex-wrap gap-2">
                         {named.filter((n) => n.area === c.slug).map((n) => (
                           <li key={n.slug}>
-                            <Link href={`/services/${n.slug}`} className="inline-block rounded-full border border-ink/10 bg-paper/60 px-3 py-1 text-[13px] text-ink/70 transition-colors hover:border-signal hover:text-signal">
+                            <Link href={`/services/${n.slug}`} className="inline-flex min-h-[44px] items-center rounded-full border border-ink/10 bg-paper/60 px-4 py-1 text-[13px] md:min-h-0 md:px-3 text-ink/70 transition-colors hover:border-signal hover:text-signal">
                               {n.name}
                             </Link>
                           </li>
@@ -140,9 +158,9 @@ This is a starting list for planning, not legal advice. Confirm which obligation
           </div>
         </div>
       </section>
-
-      {(reading.length > 0 || related.length > 0 || posts.length > 0) && (
-        <section className="wrap py-20">
+  );
+  const further = (reading.length > 0 || related.length > 0 || posts.length > 0) && (
+    <section className="wrap py-20">
           <div className="grid gap-10 md:grid-cols-2">
             {related.length > 0 && (
               <div>
@@ -178,9 +196,9 @@ This is a starting list for planning, not legal advice. Confirm which obligation
             )}
           </div>
         </section>
-      )}
-
-      <section className="wrap py-16">
+  );
+  const about = (
+    <section className="wrap py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <h2 className="text-h2 font-medium">About {inSentence(s.name)}</h2>
@@ -190,24 +208,55 @@ This is a starting list for planning, not legal advice. Confirm which obligation
           </div>
         </div>
       </section>
+  );
+
+  // Regulated buyers start from what they may do, site and equipment businesses from where it pays, digital ones from the questions.
+  const layouts = {
+    rules: <>{plain}{rules}{settle}{landscape}{uses}{further}{about}{disciplines}</>,
+    field: <>{split}<div className="h-16" />{uses}{signals}{disciplines}{landscape}{settle}{rules}{further}{about}</>,
+    digital: <>{wide}{signals}{settle}{uses}{about}{landscape}{disciplines}{rules}{further}</>,
+  };
+
+  return (
+    <>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: s.title,
+            serviceType: `Software, data and AI engineering for ${inSentence(s.name)}`,
+            description: s.problem,
+            url: `${BASE}/sectors/${s.slug}`,
+            audience: { '@type': 'BusinessAudience', audienceType: s.name },
+            provider: { '@type': 'Organization', name: 'Talavishiraaj Groups', url: BASE },
+            areaServed: ['United States', 'United Kingdom', 'United Arab Emirates', 'Europe', 'India'],
+          },
+          breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Sectors', path: '/sectors' }, { name: s.name, path: `/sectors/${s.slug}` }]),
+          faqLd(faqs),
+        ]}
+      />
+
+      {layouts[shape]}
 
       <section className="wrap py-12">
-        <Eyebrow className="mb-6">Other sectors</Eyebrow>
+        <Eyebrow className="mb-6">Close to this one</Eyebrow>
         <div className="flex flex-wrap gap-2">
           {sectors
-            .filter((o) => o.slug !== s.slug)
+            .filter((o) => neighbours.includes(o.slug))
             .map((o) => (
               <Link key={o.slug} href={`/sectors/${o.slug}`} className="rounded-full border border-ink/15 bg-white px-4 py-2 text-sm hover:border-signal hover:text-signal">
                 {o.name}
               </Link>
             ))}
+          <Link href="/sectors" className="px-4 py-2 text-sm text-signal hover:text-ink">All sectors</Link>
         </div>
       </section>
 
       <CtaBand
         title={`Working on something in ${inSentence(s.name)}?`}
-        body="Describe the situation and we will tell you what the work would involve, what it would cost, and whether it is worth doing at all."
-        note={<>For what work of this kind costs before anyone quotes you, see <Link href="/what-it-costs" className="underline underline-offset-4">the published market figures</Link>.</>}
+        body={note.ask}
+        note={<><Link href="/what-it-costs" className="underline underline-offset-4">What this kind of work costs</Link>, from published market figures.</>}
       />
     </>
   );

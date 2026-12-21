@@ -45,7 +45,7 @@ export function HomeHero() {
             { href: '/case-studies', t: 'Work we have done' },
             { href: '/blog', t: 'Latest from the blog' },
           ].map((l) => (
-            <Link key={l.href} href={l.href} className="inline-flex shrink-0 items-center gap-1 rounded-full border border-line bg-white px-4 py-2 text-ink/80 transition-colors hover:border-signal/40 hover:text-signal">
+            <Link key={l.href} href={l.href} className="inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-full border border-line bg-white px-4 py-2 text-ink/80 transition-colors hover:border-signal/40 hover:text-signal">
               {l.t} <ArrowUpRight className="h-3.5 w-3.5" />
             </Link>
           ))}
@@ -131,7 +131,7 @@ export function ProblemPicker() {
                   <div className="p-8">
                     <div className="eyebrow text-muted">{c.name}</div>
                     <p className="mt-4 text-lg leading-relaxed text-ink/80">{p.d}</p>
-                    <Link href={`/services/${c.slug}`} className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-signal hover:text-ink">
+                    <Link href={`/services/${c.slug}`} className="mt-3 inline-flex min-h-[44px] items-center gap-2 text-sm font-medium text-signal hover:text-ink">
                       Explore {c.name} <ArrowUpRight className="h-4 w-4" />
                     </Link>
                   </div>
@@ -230,7 +230,7 @@ export function CapabilityBento({ named = {} }: { named?: Record<string, { slug:
                     <ul className="relative z-10 mt-5 flex flex-wrap gap-2">
                       {(named[c.slug] ?? []).map((s) => (
                         <li key={s.slug}>
-                          <Link href={`/services/${s.slug}`} className="inline-block rounded-full border border-ink/10 bg-paper/60 px-3 py-1 text-[13px] text-ink/70 transition-colors hover:border-signal hover:text-signal">
+                          <Link href={`/services/${s.slug}`} className="inline-flex min-h-[44px] items-center rounded-full border border-ink/10 bg-paper/60 px-4 py-1 text-[13px] md:min-h-0 md:px-3 text-ink/70 transition-colors hover:border-signal hover:text-signal">
                             {s.name}
                           </Link>
                         </li>
@@ -303,7 +303,7 @@ export function WorkRail() {
           <div>
             <h2 className="text-h2 max-w-2xl font-medium">Engagements, described in full</h2>
           </div>
-          <Link href="/case-studies" className="inline-flex shrink-0 items-center gap-2 text-[15px] font-medium">
+          <Link href="/case-studies" className="inline-flex min-h-[44px] shrink-0 items-center gap-2 text-[15px] font-medium">
             <span className="link-u">All case studies</span> <ArrowUpRight className="h-4 w-4" />
           </Link>
         </div>
@@ -322,7 +322,7 @@ export function WorkRail() {
                 <div className="eyebrow mt-2 text-muted">{c.metric.label}</div>
                 <h3 className="mt-8 text-2xl font-medium leading-tight tracking-tight">{c.title}</h3>
                 <p className="mt-3 text-[15px] text-muted">{c.dek}</p>
-                <div className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-signal">
+                <div className="mt-3 inline-flex min-h-[44px] items-center gap-2 text-sm font-medium text-signal">
                   Read the engagement <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </div>
               </div>

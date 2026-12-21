@@ -38,7 +38,7 @@ sources:
 
 AI chatbot cost for business depends less on the headline price than on the unit you are billed by: seats, resolutions or conversations. We took the public price lists from Intercom, Zendesk and Salesforce, added a custom build priced on OpenAI's token rates, and ran all four through the same three companies. At 5,000 chats a month the gap between the cheapest and dearest option is more than six times.
 
-Every number below is a list price from a page we opened or our own arithmetic on those prices, labeled as ours. List prices are a ceiling: large buyers negotiate, and none of this replaces a quote.
+These are list prices, and large buyers pay less. Where a figure is our own arithmetic rather than a vendor's, the text says so and shows the working, so you can swap in your own volumes.
 
 ## What the vendors actually charge
 
@@ -66,18 +66,17 @@ We priced three US companies with the same shape: half of all chats resolved by 
 [ { "value": "1,000", "label": "Chats a month, 2 support staff (small)" }, { "value": "5,000", "label": "Chats a month, 5 support staff (mid-size)" }, { "value": "20,000", "label": "Chats a month, 15 support staff (large)" }, { "value": "50%", "label": "Share resolved by the AI in every case (our assumption)" } ]
 ```
 
-The inputs for each option:
+Take the mid-size company on Intercom. Five Advanced seats at $85 come to $425, and 2,500 resolved chats at $0.99 add $2,475, which makes $2,900. The same company on Zendesk pays $575 for five Suite Professional agents, gets 50 resolutions included, and pays $1.50 for each of the other 2,450: $4,250 in all.
 
-- Intercom: Advanced seats at $85, plus $0.99 for each AI resolution.
-- Zendesk: Suite Professional at $115 per agent, which includes 10 resolutions per agent a month, then $1.50 each on a committed plan.
-- Salesforce: the AI fee only, since Service Cloud seats are quoted separately. Conversations at $2 for every chat; Flex Credits at three actions per chat, which is our assumption.
-- Custom build: $75,000 upfront, the middle of the $30,000 to $120,000 range Tidio's [November 2026 price survey](https://www.tidio.com/blog/chatbot-pricing/) gives for "an AI chatbot that answers from your own content". We spread it over 36 months ($2,083 a month), add 15% a year for maintenance ($938 a month, the low end of Tidio's 15% to 20%), plus model fees and $19 helpdesk seats for the staff.
+Salesforce is harder to compare, because Service Cloud seats are quoted separately. We counted the AI fee alone, at $2 for every chat on one meter and three actions per chat on the other. Three is our guess for an order status question.
+
+The custom build starts from $75,000, the middle of the $30,000 to $120,000 that Tidio's [November 2026 price survey](https://www.tidio.com/blog/chatbot-pricing/) gives for "an AI chatbot that answers from your own content". Spread over 36 months that is $2,083. Maintenance at 15% a year, the low end of Tidio's range, is another $938. Five helpdesk seats at $19 and the model fees make up the rest.
 
 For model fees we assumed a chat has six AI replies, each reading 4,000 tokens (instructions, retrieved help articles and the chat so far) and writing 300. On GPT-6.2 Sol that is 24,000 input tokens at $2 per million ($0.048) and 1,800 output tokens at $10 per million ($0.018), so about $0.066 a chat. The custom bot pays that on every chat, resolved or not. Hosting, monitoring and logging are left out, so the custom figures are a floor.
 
 ## What does an AI chatbot cost a month?
 
-At 5,000 chats a month, our model puts Intercom at about $2,900, Zendesk at $4,250, a custom build at $3,450 and Salesforce at $1,500 or $10,000 depending on the meter. The chart shows the mid-size company.
+The mid-size company first, because that is where the options are closest together. Salesforce appears twice: the two bars are the same product on two different meters.
 
 ```chart
 { "title": "Monthly cost at 5,000 chats, half resolved by AI", "unit": "$", "data": [ { "label": "Salesforce, Flex Credits (AI fee only)", "value": 1500 }, { "label": "Intercom Fin, 5 Advanced seats", "value": 2900 }, { "label": "Custom build, $75,000 over 3 years", "value": 3446 }, { "label": "Zendesk Suite Professional, 5 agents", "value": 4250 }, { "label": "Salesforce, Conversations (AI fee only)", "value": 10000 } ], "highlight": 1, "note": "Our calculation from the vendors' published US list prices, 29 November 2026" }
@@ -96,15 +95,30 @@ The full grid, all in dollars a month:
 
 Our calculation. Zendesk's included resolutions (10 per agent a month on Professional) are taken off before the per-resolution fee.
 
-The grid shows three patterns. Intercom and Zendesk stay at a dollar or more per resolution at every size: Intercom works out at $1.33 per AI resolution for the small company and $1.12 for the large one.
+Read the Intercom row and the custom row together. Intercom grows almost in step with chats, from $665 to $11,175. The custom bot goes from $3,125 to $4,626 for twenty times the work, since tokens cost cents and nearly everything else was paid upfront. At 1,000 chats that makes it a poor buy, at $6.25 for each chat it closes. At 20,000 it is $0.46.
 
-The custom build barely moves with volume, because tokens cost cents and the build is a fixed cost: $6.25 per resolution at 1,000 chats, $0.46 at 20,000. And the two Salesforce meters differ by a factor of almost seven for short chats, so picking the meter is a bigger decision than picking the vendor.
+Salesforce is the odd one out. Short chats cost almost seven times more on the conversation meter than on Flex Credits, so agree the meter before you compare Salesforce with anybody else.
+
+## What happens if the bot resolves fewer chats?
+
+This is the part the price pages leave out: on a per-resolution plan, a better bot costs you more. We ran the mid-size company again at three resolution rates and changed nothing else.
+
+| Option, 5,000 chats a month | 30% resolved | 50% resolved | 70% resolved |
+| --- | --- | --- | --- |
+| Intercom Fin (Advanced) | $1,910 | $2,900 | $3,890 |
+| Zendesk Suite Professional, committed | $2,750 | $4,250 | $5,750 |
+| Custom build on GPT-6.2 Sol | $3,446 | $3,446 | $3,446 |
+| Salesforce Conversations (AI fee only) | $10,000 | $10,000 | $10,000 |
+
+Our calculation, same inputs as above.
+
+With a weak bot the vendor shares the disappointment, because you pay less when it closes less. Your own build costs the same whether it works or not. Set the bills equal and the build only beats Intercom once the bot closes about 61% of chats, and Zendesk once it closes about 39%. If nobody can tell you which side of those lines you will land on, rent for a quarter and find out.
 
 ## When is building your own chatbot cheaper?
 
-In our model a custom build overtakes Intercom somewhere above 5,000 chats a month, and Zendesk somewhere below it. Under 2,000 chats a month, renting wins easily, because the build costs more than $3,000 a month before it answers a single question.
+Later than most build quotes suggest. Holding the bot at 50%, the custom build passes Zendesk before 5,000 chats a month and Intercom some way after it. Under 2,000 chats there is no contest: the build costs more than $3,000 a month before it answers anyone.
 
-Tidio's own break-even, on a $90,000 build, lands at "roughly 2,600 to 10,000 AI conversations a month". Our numbers sit inside that range. Both models rest on one condition that is easy to miss: the custom bot has to resolve as many chats as the vendor's bot. If your build resolves 35% where Fin resolves 50%, the extra 15% goes to staff, and the saving can vanish.
+Tidio worked out its own break-even on a $90,000 build and landed at "roughly 2,600 to 10,000 AI conversations a month", and our figures fall inside that. Both sums assume the custom bot closes as many chats as the vendor's. Suppose yours manages 35% where Fin manages 50%. The missing 15% goes back to your staff, and the saving can go with it.
 
 The vendors sell a resolution rate tuned across thousands of customers. A build is a bet that you can match it on your data. Our post on [prebuilt AI agents versus a custom build](/blog/prebuilt-ai-agents-vs-custom) goes through the non-cost reasons, such as owning the data and the actions the bot can take, and the [build vs buy guide](/build-vs-buy) covers the decision more widely.
 
@@ -114,7 +128,7 @@ Each vendor fee buys back a couple of minutes of staff time. The Bureau of Labor
 
 Applying that 70% to the representative's wage (our assumption, since the survey does not break out this job) gives a loaded cost of about $30.76 an hour, or $0.51 a minute. At that rate, Intercom's $0.99 pays for itself if the bot saves just under two minutes of staff time. Zendesk needs about 2.9 minutes on a committed plan and 3.9 on pay as you go. Salesforce's $2 also works out at about 3.9 minutes, with a catch: you pay it on the chats the bot fails to resolve too.
 
-Our decision rule: time your team on the chats the bot would handle, such as order status or password resets. Above about four minutes each, every per-resolution price above beats staff time. Under two minutes, the case rests on speed and out-of-hours cover, not cost.
+So time your team on the chats a bot would take, such as order status or password resets. If each one takes more than about four minutes, every per-resolution price above beats staff time. If they are done in under two, buy the bot for speed and out-of-hours cover, or do not buy it.
 
 To turn that into a payback period, use our [ROI and payback calculator](/resources/roi-payback-calculator), and see [how to measure AI ROI](/blog/how-to-measure-ai-roi) for why time saved is not money saved until the hours go somewhere useful.
 
@@ -126,23 +140,19 @@ Salesforce publishes local prices: £1.60 or €2 per conversation and £400 or 
 
 In the EU, Article 50 of the AI Act says people must be told they are talking to an AI system unless it is obvious, and the [text of Article 50 published at artificialintelligenceact.eu](https://artificialintelligenceact.eu/article/50/) lists this as applying from 2 August 2026. A custom build has to include that disclosure itself. In the UK and the UAE the cost decision is the same; ask each vendor which data regions it stores transcripts in.
 
-## What should you do differently?
-
-Model your own chat volume before any vendor demo. Pull three months of chats, sort them by topic, and count how many a bot could close alone. That number decides most of this.
+## Before you book a vendor demo
 
 ```steps
-["Count your monthly chats and how many are repeat questions a bot could close", "Time how long staff take on those chats, then compare with the per-resolution prices above", "Price two vendors on their exact billing unit, using your numbers, not their calculator defaults", "Run a 60 day pilot with a spending cap and measure the resolution rate on your own data", "Consider a custom build only if volume is above about 5,000 chats a month or the data cannot leave your systems"]
+["Count three months of chats and mark the repeat questions a bot could close alone", "Time how long staff spend on those", "Price two vendors on their own billing unit with your numbers", "Pilot for 60 days with a spending cap, and measure the resolution rate yourself", "Only then ask for a build quote, and only if volume is above about 5,000 chats or the data cannot leave your systems"]
 ```
 
-Questions to ask any vendor before you sign:
+In the demo, get the billing unit in writing first: what counts as a resolution, where you can see each one, and how you dispute it. Then ask for the rate customers in your industry reached in their first 90 days, and for one of them to call.
 
-1. What exactly counts as a billable resolution or conversation, and how do I see and dispute each one?
-2. What resolution rate do customers in my industry reach in the first 90 days, and can I speak to one?
-3. Can I set a hard monthly spending cap, and what does the bot do when it is reached?
-4. Which language model runs underneath, and what happens to my price when you change it?
-5. Where are transcripts stored, who can read them, and what is your breach notice period? (The [1Password breach disclosed on 25 November](/blog/1password-breach) and the [Fireworks AI incident](/blog/fireworks-ai-breach-ai-vendor-security) are good reasons to ask.)
+Two contract points are easy to miss. One is a hard monthly cap, including what the bot does when it hits it. The other is your price if the vendor changes the language model underneath.
 
-Red flags: a quote that only shows seats, a resolution rate promised before the vendor has seen your data, and no way to export your knowledge base and chat history if you leave.
+Ask where transcripts are stored, who can read them and how fast you would hear about a breach. The [1Password breach disclosed on 25 November](/blog/1password-breach) and the [Fireworks AI incident](/blog/fireworks-ai-breach-ai-vendor-security) show why that belongs in the contract and not in a sales call.
+
+Walk away from a quote that shows only seats, from a resolution rate promised before anyone has seen your data, and from a contract with no way to export your help content and chat history.
 
 For the wider budget, including the integration work these price lists leave out, read [what AI integration costs](/insights/what-ai-integration-costs) or try the [AI integration cost calculator](/resources/ai-integration-cost-calculator). Online retailers, where order and delivery questions fill the chat queue, can also see our [ecommerce sector page](/sectors/ecommerce).
 
@@ -150,4 +160,4 @@ For the wider budget, including the integration work these price lists leave out
 
 Export last quarter's chats and tag a few hundred by hand. You are looking for the share a bot could close alone, and the minutes your staff spend on those chats today. With both, the grid above turns into your own budget in an afternoon.
 
-Most teams below 2,000 chats a month can stop there and rent. Above that, test the resolution rate in a pilot before you price a build, because the whole case for building rests on it. When a build does win, the bot, the help content and the helpdesk link need one owner, which is how our [AI and automation team](/services/artificial-intelligence-and-automation) takes it on. If the choice is still open, [Prism](/products) settles it before money is committed.
+Below 2,000 chats a month, most teams can stop there and rent. When a build does win, the bot, the help content and the helpdesk link need one owner, which is how our [AI and automation team](/services/artificial-intelligence-and-automation) takes it on. If the choice is still open, [Prism](/products) settles it before money is committed.

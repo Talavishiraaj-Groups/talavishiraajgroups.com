@@ -11,6 +11,7 @@ import { CtaBand, Eyebrow } from '@/components/ui';
 import { JsonLd, articleLd, breadcrumbLd, faqLd } from '@/lib/schema';
 import { withLegacySeo } from '@/lib/seo';
 import { getPosts } from '@/lib/blog';
+import { serviceBySlug } from '@/content/service-catalog';
 import { ReadNudge } from '@/components/ReadNudge';
 
 // Hand-picked next reads for each insight: the blog posts and the calculator on the same decision.
@@ -37,6 +38,25 @@ const NEXT: Record<string, { posts: string[]; tool?: { href: string; label: stri
   'how-to-evaluate-an-ai-consulting-firm': { posts: ['how-to-measure-ai-roi', 'prebuilt-ai-agents-vs-custom', 'freelance-developer-vs-agency'], tool: AI },
 };
 
+/** The one service page each guide hands over to, so the guide explains the decision and the service page sells the work. */
+const SERVICE: Record<string, string> = {
+  'why-ai-prototypes-stall-before-production': 'ai-prototype-to-production',
+  'when-workflow-automation-is-worth-engineering': 'workflow-automation',
+  'do-you-need-data-engineering': 'data-engineering',
+  'what-ai-integration-costs': 'ai-chatbot-development',
+  'what-is-ai-readiness': 'ai-strategy-and-use-case-assessment',
+  'what-is-vendor-lock-in': 'web-application-development',
+  'why-ai-projects-fail': 'ai-strategy-and-use-case-assessment',
+  'how-to-choose-a-software-development-partner': 'dedicated-engineering-team',
+  'legacy-system-modernization': 'legacy-system-modernization',
+  'supply-chain-visibility': 'operations-dashboards',
+  'healthcare-interoperability': 'api-and-systems-integration',
+  'iot-device-management': 'iot-and-embedded-development',
+  'erp-integration': 'api-and-systems-integration',
+  'document-processing-automation': 'document-processing-automation',
+  'how-to-evaluate-an-ai-consulting-firm': 'ai-strategy-and-use-case-assessment',
+};
+
 export function generateStaticParams() {
   return insights.map((i) => ({ slug: i.slug }));
 }
@@ -54,6 +74,7 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
   const cap = capabilityByName(a.category);
   const toc = a.sections.map((s) => ({ id: slugify(s.heading), label: s.heading }));
   const plan = NEXT[a.slug];
+  const service = serviceBySlug(SERVICE[a.slug] ?? '');
   const posts = getPosts();
   const reads = (plan?.posts ?? []).map((slug) => posts.find((p) => p.slug === slug)).filter((p): p is NonNullable<typeof p> => !!p);
   const more = insights.filter((x) => x.slug !== a.slug && x.category === a.category).slice(0, 3);
@@ -153,7 +174,15 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
                   </ul>
                 </nav>
               )}
-              {cap && (
+              {service ? (
+                <div className="mt-16 rounded-3xl border border-line bg-paper2/60 p-8">
+                  <p className="mb-3 text-[13px] text-muted">If you want this done</p>
+                  <Link href={`/services/${service.slug}`} className="text-xl font-medium tracking-tight hover:text-signal">
+                    {service.name} →
+                  </Link>
+                  <p className="mt-2 text-[15px] text-muted">{service.short}</p>
+                </div>
+              ) : cap && (
                 <div className="mt-16 rounded-3xl border border-line bg-paper2/60 p-8">
                   <Eyebrow className="mb-3">Where this work sits</Eyebrow>
                   <Link href={`/services/${cap.slug}`} className="text-xl font-medium tracking-tight hover:text-signal">

@@ -1,3 +1,5 @@
+import { serviceNotes } from './service-notes';
+
 /**
  * Named services, one page each at /services/<slug>, grouped under the six capability areas.
  * Buyers and AI assistants search for the exact service ("website development", "AEO"), not for our
@@ -36,12 +38,8 @@ const AIC = { href: '/resources/ai-integration-cost-calculator', label: 'AI inte
 const ROI = { href: '/resources/roi-payback-calculator', label: 'ROI and payback calculator' };
 const READY = { href: '/resources/ai-production-readiness-checklist', label: 'AI production readiness checklist' };
 
-const costFaq = (what: string, post?: string) => ({
-  q: `How much does ${what} cost?`,
-  a: post
-    ? `It depends on scope, integrations and how much already exists. Our published guide gives market ranges from sources we checked, and once you describe the work we reply with how we would approach it and what drives the cost in your case.`
-    : `It depends on scope, integrations and how much already exists. Describe the work and we reply with how we would approach it and what drives the cost in your case. We do not publish a fixed price because two projects with the same name rarely have the same scope.`,
-});
+/** Each answer is written for its own service, in service-notes.ts. */
+const costFaq = (slug: string, what: string) => ({ q: `How much does ${what} cost?`, a: serviceNotes[slug].cost! });
 
 export const services: Service[] = [
   // Software and systems engineering
@@ -67,7 +65,7 @@ export const services: Service[] = [
       'The site is slow on phones or hard for your team to update',
     ],
     faqs: [
-      costFaq('a business website'),
+      costFaq('website-development', 'a business website'),
       { q: 'Do you only build the site, or also help it get found?', a: 'Both. The structure, technical SEO and answer-ready content are part of the build, and we can run search and AI visibility work afterwards if you want it.' },
       { q: 'Can we see a site you built?', a: 'Yes. This website is ours, built and run by us, and the case study shows its Google impressions growing about 12 times in two weeks.' },
     ],
@@ -98,7 +96,7 @@ export const services: Service[] = [
       'An off the shelf tool covers 70 percent of the need and the rest is workarounds',
     ],
     faqs: [
-      costFaq('a custom web application', 'yes'),
+      costFaq('web-application-development', 'a custom web application'),
       { q: 'Should we build or buy?', a: 'Buy when a product fits most of the process and you can live with its limits. Build when the process is what sets you apart or the workarounds cost more than the build. Our build versus buy guide sets out the test.' },
     ],
     posts: ['freelance-developer-vs-agency', 'logistics-software-development-cost', 'healthcare-software-development-cost'],
@@ -126,7 +124,7 @@ export const services: Service[] = [
       'Your current app is slow, crashes or is hard to update',
     ],
     faqs: [
-      costFaq('a mobile app', 'yes'),
+      costFaq('mobile-app-development', 'a mobile app'),
       { q: 'Do you build apps for hardware products?', a: 'Yes. Companion apps for connected devices sit with our product engineering work, so the firmware, the cloud side and the app are designed together.' },
     ],
     posts: ['healthcare-software-development-cost', 'hardware-prototype-cost'],
@@ -154,7 +152,7 @@ export const services: Service[] = [
       'A previous prototype cannot be extended and needs a sound base',
     ],
     faqs: [
-      costFaq('an MVP', 'yes'),
+      costFaq('mvp-development', 'an MVP'),
       { q: 'Should we hire a freelancer or an agency for an MVP?', a: 'A freelancer can be right for a narrow, well defined build. An agency fits when design, back end, integrations and later support all matter. Our comparison sets out the trade offs.' },
     ],
     posts: ['freelance-developer-vs-agency', 'how-to-choose-a-product-development-firm'],
@@ -182,7 +180,7 @@ export const services: Service[] = [
       'Nobody knows which system holds the right number',
     ],
     faqs: [
-      costFaq('ERP or systems integration', 'yes'),
+      costFaq('api-and-systems-integration', 'ERP or systems integration'),
       { q: 'Is the connector the hard part?', a: 'Rarely. Process mismatch and unclear data ownership cause most overruns, and both are visible before work starts, which is why we map them first.' },
     ],
     posts: ['erp-integration-cost', 'erp-implementation-mistakes', 'data-migration-risks'],
@@ -211,7 +209,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'What are the most common ERP mistakes?', a: 'Vague goals, dirty data, rushed timelines, heavy customization, thin testing and too little change management. Our guide lists each with the fix and the phase where it is cheapest to catch.' },
-      costFaq('ERP integration', 'yes'),
+      costFaq('crm-and-erp-implementation', 'ERP integration'),
     ],
     posts: ['erp-implementation-statistics', 'erp-implementation-mistakes', 'erp-integration-cost', 'data-migration-risks'],
     insights: ['erp-integration', 'legacy-system-modernization'],
@@ -240,7 +238,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Do we need data engineering or just a reporting tool?', a: 'If your data already sits in one or two clean systems, a reporting tool is often enough. Pipelines earn their cost when many sources must be joined, cleaned and refreshed reliably. Our insight sets out the test.' },
-      costFaq('data engineering'),
+      costFaq('data-engineering', 'data engineering'),
     ],
     posts: ['data-migration-risks', 'how-to-measure-ai-roi'],
     insights: ['do-you-need-data-engineering', 'supply-chain-visibility'],
@@ -268,7 +266,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'What makes a migration fail?', a: 'Unclean data, an untested cutover and no exit plan in the contract. Our data migration risks post walks through a public failure and the go-live checks that prevent it.' },
-      costFaq('legacy modernization'),
+      costFaq('legacy-system-modernization', 'legacy modernization'),
     ],
     posts: ['technical-debt-cost', 'technical-debt-statistics', 'data-migration-risks', 'microsoft-365-outage-teardown'],
     insights: ['legacy-system-modernization', 'what-is-vendor-lock-in'],
@@ -296,7 +294,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'What should we ask an AI vendor before sharing data?', a: 'Where data is stored and for how long, whether it trains models, who can access it, and how they will tell you about a breach. Our post on AI vendor security sets out the full list.' },
-      costFaq('a security review'),
+      costFaq('application-security', 'a security review'),
     ],
     posts: ['fireworks-ai-breach-ai-vendor-security', '1password-breach', 'bazaarvoice-third-party-data-breach', 'ai-agent-security-risks'],
     insights: ['what-is-vendor-lock-in'],
@@ -382,7 +380,7 @@ export const services: Service[] = [
       'An off the shelf bot gives wrong or generic answers',
     ],
     faqs: [
-      costFaq('an AI chatbot', 'yes'),
+      costFaq('ai-chatbot-development', 'an AI chatbot'),
       { q: 'Which model should we use?', a: 'The cheapest one that passes your own test questions. Our model comparisons show how the price gap between tiers changes the answer.' },
     ],
     posts: ['ai-chatbot-cost-for-business', 'gpt-6-2-astra-vs-sol', 'qwen4-max-for-business'],
@@ -441,7 +439,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Is accuracy the right metric?', a: 'No. The cost of an undetected error is. Ninety five percent accuracy is fine for routing and unacceptable for posting payments without review. Our insight explains why.' },
-      costFaq('document automation'),
+      costFaq('document-processing-automation', 'document automation'),
     ],
     posts: ['how-to-measure-ai-roi'],
     insights: ['document-processing-automation', 'when-workflow-automation-is-worth-engineering'],
@@ -469,7 +467,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Do we have enough data?', a: 'It depends on the question. We check volume, history and quality first and tell you plainly if a simpler method will do as well.' },
-      costFaq('a machine learning model'),
+      costFaq('machine-learning-and-forecasting', 'a machine learning model'),
     ],
     posts: ['predictive-maintenance-cost-savings', 'how-to-measure-ai-roi'],
     insights: ['what-is-ai-readiness', 'do-you-need-data-engineering'],
@@ -498,7 +496,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'How do we know it will work?', a: 'We test on your own images first, against the accuracy and error cost you set, and report the result before you commit to a build.' },
-      costFaq('computer vision'),
+      costFaq('computer-vision', 'computer vision'),
     ],
     insights: ['why-ai-prototypes-stall-before-production', 'what-is-ai-readiness'],
     tool: AIC,
@@ -525,7 +523,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Why do AI prototypes stall?', a: 'Usually missing evaluation, no owner for the output, and no plan for the cases the model gets wrong. Our insight and readiness checklist cover each.' },
-      costFaq('taking a prototype to production'),
+      costFaq('ai-prototype-to-production', 'taking a prototype to production'),
     ],
     posts: ['ai-agent-security-risks', 'how-to-measure-ai-roi'],
     insights: ['why-ai-prototypes-stall-before-production', 'why-ai-projects-fail'],
@@ -555,7 +553,7 @@ export const services: Service[] = [
       'Several suppliers each own a piece and nobody owns the whole',
     ],
     faqs: [
-      costFaq('a hardware prototype', 'yes'),
+      costFaq('hardware-product-development', 'a hardware prototype'),
       { q: 'How do we choose a product development firm?', a: 'Check that they cover mechanical, electronics, firmware and software, ask how they hand over to manufacturing, and ask for a stage by stage plan. Our guide lists the questions.' },
     ],
     posts: ['hardware-prototype-cost', 'how-to-choose-a-product-development-firm'],
@@ -583,7 +581,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'What goes wrong with IoT at scale?', a: 'Updates, provisioning and support for devices nobody can reach physically. Our insight on device management covers what to plan before launch.' },
-      costFaq('an IoT product', 'yes'),
+      costFaq('iot-and-embedded-development', 'an IoT product'),
     ],
     posts: ['hardware-prototype-cost', 'predictive-maintenance-cost-savings'],
     insights: ['iot-device-management'],
@@ -610,7 +608,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Is a feasibility study the same as Prism?', a: 'Prism is our diagnostic for when you are not sure what problem to solve. A feasibility study answers a specific technical question once the problem is clear.' },
-      costFaq('a feasibility study'),
+      costFaq('research-and-feasibility-studies', 'a feasibility study'),
     ],
     posts: ['anthropic-encryption-post-quantum', 'how-to-choose-a-product-development-firm'],
     insights: ['what-is-ai-readiness'],
@@ -639,7 +637,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Why not just buy new software?', a: 'Because a new system inherits a broken process. Fixing data, ownership and handoffs first is often cheaper and makes any later software work.' },
-      costFaq('process redesign'),
+      costFaq('process-redesign', 'process redesign'),
     ],
     posts: ['erp-implementation-mistakes'],
     insights: ['when-workflow-automation-is-worth-engineering'],
@@ -667,7 +665,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Do we need a data warehouse first?', a: 'Not always. If the data sits in a few clean tools, a dashboard can connect directly. Our data engineering insight explains when pipelines are worth it.' },
-      costFaq('operations dashboards'),
+      costFaq('operations-dashboards', 'operations dashboards'),
     ],
     posts: ['how-to-measure-ai-roi'],
     insights: ['do-you-need-data-engineering', 'supply-chain-visibility'],
@@ -695,7 +693,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Where should an AI policy start?', a: 'With what data may go into which tools, who approves new tools, and which actions an AI may take without a person. Our posts on AI agent liability and security cover the detail.' },
-      costFaq('a governance framework'),
+      costFaq('governance-and-risk-frameworks', 'a governance framework'),
     ],
     posts: ['ai-agent-liability', 'ai-agent-security-risks', 'microsoft-365-outage-teardown'],
     insights: ['what-is-vendor-lock-in'],
@@ -776,7 +774,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'What should we fix first?', a: 'Usually who you target and how fast you follow up. Volume rarely fixes a weak definition of the ideal customer.' },
-      costFaq('a demand generation system'),
+      costFaq('demand-generation-and-outbound', 'a demand generation system'),
     ],
     caseStudy: 'ai-led-outbound-growth-engine',
   },
@@ -802,7 +800,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Which CRM should we use?', a: 'The one your team will keep updated. We compare options against your sales process and integrations before recommending one.' },
-      costFaq('CRM setup'),
+      costFaq('crm-and-revenue-operations', 'CRM setup'),
     ],
     caseStudy: 'ai-led-outbound-growth-engine',
   },
@@ -828,7 +826,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Do you do the research or the setup?', a: 'Both. The research shapes the plan, and the plan covers the operating and compliance groundwork, coordinated with your legal and tax advisers.' },
-      costFaq('market entry planning'),
+      costFaq('market-entry-planning', 'market entry planning'),
     ],
   },
 
@@ -855,7 +853,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'In house, agency or embedded team?', a: 'Hire for work that never ends, use an agency for defined projects, and embed a team when you need capacity inside your own process. Our in house versus agency guide sets out the trade offs.' },
-      costFaq('a dedicated team'),
+      costFaq('dedicated-engineering-team', 'a dedicated team'),
     ],
     posts: ['freelance-developer-vs-agency'],
     insights: ['how-to-choose-a-software-development-partner'],
@@ -882,7 +880,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Can you take over a project that is already late?', a: 'Yes. We start with a short review of scope, plan and contracts, then reset milestones with the vendors on the facts.' },
-      costFaq('delivery management'),
+      costFaq('delivery-and-vendor-management', 'delivery management'),
     ],
     posts: ['erp-implementation-mistakes', 'data-migration-risks'],
     insights: ['how-to-choose-a-software-development-partner'],
@@ -909,7 +907,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'What should we check before go-live?', a: 'Reconciled data counts, tested rollback, trained users and a funded support period. Our data migration risks post lists the go-live checks.' },
-      costFaq('a system rollout'),
+      costFaq('system-rollout-and-migration', 'a system rollout'),
     ],
     posts: ['data-migration-risks', 'erp-implementation-mistakes'],
     insights: ['legacy-system-modernization'],

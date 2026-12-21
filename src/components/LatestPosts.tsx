@@ -12,7 +12,7 @@ export function LatestPosts({ title = 'From the blog', count = 3 }: { title?: st
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <h2 className="text-h2 font-medium">{title}</h2>
-          <Link href="/blog" className="inline-flex items-center gap-2 text-[15px] font-medium transition-colors hover:text-signal">
+          <Link href="/blog" className="inline-flex min-h-[44px] items-center gap-2 text-[15px] font-medium transition-colors hover:text-signal">
             All posts <ArrowUpRight className="h-4 w-4" />
           </Link>
         </div>

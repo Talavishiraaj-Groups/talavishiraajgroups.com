@@ -10,6 +10,7 @@ import { AuthorBox } from '@/components/AuthorBox';
 import { SubscribeBox } from '@/components/SubscribeBox';
 import { formatDate, getPost, getPosts, localVersionsOf } from '@/lib/blog';
 import { AUTHOR, authorLd } from '@/lib/author';
+import { kindOf, type PostKind } from '@/lib/post-kind';
 import { withLegacySeo } from '@/lib/seo';
 import { serviceBySlug } from '@/content/service-catalog';
 
@@ -163,19 +164,11 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     ],
   };
 
-  return (
-    <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={ld(article)} />
-      {faq && <script type="application/ld+json" dangerouslySetInnerHTML={ld(faq)} />}
-      <script type="application/ld+json" dangerouslySetInnerHTML={ld(crumbs)} />
-      <ReadingProgress />
-      <article>
-        {/* Built so a visitor from search sees the title and the answer on the first screen, with nothing animating in. */}
-        <header className="pt-28 md:pt-40">
-          <div className="wrap">
-            <Crumbs items={[{ href: '/blog', label: 'Blog' }, { label: p.tags[0] || 'Post' }]} />
-            <h1 className="mt-8 max-w-5xl text-h1 font-medium md:mt-10">{p.title}</h1>
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-muted">
+  const kind = kindOf(p);
+  const tool = toolFor(p.html, p.tags);
+
+  const byline = (
+    <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-muted">
               {p.author === 'Dhiraj T H' ? (
                 <Link href={AUTHOR.path} rel="author" className="inline-flex items-center gap-2 text-ink hover:text-signal">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -194,41 +187,95 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 </Link>
               ))}
             </div>
-            {p.answer && (
-              <div className="mt-8 max-w-3xl rounded-3xl border border-line bg-white p-6 md:mt-10 md:p-8">
-                <p className="text-[13px] text-signal">The short answer</p>
-                <p className="mt-3 text-[clamp(1.05rem,1.6vw,1.35rem)] leading-relaxed tracking-tight">{p.answer}</p>
-              </div>
+  );
+  const answerCard = p.answer && (
+    <div className="rounded-3xl border border-line bg-white p-6 md:p-8">
+      <p className="text-[13px] text-signal">The short answer</p>
+      <p className="mt-3 text-[clamp(1.05rem,1.6vw,1.35rem)] leading-relaxed tracking-tight">{p.answer}</p>
+    </div>
+  );
+  const cover = (
+    <div className="overflow-hidden rounded-[28px] border border-line">
+      <BlogCover post={p} />
+    </div>
+  );
+  const crumbTrail = <Crumbs items={[{ href: '/blog', label: 'Blog' }, { label: p.tags[0] || 'Post' }]} />;
+
+  // Each kind opens on the thing its reader came for. The title and the answer stay on the first screen in all of them.
+  const headers: Record<PostKind, React.ReactNode> = {
+    guide: (
+      <div className="wrap">
+        {crumbTrail}
+        <h1 className="mt-8 max-w-5xl text-h1 font-medium md:mt-10">{p.title}</h1>
+        <div className="mt-8">{byline}</div>
+        <div className="mt-8 max-w-3xl md:mt-10">{answerCard}</div>
+        <div className="mt-10 md:mt-12">{cover}</div>
+      </div>
+    ),
+    cost: (
+      <div className="wrap">
+        {crumbTrail}
+        <div className="mt-8 grid gap-10 md:mt-10 lg:grid-cols-12 lg:items-start">
+          <div className="lg:col-span-7">
+            <h1 className="text-h1 font-medium">{p.title}</h1>
+            <div className="mt-8">{byline}</div>
+            <div className="mt-8">{answerCard}</div>
+          </div>
+          <div className="lg:col-span-5">
+            {cover}
+            {tool && (
+              <Link href={tool.href} className="group mt-4 flex items-start justify-between gap-4 rounded-3xl border border-line bg-white p-6 transition-colors hover:border-signal">
+                <span>
+                  <span className="block text-[17px] font-medium tracking-tight group-hover:text-signal">Work out your own number</span>
+                  <span className="mt-1 block text-[14px] leading-relaxed text-muted">{tool.label}, free and without sign-up.</span>
+                </span>
+                <ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-ink/40 group-hover:text-signal" />
+              </Link>
             )}
           </div>
-          <div className="wrap mt-10 md:mt-12">
-            <div className="overflow-hidden rounded-[28px] border border-line">
-              <BlogCover post={p} />
-            </div>
+        </div>
+      </div>
+    ),
+    news: (
+      <div className="wrap">
+        <div className="mx-auto max-w-3xl">
+          {crumbTrail}
+          <h1 className="mt-8 text-[clamp(2rem,3.6vw,3.1rem)] font-medium leading-[1.06] tracking-[-0.035em]">{p.title}</h1>
+          {p.answer && <p className="mt-7 border-l-2 border-signal pl-5 text-[clamp(1.1rem,1.7vw,1.35rem)] leading-relaxed tracking-tight md:pl-6">{p.answer}</p>}
+          <div className="mt-8 border-y border-line py-4">{byline}</div>
+        </div>
+      </div>
+    ),
+    data: (
+      <div className="wrap">
+        {crumbTrail}
+        <div className="mt-8 overflow-hidden rounded-[28px] border border-line bg-white md:mt-10">
+          <div className="p-6 md:p-12">
+            <h1 className="max-w-4xl text-h1 font-medium">{p.title}</h1>
+            {p.answer && <p className="mt-7 max-w-3xl text-[clamp(1.05rem,1.6vw,1.3rem)] leading-relaxed tracking-tight text-ink/80">{p.answer}</p>}
+            <div className="mt-8">{byline}</div>
           </div>
-        </header>
+          <div className="flex flex-wrap gap-x-8 gap-y-2 border-t border-line bg-paper2/60 px-6 py-4 text-[14px] md:px-12">
+            {p.sources.length > 0 && <a href="#sources" className="text-signal underline-offset-4 hover:underline">{p.sources.length} sources, all linked</a>}
+            {p.faq.length > 0 && <a href="#questions" className="text-signal underline-offset-4 hover:underline">Questions people ask</a>}
+            {p.tags.includes('Statistics') && <a href="#cite" className="text-signal underline-offset-4 hover:underline">How to cite this page</a>}
+          </div>
+        </div>
+      </div>
+    ),
+  };
 
-        <div className="wrap py-14 md:py-20">
-          <div className="grid gap-12 lg:grid-cols-12">
-            <aside className="hidden lg:col-span-3 lg:block">
-              <div className="sticky top-32">
-                <p className="mb-5 text-[13px] text-muted">On this page</p>
-                <Toc items={p.toc} />
-              </div>
-            </aside>
-            <div className="min-w-0 lg:col-span-7">
-              {(() => {
-                const [first, rest] = splitBody(p.html);
-                return (
-                  <>
-                    <div className="prose-tj" dangerouslySetInnerHTML={{ __html: first }} />
-                    {rest && <AskAuthor title={p.title} tool={toolFor(p.html, p.tags)} />}
-                    {rest && <div className="prose-tj" dangerouslySetInnerHTML={{ __html: rest }} />}
-                  </>
-                );
-              })()}
+  const [first, rest] = splitBody(p.html);
+  const body = (
+    <>
+      <div className="prose-tj" dangerouslySetInnerHTML={{ __html: first }} />
+      {rest && <AskAuthor title={p.title} tool={kind === 'cost' ? undefined : tool} />}
+      {rest && <div className="prose-tj" dangerouslySetInnerHTML={{ __html: rest }} />}
+    </>
+  );
 
-              <div className="my-14 rounded-3xl bg-ink p-8 text-paper md:p-10">
+  const enquiry = (
+    <div className="my-14 rounded-3xl bg-ink p-8 text-paper md:p-10">
                 <p className="text-2xl font-medium tracking-tight">{closer?.title ?? 'Have a decision like this on the table?'}</p>
                 <p className="mt-3 max-w-lg text-[15px] leading-relaxed text-paper/65">{closer?.body ?? 'Describe the situation and we will tell you how we would approach it.'}</p>
                 <div className="mt-7 flex flex-wrap gap-3">
@@ -267,9 +314,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                   ) : null;
                 })()}
               </div>
-
-              {related.length > 0 && (
-                <nav aria-label="Read next" className="mb-14">
+  );
+  const readNext = related.length > 0 && (
+    <nav aria-label="Read next" className="mb-14">
                   <p className="text-[13px] text-muted">Read next</p>
                   <ul className="mt-3 divide-y divide-line border-y border-line">
                     {related.map((m) => (
@@ -282,14 +329,14 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                     ))}
                   </ul>
                 </nav>
-              )}
-
-              <div className="mb-14">
-                <SubscribeBox where={`/blog/${p.slug}`} />
-              </div>
-
-              {p.faq.length > 0 && (
-                <section className="prose-tj" id="questions">
+  );
+  const subscribe = (
+    <div className="mb-14">
+      <SubscribeBox where={`/blog/${p.slug}`} />
+    </div>
+  );
+  const questions = p.faq.length > 0 && (
+    <section className="prose-tj mb-14 scroll-mt-28" id="questions">
                   <h2>Questions people ask</h2>
                   {p.faq.map((f) => (
                     <div key={f.q} className="border-t border-line py-5">
@@ -298,10 +345,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                     </div>
                   ))}
                 </section>
-              )}
-
-              {p.sources.length > 0 && (
-                <section className="mt-12 border-t border-line pt-8">
+  );
+  const sourceList = p.sources.length > 0 && (
+    <section id="sources" className="my-14 scroll-mt-28 border-t border-line pt-8">
                   <p className="text-[13px] text-muted">Sources</p>
                   <ol className="mt-4 space-y-2 text-[14px] leading-relaxed">
                     {p.sources.map((s, i) => (
@@ -314,31 +360,82 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                     ))}
                   </ol>
                 </section>
-              )}
-
-              {p.author === AUTHOR.name && <AuthorBox />}
-
-              {p.tags.includes('Statistics') && (
-                <section className="mt-10 rounded-2xl border border-line bg-paper2/60 p-6" id="cite">
+  );
+  const cite = p.tags.includes('Statistics') && (
+    <section className="my-14 scroll-mt-28 rounded-2xl border border-line bg-paper2/60 p-6" id="cite">
                   <p className="text-[13px] text-muted">Cite this page</p>
                   <p className="mt-2 text-[14px] leading-relaxed">
                     Every figure above links to its original source, so you can quote it with confidence. If you use these numbers, please cite: Talavishiraaj Groups, &ldquo;{p.title},&rdquo; updated {formatDate(p.updated || p.date)}, {`${BASE}/blog/${p.slug}`}
                   </p>
                 </section>
-              )}
-
-              {p.tags.length > 0 && (
-                <div className="mt-10 flex flex-wrap gap-2">
+  );
+  const endings: Record<PostKind, React.ReactNode> = {
+    guide: <>{enquiry}{questions}{readNext}{sourceList}{subscribe}</>,
+    cost: <><div className="h-10" />{questions}{enquiry}{readNext}{sourceList}{subscribe}</>,
+    news: <>{sourceList}{questions}{enquiry}{readNext}{subscribe}</>,
+    data: <>{sourceList}{cite}{questions}{readNext}{enquiry}{subscribe}</>,
+  };
+  const after = (
+    <>
+      {endings[kind]}
+      {p.author === AUTHOR.name && <AuthorBox />}
+      {p.tags.length > 0 && (
+        <div className="mt-10 flex flex-wrap gap-2">
                   {p.tags.map((t) => (
                     <span key={t} className="rounded-full border border-line px-3 py-1 text-[13px] text-muted">{t}</span>
                   ))}
                 </div>
-              )}
+      )}
+    </>
+  );
+  const side = (
+    <aside className={`hidden lg:col-span-3 lg:block ${kind === 'cost' ? 'lg:order-2 lg:col-start-10' : ''}`}>
+      <div className="sticky top-32">
+        <p className="mb-5 text-[13px] text-muted">On this page</p>
+        <Toc items={p.toc} />
+      </div>
+    </aside>
+  );
+  const inlineContents = p.toc.length > 0 && (
+    <nav aria-label="In this post" className="mb-12">
+      <p className="text-[15px] font-medium">In this post</p>
+      <ul className={`mt-3 grid gap-x-8 border-t border-line ${kind === 'data' ? 'md:grid-cols-2' : ''}`}>
+        {p.toc.map((t) => (
+          <li key={t.id} className="border-b border-line">
+            <a href={`#${t.id}`} className="block py-2.5 text-[15px] leading-snug text-ink/80 hover:text-signal">{t.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(article)} />
+      {faq && <script type="application/ld+json" dangerouslySetInnerHTML={ld(faq)} />}
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(crumbs)} />
+      <ReadingProgress />
+      <article>
+        {/* Built so a visitor from search sees the title and the answer on the first screen, with nothing animating in. */}
+        <header className="pt-28 md:pt-40">{headers[kind]}</header>
+        <div className="wrap py-12 md:py-16">
+          {kind === 'news' || kind === 'data' ? (
+            <div className={`mx-auto min-w-0 ${kind === 'data' ? 'max-w-4xl' : 'max-w-3xl'}`}>
+              {kind === 'data' && inlineContents}
+              {body}
+              {after}
             </div>
-          </div>
+          ) : (
+            <div className="grid gap-12 lg:grid-cols-12">
+              {side}
+              <div className={`min-w-0 ${kind === 'cost' ? 'lg:order-1 lg:col-span-8' : 'lg:col-span-7'}`}>
+                {body}
+                {after}
+              </div>
+            </div>
+          )}
         </div>
       </article>
-
     </>
   );
 }

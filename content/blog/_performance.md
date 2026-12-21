@@ -155,28 +155,11 @@ AI-led: 2 to 3 of 18 (Anthropic encryption, KI-Schulungspflicht; the Produkthaft
 
 Interest is Google Trends, 12 months to 14 December 2026, average weekly interest (0 to 100, relative within each call of five phrases), then weeks with any interest out of 53. Top 10 and People also ask were not measured this week (rate limit); "why winnable" comes from Exa results (not Google positions) or last week's Google check where stated. Search Console has no buyer query that maps to an uncovered topic; its buyer queries ("chatbot software quote", "ai chatbot cost") belong to the chatbot post.
 
-Monday (sector cost or choice):
+Monday (one buying decision): the sector cost series is closed (20 December 2026). Do not write "saas development cost", "manufacturing software development cost" or "real estate app development cost": with construction, healthcare, insurance and logistics live they would repeat one article with the industry changed. Take the next question from `_search-console.md` that no page answers yet. Candidates, each to be checked against the live posts first:
 
-1. construction software development cost
-   - Sector: construction and infrastructure. Market: United States.
-   - Interest: US 21.9 (18 of 53 weeks); UK 0.
-   - Why winnable (Exa): agency pages only with contradictory ranges and almost no sources: YuSMP (21 Sep 2026, $50K to $500K+), Digital Heroes ($80K to $500K+, cites one 2022 MIT CISR study), GMTA, an Appinventiv page first published 2024, IMG Global ($8K to $15K). A sourced worked example with real construction accounting integrations (Sage 300 CRE, Viewpoint) would stand out.
-   - People also ask: not measured; check before writing.
-   - Leads to: /sectors/construction-infrastructure, /what-it-costs, /resources/software-development-cost-calculator.
-2. saas development cost (kept)
-   - Sector: SaaS. Market: United States.
-   - Interest: US 19.8 (30 of 53); UK 1.9 (1 of 53).
-   - Why winnable: last week every result was an agency with a range; check the top 10 before writing.
-   - Leads to: /sectors/saas, /tools/saas-metrics-calculator.
-3. manufacturing software development cost (kept)
-   - Sector: manufacturing. Market: United States.
-   - Interest: US 6.0 (6 of 53, with 14 and 15 in the two weeks before this one); UK 0.
-   - Why winnable: agencies only; Vegam's ranking page shows no figures (7 Dec check).
-   - Leads to: /sectors/manufacturing, /services/technology-and-engineering.
-4. real estate app development cost (kept)
-   - Sector: real estate and proptech. Market: United States.
-   - Interest: US 8.9 (7 of 53, none in the last 8 weeks); UK 0. Weakest; check the top 10 first.
-   - Leads to: /sectors/real-estate-proptech.
+1. What to put in a software development contract: acceptance, ownership of the code, change requests and exit.
+2. How to accept finished software: what to test and who signs, before the last invoice.
+3. What to do when a software project is late: recover it, re-scope it or stop it.
 
 Wednesday (product engineering and hardware, or business systems; 16 Dec is a business systems week):
 

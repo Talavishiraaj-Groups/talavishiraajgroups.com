@@ -48,7 +48,7 @@ A good fit when:
 
 Published engagements are anonymized, so a buyer who needs named client logos before talking will not find them here; the firm explains its work and approach in a call instead.
 
-The firm writes a blog and free calculators under its own name, with sources on every post: cost guides by sector, comparisons, and teardowns of public failures. Founder: Dhiraj T H. Contact: https://www.talavishiraajgroups.com/contact
+The firm writes a blog and free calculators under its own name, with sources on every post: cost models built from public price lists, comparisons, statistics pages with every figure traced to its source, and teardowns of public failures. Each post answers one question; the service and sector pages describe the work itself. Founder: Dhiraj T H. Contact: https://www.talavishiraajgroups.com/contact
 
 ## Start here
 
@@ -147,12 +147,12 @@ The firm writes a blog and free calculators under its own name, with sources on 
 - [What Is Vendor Lock-In?](https://www.talavishiraajgroups.com/insights/what-is-vendor-lock-in): Vendor lock-in is the cost of leaving a platform, not the fact of using one. What actually creates it, what exit really costs, and why accepting lock-in is often the correct commercial decision.
 - [Why Do AI Projects Fail?](https://www.talavishiraajgroups.com/insights/why-ai-projects-fail): Most reported AI failure rates measure projects that were never going to work. The five ways they actually fail, how to tell which one you are heading for, and the check that costs nothing.
 - [How to Choose a Software Partner](https://www.talavishiraajgroups.com/insights/how-to-choose-a-software-development-partner): Portfolios and day rates tell you very little. What to ask instead, which answers actually predict how an engagement goes, and the questions that make a weak firm uncomfortable.
-- [Legacy System Modernization](https://www.talavishiraajgroups.com/insights/legacy-system-modernization): Most modernization projects are larger than they needed to be. The four routes, how to tell which one your system needs, and why a full rebuild is usually the wrong first answer.
-- [Supply Chain Visibility](https://www.talavishiraajgroups.com/insights/supply-chain-visibility): Most visibility projects buy a dashboard and inherit the same disagreeing data. What has to be true underneath, how to tell a reporting problem from an integration one, and when not to build.
-- [Healthcare Interoperability](https://www.talavishiraajgroups.com/insights/healthcare-interoperability): FHIR and HL7 describe how systems talk, not what the data means. Where integration projects actually stall, what to settle before writing an interface, and how to scope it honestly.
-- [IoT Device Management](https://www.talavishiraajgroups.com/insights/iot-device-management): A hundred devices forgive almost any design. Ten thousand do not. Provisioning, updates, observability and the failure modes that only appear at scale, plus when to buy rather than build.
-- [ERP Integration](https://www.talavishiraajgroups.com/insights/erp-integration): The connector is rarely the hard part. Process mismatch, master data ownership and customisation are where ERP integration projects overrun, and all three are visible before you start.
-- [Document Processing Automation](https://www.talavishiraajgroups.com/insights/document-processing-automation): Extraction accuracy is the wrong first question. What the error actually costs, why exception handling decides the economics, and the cheaper fix most businesses skip.
+- [When to Replace a Legacy System, and When Not To](https://www.talavishiraajgroups.com/insights/legacy-system-modernization): Most modernization projects are larger than they needed to be. The four routes, how to tell which one your system needs, and why a full rebuild is usually the wrong first answer.
+- [Why Supply Chain Dashboards Disagree With Reality](https://www.talavishiraajgroups.com/insights/supply-chain-visibility): Most visibility projects buy a dashboard and inherit the same disagreeing data. What has to be true underneath, how to tell a reporting problem from an integration one, and when not to build.
+- [Why FHIR Alone Does Not Connect Healthcare Systems](https://www.talavishiraajgroups.com/insights/healthcare-interoperability): FHIR and HL7 describe how systems talk, not what the data means. Where integration projects actually stall, what to settle before writing an interface, and how to scope it honestly.
+- [What Breaks When an IoT Fleet Reaches 10,000 Devices](https://www.talavishiraajgroups.com/insights/iot-device-management): A hundred devices forgive almost any design. Ten thousand do not. Provisioning, updates, observability and the failure modes that only appear at scale, plus when to buy rather than build.
+- [Why ERP Integration Projects Overrun](https://www.talavishiraajgroups.com/insights/erp-integration): The connector is rarely the hard part. Process mismatch, master data ownership and customisation are where ERP integration projects overrun, and all three are visible before you start.
+- [Is Document Automation Worth It, or Is a Form Better?](https://www.talavishiraajgroups.com/insights/document-processing-automation): Extraction accuracy is the wrong first question. What the error actually costs, why exception handling decides the economics, and the cheaper fix most businesses skip.
 - [How to Evaluate an AI Consulting Firm](https://www.talavishiraajgroups.com/insights/how-to-evaluate-an-ai-consulting-firm): Most AI consulting engagements end at a recommendation, not a running system. The four questions that reveal which kind of firm you are speaking to.
 - [Engineering Reference Resources](https://www.talavishiraajgroups.com/resources): Checklists and reference material our teams use on real engagements, published in full and free to adapt. Written to be useful whether or not you ever work with us.
 - [AI Production Readiness Checklist](https://www.talavishiraajgroups.com/resources/ai-production-readiness-checklist): A working checklist for taking an AI system from prototype to production: interface contracts, failure behavior, evaluation, observability, rollout and ownership. Free to use and adapt.
@@ -166,14 +166,19 @@ Each runs in the browser, shows its formula and sources, and needs no sign up. C
 - [ROI and Payback Calculator](https://www.talavishiraajgroups.com/resources/roi-payback-calculator): Return on investment and months to payback for a software or AI project, from the visitor's own numbers.
 - [Break-even Calculator](https://www.talavishiraajgroups.com/tools/break-even-calculator): Units and revenue needed to break even from fixed costs, price and variable cost per unit.
 - [SaaS Metrics Calculator](https://www.talavishiraajgroups.com/tools/saas-metrics-calculator): Customer lifetime value, LTV to CAC ratio, months to recover acquisition cost and yearly churn, against David Skok's SaaS Metrics 2.0 guidelines.
+- [Contractor vs Employee Cost Calculator](https://www.talavishiraajgroups.com/tools/contractor-vs-employee-cost-calculator): Salary, on-costs, overhead and hiring set against a contractor's hourly rate, with the break-even rate.
+- [Hourly Rate to Salary Calculator](https://www.talavishiraajgroups.com/tools/hourly-to-salary-calculator): Turns an hourly rate into yearly, monthly and two-week pay, with overtime and unpaid weeks, or a salary back into an hourly rate.
+- [All free calculators](https://www.talavishiraajgroups.com/tools)
 
 ## In other languages
 
 - [Blog auf Deutsch](https://www.talavishiraajgroups.com/de/blog): German posts for buyers in Germany, Austria and Switzerland, starting with product liability for AI and software under the 2026 Produkthaftungsgesetz.
+- [Blog en español](https://www.talavishiraajgroups.com/es/blog): Spanish posts for buyers in Spain and Latin America, one target country per post.
 
 ## Company
 
 - [About Talavishiraaj Groups | Technology and Engineering](https://www.talavishiraajgroups.com/about): Talavishiraaj Groups works across research, technology, AI, engineering, and product development. Learn how we work, what we build, and who leads our team.
+- [Dhiraj T H, Founder](https://www.talavishiraajgroups.com/authors/dhiraj-t-h): The founder and author of the blog, with a short bio and a link to the founder's LinkedIn profile.
 - [Partnerships and Collaboration](https://www.talavishiraajgroups.com/partnerships): How Talavishiraaj Groups works with other organizations: technology partnerships, delivery and implementation collaboration, joint product development, research programmes and market expansion.
 - [Contact Talavishiraaj Groups | Talk to Our Team](https://www.talavishiraajgroups.com/contact): Talk to us about your technology, engineering, AI, or business challenges. Tell us what you are working on, and our team will provide a thoughtful response.
 

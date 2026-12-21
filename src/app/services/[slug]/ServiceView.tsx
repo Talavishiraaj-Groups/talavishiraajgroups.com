@@ -12,6 +12,7 @@ import { ContactForm } from '@/components/ContactForm';
 import { JsonLd, BASE, breadcrumbLd, faqLd } from '@/lib/schema';
 import { serviceDepth } from '@/content/depth';
 import { inSentence } from '@/lib/text';
+import { serviceNotes } from '@/content/service-notes';
 
 /** Plural noun phrase for headings where "<name> projects" reads badly. */
 const TOPIC: Record<string, string> = {
@@ -40,38 +41,10 @@ export function ServiceView({ s }: { s: Service }) {
   const faqs = d ? [...s.faqs, ...d.faqs] : s.faqs;
   const topic = TOPIC[s.slug] ?? `${inSentence(s.name)} projects`;
 
-  return (
+  // Every area is bought for a different reason, so each opens on a different part of the same material.
+  const actions = (
     <>
-      <JsonLd
-        data={[
-          {
-            '@context': 'https://schema.org',
-            '@type': 'Service',
-            name: s.name,
-            serviceType: s.name,
-            description: s.description,
-            url: `${BASE}/services/${s.slug}`,
-            provider: { '@type': 'Organization', name: 'Talavishiraaj Groups', url: BASE },
-            areaServed: ['United States', 'United Kingdom', 'United Arab Emirates', 'Europe', 'India'],
-          },
-          breadcrumbLd([
-            { name: 'Home', path: '/' },
-            { name: 'Services', path: '/services' },
-            { name: area.name, path: `/services/${area.slug}` },
-            { name: s.name, path: `/services/${s.slug}` },
-          ]),
-          faqLd(faqs),
-        ]}
-      />
-
-      <section className="pt-32 md:pt-36">
-        <div className="wrap">
-          <Crumbs items={[{ href: '/services', label: 'Services' }, { href: `/services/${area.slug}`, label: area.name }, { label: s.name }]} />
-          <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-start">
-            <div className="lg:col-span-7">
-              <h1 className="text-h1 font-medium">{s.name}</h1>
-              <p className="mt-6 text-[clamp(1.1rem,1.7vw,1.35rem)] leading-relaxed tracking-tight text-ink/80">{s.answer}</p>
-              <div className="mt-8 flex flex-wrap gap-3">
+      <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#enquire" className="inline-flex min-h-[48px] items-center rounded-full bg-signal px-6 text-[15px] font-medium text-white hover:bg-ink">
                   Describe your project
                 </a>
@@ -79,29 +52,68 @@ export function ServiceView({ s }: { s: Service }) {
                   Book a call
                 </Link>
               </div>
-              {s.tool && (
-                <Link href={s.tool.href} className="mt-5 inline-flex items-center gap-2 text-[15px] text-signal hover:text-ink">
-                  Free tool: {s.tool.label} <ArrowUpRight className="h-4 w-4" />
-                </Link>
-              )}
-            </div>
-            <aside className="rounded-3xl border border-line bg-white p-7 lg:col-span-5">
-              <p className="text-[13px] text-signal">This is for you if</p>
-              <ul className="mt-4 space-y-4">
-                {s.signals.map((x) => (
-                  <li key={x} className="flex gap-3 text-[16px] leading-snug tracking-tight">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-signal" />
-                    <span>{x}</span>
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-6 border-t border-line pt-4 text-[14px] leading-relaxed text-muted">{area.when}</p>
-            </aside>
+      {s.tool && (
+        <Link href={s.tool.href} className="mt-5 inline-flex items-center gap-2 text-[15px] text-signal hover:text-ink">
+          Free tool: {s.tool.label} <ArrowUpRight className="h-4 w-4" />
+        </Link>
+      )}
+    </>
+  );
+  const crumbs = <Crumbs items={[{ href: '/services', label: 'Services' }, { href: `/services/${area.slug}`, label: area.name }, { label: s.name }]} />;
+  const lead = <p className="mt-6 text-[clamp(1.1rem,1.7vw,1.35rem)] leading-relaxed tracking-tight text-ink/80">{s.answer}</p>;
+  /** Title and answer beside a card. */
+  const heroWithCard = (label: string, items: string[]) => (
+    <section className="pb-8 pt-32 md:pt-36">
+      <div className="wrap">
+        {crumbs}
+        <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-start">
+          <div className="lg:col-span-7">
+            <h1 className="text-h1 font-medium">{s.name}</h1>
+            {lead}
+            {actions}
+          </div>
+          <aside className="rounded-3xl border border-line bg-white p-7 lg:col-span-5">
+            <p className="text-[13px] text-signal">{label}</p>
+            <ul className="mt-4 space-y-4">
+              {items.map((x) => (
+                <li key={x} className="flex gap-3 text-[16px] leading-snug tracking-tight">
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-signal" />
+                  <span>{x}</span>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  );
+  /** Title left, answer right, under a rule. */
+  const heroSplit = (
+    <section className="pb-8 pt-32 md:pt-36">
+      <div className="wrap">
+        {crumbs}
+        <div className="mt-10 grid gap-x-10 border-t border-ink/15 pt-8 lg:grid-cols-12">
+          <h1 className="text-h1 font-medium lg:col-span-5">{s.name}</h1>
+          <div className="lg:col-span-7 lg:-mt-5">
+            {lead}
+            {actions}
           </div>
         </div>
-      </section>
-
-      <section className="wrap pt-20 pb-16 md:pt-24">
+      </div>
+    </section>
+  );
+  const situations = (title: string) => (
+    <section className="wrap py-12 md:py-16">
+      <h2 className="text-h2 font-medium">{title}</h2>
+      <ul className="mt-8 grid gap-px overflow-hidden rounded-3xl border border-line bg-line md:grid-cols-3">
+        {s.signals.map((x) => (
+          <li key={x} className="bg-white p-7 text-[17px] leading-snug tracking-tight">{x}</li>
+        ))}
+      </ul>
+    </section>
+  );
+  const included = (
+    <section className="wrap py-12 md:py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <h2 className="text-h2 font-medium">What is included</h2>
@@ -116,10 +128,9 @@ export function ServiceView({ s }: { s: Service }) {
           </ul>
         </div>
       </section>
-
-      {d && (
-        <>
-          <section className="bg-paper2/70 py-16 md:py-20">
+  );
+  const steps = d && (
+    <section className="bg-paper2/70 py-16 md:py-20">
             <div className="wrap">
               <h2 className="text-h2 max-w-3xl font-medium">How we run {topic}</h2>
               <ol className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
@@ -133,8 +144,9 @@ export function ServiceView({ s }: { s: Service }) {
               </ol>
             </div>
           </section>
-
-          <section className="wrap py-16 md:py-20">
+  );
+  const handover = d && (
+    <section className="wrap py-16 md:py-20">
             <div className="grid gap-12 lg:grid-cols-2">
               <div>
                 <h2 className="text-h2 font-medium">What you hold when we finish</h2>
@@ -160,8 +172,9 @@ export function ServiceView({ s }: { s: Service }) {
               </div>
             </div>
           </section>
-
-          <section className="wrap pb-16 md:pb-20">
+  );
+  const mistakes = d && (
+    <section className="wrap py-12 md:py-16">
             <div className="rounded-3xl bg-ink p-8 text-paper md:p-12">
               <h2 className="text-h2 font-medium">Where {topic} go wrong</h2>
               <div className="mt-8 grid gap-8 md:grid-cols-3">
@@ -174,11 +187,9 @@ export function ServiceView({ s }: { s: Service }) {
               </div>
             </div>
           </section>
-        </>
-      )}
-
-      {proof && (
-        <section className="wrap py-16">
+  );
+  const evidence = proof && (
+    <section className="wrap py-10">
           <Link href={`/case-studies/${proof.slug}`} className="group block rounded-3xl border border-line bg-white p-8 transition-shadow hover:shadow-xl md:p-10">
             <p className="text-[13px] text-muted">Work we have done</p>
             <div className="mt-4 flex items-start justify-between gap-6">
@@ -193,9 +204,9 @@ export function ServiceView({ s }: { s: Service }) {
             </div>
           </Link>
         </section>
-      )}
-
-      <section className="wrap py-16">
+  );
+  const questions = (
+    <section className="wrap py-16">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <h2 className="text-h2 font-medium">Questions buyers ask</h2>
@@ -205,9 +216,9 @@ export function ServiceView({ s }: { s: Service }) {
           </div>
         </div>
       </section>
-
-      {(posts.length > 0 || insights.length > 0) && (
-        <section className="border-t border-line py-16">
+  );
+  const reading = (posts.length > 0 || insights.length > 0) && (
+    <section className="border-t border-line py-16">
           <div className="wrap max-w-4xl">
             <p className="text-[13px] text-muted">Read before you decide</p>
             <ul className="mt-3 divide-y divide-line border-y border-line">
@@ -230,14 +241,55 @@ export function ServiceView({ s }: { s: Service }) {
             </ul>
           </div>
         </section>
-      )}
+  );
+
+  const layouts: Record<string, React.ReactNode> = {
+    // Is this me, what do I get, how does it run.
+    'technology-and-engineering': <>{heroWithCard('This is for you if', s.signals)}{included}{steps}{handover}{mistakes}{evidence}{questions}{reading}</>,
+    // Buyers are wary here: what goes wrong and the proof come before the method.
+    'artificial-intelligence-and-automation': <>{heroWithCard('What is included', s.includes)}{mistakes}{evidence}{situations('When it makes sense')}{steps}{questions}{handover}{reading}</>,
+    // A physical or research process: the stages are the story.
+    'product-engineering-and-rd': <>{heroSplit}{steps}{situations('When people call us about this')}{handover}{included}{mistakes}{questions}{reading}</>,
+    // Starts from the symptom, then what is left behind.
+    'business-and-operating-systems': <>{heroSplit}{situations('What it looks like from inside')}{evidence}{handover}{mistakes}{steps}{included}{questions}{reading}</>,
+    // Evidence first, then the questions people ask about marketing.
+    'growth-and-market-enablement': <>{heroWithCard('This is for you if', s.signals)}{evidence}{questions}{included}{mistakes}{steps}{handover}{reading}</>,
+    // Usually a project already under way: failure points and scope before anything else.
+    'implementation-and-delivery': <>{heroWithCard('You may need this when', s.signals)}{mistakes}{handover}{steps}{included}{questions}{reading}</>,
+  };
+
+  return (
+    <>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: s.name,
+            serviceType: s.name,
+            description: s.description,
+            url: `${BASE}/services/${s.slug}`,
+            provider: { '@type': 'Organization', name: 'Talavishiraaj Groups', url: BASE },
+            areaServed: ['United States', 'United Kingdom', 'United Arab Emirates', 'Europe', 'India'],
+          },
+          breadcrumbLd([
+            { name: 'Home', path: '/' },
+            { name: 'Services', path: '/services' },
+            { name: area.name, path: `/services/${area.slug}` },
+            { name: s.name, path: `/services/${s.slug}` },
+          ]),
+          faqLd(faqs),
+        ]}
+      />
+
+      {layouts[s.area]}
 
       <section id="enquire" className="scroll-mt-28 bg-paper2/70 py-16 md:py-20">
         <div className="wrap grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <h2 className="text-h2 font-medium">Tell us about the work</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted">
-              Describe what you need. We reply within one business day with how we would approach it, including when the answer is not to build anything.
+              {serviceNotes[s.slug]?.ask} You get a reply within one business day.
             </p>
           </div>
           <div className="lg:col-span-7">

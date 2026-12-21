@@ -3,6 +3,7 @@ import { capabilities } from '@/content/capabilities';
 import { EMAIL, legalNav } from '@/content';
 import { getPosts } from '@/lib/blog';
 import { LocalTime } from './LocalTime';
+import { FooterCookieChoices } from './consent';
 
 export function Footer() {
   // The three newest posts, linked from every page so new writing is never one click from an orphan.
@@ -15,7 +16,7 @@ export function Footer() {
             <p className="max-w-md text-2xl font-medium leading-snug tracking-tight md:text-3xl">
               Research, engineering and implementation in one accountable team.
             </p>
-            <a href={`mailto:${EMAIL}`} className="link-u mt-8 inline-block text-lg text-signal">
+            <a href={`mailto:${EMAIL}`} className="link-u mt-6 inline-block py-2 text-lg text-signal">
               {EMAIL}
             </a>
             <div className="mt-10 grid max-w-sm grid-cols-2 gap-4 text-[11px] text-muted">
@@ -31,6 +32,7 @@ export function Footer() {
             className="md:col-span-2"
             links={[
               { href: '/about', label: 'About' },
+              { href: '/authors/dhiraj-t-h', label: 'Founder' },
               { href: '/products', label: 'Prism' },
               { href: '/case-studies', label: 'Case studies' },
               { href: '/blog', label: 'Blog' },
@@ -49,6 +51,7 @@ export function Footer() {
               { href: '/what-it-costs', label: 'What it costs' },
               { href: '/in-house-vs-agency', label: 'In house vs agency' },
               { href: '/resources', label: 'Resources' },
+              { href: '/tools', label: 'Free calculators' },
             ]}
           />
         </div>
@@ -57,14 +60,14 @@ export function Footer() {
           <div className="mt-16 border-t border-line pt-8">
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <div className="eyebrow text-muted">Latest from the blog</div>
-              <Link href="/blog" className="text-[13px] text-muted transition-colors hover:text-signal">
+              <Link href="/blog" className="inline-flex min-h-[44px] items-center md:min-h-0 text-[13px] text-muted transition-colors hover:text-signal">
                 All posts
               </Link>
             </div>
             <ul className="mt-5 grid gap-x-8 gap-y-4 md:grid-cols-3">
               {latest.map((p) => (
                 <li key={p.slug}>
-                  <Link href={`/blog/${p.slug}`} className="block text-[15px] leading-snug text-ink/80 transition-colors hover:text-signal">
+                  <Link href={`/blog/${p.slug}`} className="flex min-h-[44px] items-center text-[15px] leading-snug md:block md:min-h-0 text-ink/80 transition-colors hover:text-signal">
                     {p.title}
                   </Link>
                 </li>
@@ -75,13 +78,14 @@ export function Footer() {
 
         <div className="mt-12 flex flex-wrap gap-x-6 gap-y-2 border-t border-line pt-6 text-[13px] text-muted">
           {legalNav.map((l) => (
-            <Link key={l.slug} href={`/${l.slug}`} className="hover:text-ink">
+            <Link key={l.slug} href={`/${l.slug}`} className="inline-flex min-h-[44px] items-center md:min-h-0 hover:text-ink">
               {l.label}
             </Link>
           ))}
+          <FooterCookieChoices />
           <span className="ml-auto flex gap-6">
-            <a href="https://www.linkedin.com/company/talavishiraaj-groups/" className="hover:text-ink" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a href="https://twitter.com/talavishiraaj" className="hover:text-ink" target="_blank" rel="noreferrer">X / Twitter</a>
+            <a href="https://www.linkedin.com/company/talavishiraaj-groups/" className="inline-flex min-h-[44px] items-center md:min-h-0 hover:text-ink" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://twitter.com/talavishiraaj" className="inline-flex min-h-[44px] items-center md:min-h-0 hover:text-ink" target="_blank" rel="noreferrer">X / Twitter</a>
           </span>
         </div>
       </div>
@@ -100,10 +104,10 @@ function FooterCol({ title, links, className }: { title: string; links: { href: 
   return (
     <div className={className}>
       <div className="eyebrow mb-5 text-muted">{title}</div>
-      <ul className="space-y-3 text-[15px] text-ink/75">
+      <ul className="text-[15px] text-ink/75 md:space-y-3">
         {links.map((l) => (
           <li key={l.href}>
-            <Link href={l.href} className="transition-colors hover:text-signal">
+            <Link href={l.href} className="inline-flex min-h-[44px] items-center md:min-h-0 min-w-[44px] transition-colors hover:text-signal">
               {l.label}
             </Link>
           </li>

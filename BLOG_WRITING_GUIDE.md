@@ -74,6 +74,19 @@ Google rejected the site for AdSense twice in December 2026 for low value conten
 | Saturday | German on days 8 to 14 and 29 to 31, Spanish on days 15 to 21. On days 1 to 7 and 22 to 28, improve a post |
 | Sunday | **New signature post** (kind by week of the month). Evergreen topics may take this slot when no signature idea is strong |
 
+### One page for each question
+
+Two of our pages must never compete for the same search. Before choosing a topic, list the titles and keywords in `content/blog`, the guides in `src/content/generated/insights.json`, and the names in `src/content/service-catalog.ts` and `src/content/generated/sectors.json`, and ask whether a reader searching the new keyword would be just as well served by one of them.
+
+- If yes, improve that page instead. Do not publish a second one with a new angle, a new year or a swapped industry name.
+- A service page owns the name of the service ("legacy system modernization"). A sector page owns "software for <sector>". A guide or post owns a question, a price, a number or an event, and its title says which. Never title a post with a bare service or sector name.
+- No more "<industry> software development cost" posts: construction, healthcare, insurance and logistics are enough, and a fifth would be a copy with the noun changed. The same goes for any series where only one word changes.
+- Link the new page to the page that owns the wider topic, in the text.
+
+### Page layouts follow the tags
+
+Since 20 December 2026 a post's page layout comes from its tags and slug (`src/lib/post-kind.ts`), so choose tags that describe what the reader came for: `Statistics` or `Benchmark` gives the data page (sources and citation up front, wide), `Security`, `Outage`, `Regulation` or `AI models` gives the news page (narrow, sources straight after the story), `cost` in the slug or `Cost` as first tag gives the cost page (answer beside the calculator), anything else the guide page. Do not add a tag only to change the look. Vary the structure inside the post as well: two posts in a row should not use the same blocks in the same order.
+
 ### Improvement days
 
 Pick one post, in this order: a fact that has changed or a date that has passed; the posts `_performance.md` lists as close to page one; posts with no picture from `public/blog-images`; posts with many impressions and few clicks. Skip a post improved in the last 14 days unless a fact changed.
@@ -108,7 +121,7 @@ The owner does not want to be asked to check posts (decided 20 December 2026). *
 
 | Day | Lane | Rule |
 | --- | --- | --- |
-| Monday, buyer | Sector cost or sector choice: "[sector] software development cost", "how to choose a [sector] software company", across our 19 sectors | The proven winner (logistics reached Google US 8 in three days). Rotate sectors; one sector per post |
+| Monday, buyer | One buying decision, taken from a question real buyers typed (Search Console, `_search-console.md`): what to put in the contract, how to accept the work, what to check before signing, how long it takes, what happens when it goes wrong | Each post answers a question no page of ours answers yet. Until 20 December 2026 this lane rotated "[sector] software development cost" through our sectors. That series is closed: see "One page for each question" |
 | Wednesday, buyer | Product engineering and hardware one week, business systems (ERP, CRM, operations) the next | Product and hardware is where competition is thinnest and where our one team (hardware, software and AI) is a real difference |
 | Friday, buyer | Decision posts: X vs Y, how to choose, pricing models, in-house vs agency vs offshore, India vs nearshore, timelines | Every other Friday written UK first (pounds, UK rules, UK examples), because UK demand is rising |
 | Tuesday, trending | Technology and AI news | The one AI news slot of the week |
@@ -262,7 +275,6 @@ Seed buyer backlog (US first; skip anything already covered; mix AI and non-AI):
 - AI proof of concept cost
 - AI development agency vs freelancer vs in-house team
 - AI development pricing models: fixed price vs time and materials
-- custom software development cost for a specific sector (for example logistics, manufacturing, healthcare, fintech)
 - ERP integration cost
 - legacy system modernization cost
 - hardware prototype cost / product development cost
@@ -336,7 +348,7 @@ Good post titles promise a specific answer: "What an AI chatbot costs a 50 perso
 Search Console, 28 days to 7 December 2026: 53 clicks and 7,470 impressions, and only 75 of 145 pages earned any impressions. The blog carries the site. News posts spike and fade within about a week: the GPT-6.2 comparison had 3,165 impressions and 14 clicks, then interest moved on. Buyer posts hold steady impressions week after week: AI chatbot cost 237, healthcare cost 259, logistics cost 117. Daily visitors fall whenever a spike ends and nothing steady replaces it, so the mix leans toward steady demand:
 
 1. **Trending days (Tuesday, Thursday) need an evergreen core.** Publish a news post only if a buyer will still search its core question in three months, for example breach notice duties or vendor contract terms. Otherwise write a buyer post from the list below. A story that only feeds a short spike is not worth the slot.
-2. **Regional cost posts for our markets.** Google US autocomplete on 10 December 2026 suggests: "software development cost in dubai", "software development cost in uk", "app development cost in dubai", "app development cost in uae", "app development cost in uk", "app development cost in usa" and "app development cost in 2026". Each needs local rates and sources from that market (UAE, UK or US), never figures carried over from another country. These match our markets in priority order, which a general cost post cannot.
+2. **Regional cost posts for our markets.** Google US autocomplete on 10 December 2026 suggests: "software development cost in dubai", "software development cost in uk", "app development cost in dubai", "app development cost in uae", "app development cost in uk", "app development cost in usa" and "app development cost in 2026". Each needs local rates and sources from that market (UAE, UK or US), never figures carried over from another country. One post per market at most, and only when the local rates, rules or taxes change the answer; a page with only the city changed is not published. These match our markets in priority order, which a general cost post cannot.
 3. **Software cost accounting.** "software development costs capitalized or expensed", "software development costs tax treatment" and the 2025 US tax law changes rank high in autocomplete. Finance leads type these before they approve a build. Write from primary sources only (IRS guidance, the statute, FASB), say plainly that it is not tax advice, and link to the cost calculators.
 4. **AI agent cost.** "ai agent cost per month", "ai agent cost comparison" and "ai agent cost vs salary" are buyer phrases. Use one as the week's single AI buyer post.
 5. **Refresh before adding.** When a buyer post drops off page two for its head phrase, refreshing it with what the new page one has is worth more than a new post on a fresh phrase.

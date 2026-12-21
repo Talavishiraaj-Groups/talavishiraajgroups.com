@@ -19,13 +19,27 @@ const BASE = 'https://www.talavishiraajgroups.com';
 const SITE = 'Talavishiraaj Groups';
 const DEFAULT_IMAGE = { url: `${BASE}/og-image.png`, width: 1200, height: 630, alt: SITE };
 
+/**
+ * Guides whose old title was the bare name of something we also sell or a sector we serve, so two of our
+ * pages competed for one search. The service or sector page keeps the name; the guide is titled with the
+ * question it answers. Changed 20 December 2026: each had 0 to 8 impressions in the three months before.
+ */
+const RETITLED: Record<string, string> = {
+  '/insights/document-processing-automation': 'Is Document Automation Worth It, or Is a Form Better?',
+  '/insights/erp-integration': 'Why ERP Integration Projects Overrun',
+  '/insights/legacy-system-modernization': 'When to Replace a Legacy System, and When Not To',
+  '/insights/supply-chain-visibility': 'Why Supply Chain Dashboards Disagree With Reality',
+  '/insights/healthcare-interoperability': 'Why FHIR Alone Does Not Connect Healthcare Systems',
+  '/insights/iot-device-management': 'What Breaks When an IoT Fleet Reaches 10,000 Devices',
+};
+
 const titles = legacy as Record<string, { title: string | null; description: string | null }>;
 const desc = descriptions as Record<string, string>;
 
 const plainTitle = (t: Metadata['title']) => (typeof t === 'string' ? t : t && typeof t === 'object' && 'absolute' in t ? String(t.absolute) : undefined);
 
 export function withLegacySeo(path: string, meta: Metadata): Metadata {
-  const old = titles[path];
+  const old = RETITLED[path] ? { title: RETITLED[path], description: null } : titles[path];
   const description = desc[path] ?? old?.description ?? (typeof meta.description === 'string' ? meta.description : undefined);
   const titleText = old?.title ?? plainTitle(meta.title);
   // Page-relative titles get the site template; build the full text for social cards.

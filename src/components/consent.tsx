@@ -83,7 +83,7 @@ function Toggle({ on, locked, onChange, label }: { on: boolean; locked?: boolean
   );
 }
 
-const btn = 'min-h-[36px] rounded-full border border-ink/20 px-4 text-sm font-medium hover:border-ink md:min-h-[40px] md:px-5';
+const btn = 'min-h-[44px] rounded-full border border-ink/20 px-4 text-sm font-medium hover:border-ink md:px-5';
 
 /** Bottom banner. "Decline" and "Allow all" carry equal weight; "Choose" opens the three groups. Declining breaks nothing. */
 export function CookieConsent() {
@@ -184,6 +184,15 @@ export function ChangeCookieChoices() {
   return (
     <button type="button" onClick={reopenConsent} className="font-medium text-signal underline underline-offset-4">
       Change cookie choices
+    </button>
+  );
+}
+
+/** Same control in the footer, so a choice can be changed from any page. */
+export function FooterCookieChoices() {
+  return (
+    <button type="button" onClick={reopenConsent} className="inline-flex min-h-[44px] items-center hover:text-ink md:min-h-0">
+      Cookie choices
     </button>
   );
 }

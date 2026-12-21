@@ -1,6 +1,6 @@
 import { getPosts, postMarkdown } from '@/lib/blog';
 import { services } from '@/content/service-catalog';
-import { sectors } from '@/content';
+import { insights, sectors } from '@/content';
 import { serviceDepth, sectorDepth } from '@/content/depth';
 
 export const dynamic = 'force-static';
@@ -50,6 +50,19 @@ export function GET() {
       '',
     ];
   });
+  // Guides: one decision each. Titles are the ones search engines see, so assistants cite the same name.
+  const guides = insights.flatMap((i) => [
+    `## ${i.title}`,
+    '',
+    `URL: ${BASE}/insights/${i.slug}`,
+    '',
+    i.summary,
+    '',
+    ...(i.inShort.length ? list('In short', i.inShort) : []),
+    ...i.sections.flatMap((x) => [`### ${x.heading}`, '', ...x.blocks.filter((b) => b.t === 'p' && 'x' in b).map((b) => ('x' in b ? String(b.x) : '')), '']),
+    '---',
+    '',
+  ]);
   const body = [
     '# Talavishiraaj Groups: full text',
     '',
@@ -61,6 +74,9 @@ export function GET() {
     '# Sectors',
     '',
     ...sec,
+    '# Guides',
+    '',
+    ...guides,
     '# Blog',
     '',
     'What is changing in technology and AI, and what it means for companies deciding what to build, buy, modernize or automate.',
