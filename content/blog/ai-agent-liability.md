@@ -2,7 +2,6 @@
 title: "AI agent liability: why your company pays, not the vendor"
 description: "AI agent liability, answered: who pays for agent purchases, trades, wrong fees and payments, per banks, PayPal, exchanges and US law. Plus insurance."
 date: 2026-11-19
-updated: 2026-12-21
 author: Dhiraj T H
 keyword: ai agent liability
 tags: [Risk, AI agents, Payments]

@@ -86,7 +86,9 @@ function load(file: string, lang: Lang): Post {
   html = html.replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener nofollow"');
   const words = content.replace(/```[\s\S]*?```/g, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').split(/\s+/).filter(Boolean).length;
   const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date);
-  const updated = data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : data.updated ? String(data.updated) : undefined;
+  // Owner decision 21 Dec 2026: posts show only the day they were published, also after an improvement.
+  // An `updated:` field is ignored here and refused by the blog checker.
+  const updated: string | undefined = undefined;
   return {
     slug: file.replace(/\.md$/, ''),
     lang,

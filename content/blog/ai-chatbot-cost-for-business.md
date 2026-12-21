@@ -2,7 +2,6 @@
 title: "AI chatbot cost for business in 2026: pricing for 4 options"
 description: "AI chatbot cost for business, modeled from Intercom, Zendesk and Salesforce price lists and a custom build: $300 to $40,000 a month by volume."
 date: 2026-11-29
-updated: 2026-12-21
 author: Dhiraj T H
 keyword: ai chatbot cost for business
 tags: [Cost, AI chatbots, Build vs buy]

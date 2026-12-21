@@ -2,7 +2,6 @@
 title: "Produkthaftungsgesetz 2026: Was für KI und Software gilt"
 description: "Das neue Produkthaftungsgesetz 2026 gilt ab 9. Dezember auch für Software und KI. Wer haftet, welche Schäden zählen und was Hersteller jetzt tun sollten."
 date: 2026-11-30
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: produkthaftungsgesetz 2026 software
 tags: [Haftung, KI, Software]

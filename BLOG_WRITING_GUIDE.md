@@ -10,7 +10,7 @@ This is the brief for every post on /blog, including the ones written by the dai
 4. **Links.** Never buy, sell or swap links. A paid or sponsored link would need `rel="sponsored"`; we publish none.
 5. **Honest authorship.** Never invent a person, an experience, a review or a client, and never state that a person wrote or checked something unless that happened.
 6. **Natural wording.** Use the keyword where it reads naturally. If a sentence sounds odd read aloud, drop the keyword.
-7. **Honest dates.** `updated:` moves only with a real change. A real change is new or corrected facts, a new section, table or worked example: something a returning reader would notice in the text. Adding a picture, rewording an ending, fixing links or a site-wide tidy-up is not one. Never move `updated:` on several posts in one day; on 20 Dec 2026, 27 posts showing the same updated date was read by an audit as automation.
+7. **One date only.** A post shows the day it was published and nothing else, also after it is improved (owner decision 21 Dec 2026). Never add `updated:` (the checker refuses it) and never change `date:`. Improve a post only with real changes a returning reader would notice: new or corrected facts, a new section, table or worked example.
 
 ## Why the blog exists
 
@@ -100,7 +100,7 @@ Read the whole post as a customer would, on a phone. Then make changes a returni
 3. Rebuild the order so it starts with what this reader needs first. Cut sections that repeat another post and link to that post instead.
 4. Replace weak or second-hand sources with the original document, and recheck every figure against it.
 
-Set `updated:` only when the post really changed. Never change a date alone, and never change the URL or title without ranking data. Commit as `Improve: <title>`.
+Never add `updated:` and never change `date:`, even after a real improvement. Never change the URL or title without ranking data. Commit as `Improve: <title>`.
 
 ### Publishing time
 
@@ -288,7 +288,7 @@ Seed buyer backlog (US first; skip anything already covered; mix AI and non-AI):
 3. Prefer phrases that show buying intent: cost and pricing, "X vs Y", how to choose or evaluate, checklists and templates, "for small business" or "for <industry>", "in-house vs outsourced", "how long does it take".
 4. Check that the top 10 can be beaten: forum threads, thin listicles, out of date pages or vendor pages that dodge the actual question are good signs. Ten strong, current, direct answers from big brands mean you should pick a narrower phrase.
 5. Tie it to a service. Every evergreen post links to the service or tool page a reader would want next, and answers the question better than anything on page one: real numbers with sources, a table or chart, a clear recommendation and the trade offs.
-6. Do not hang it on a news hook. Use the year in the title only when people search with it ("in 2026"), and set `updated:` whenever you refresh it.
+6. Do not hang it on a news hook. Use the year in the title only when people search with it ("in 2026"); keep its publish date when you refresh it.
 
 **Signature posts (Sunday).** Rules on top of everything else in this guide:
 
@@ -310,7 +310,7 @@ Researched 7 December 2026. IBM, McKinsey, HubSpot, Atlassian, SAP, AWS and Goog
 3. Statistics pages earn the most links. Foundation's 2026 study of 24 B2B brands found statistics pages earn 4.25 times their share of referring domains, and glossary pages 1.47 times; many winners are roundups of other people's data. Our version: every figure linked to the original study, what it measures, the year, and a "often misquoted" table. Tag the post `Statistics` (the page then shows a "Cite this page" box), put the year in the title, keep the same URL and refresh it each year (HubSpot keeps its annual report at one address, which earned 88,892 backlinks).
 4. Hubs help other pages rank. Atlassian's agile hub draws about 597,000 visitors a month; HubSpot found its hub pages rarely rank themselves but lift the posts under them. Link every post up to its service page and across to the posts in the same cluster.
 5. Free tools are traffic. HubSpot's email signature generator brings about 134,000 visits a month (Ahrefs). Keep the weekly calculator.
-6. Show who wrote it and when it was updated. IBM and McKinsey pages carry named authors and an "Updated" date at the top.
+6. Show who wrote it and when it was published. IBM and McKinsey pages carry named authors and a date at the top.
 
 Statistics pages so far: /blog/technical-debt-statistics, /blog/erp-implementation-statistics (both 7 December 2026). Next in line: software project failure statistics (open the Standish and PMI sources themselves), predictive maintenance and downtime statistics (US Department of Energy, NIST, Siemens), AI adoption statistics (US Census Bureau Business Trends and Outlook Survey, McKinsey State of AI).
 
@@ -329,7 +329,7 @@ Before choosing a topic, spend a few minutes seeing what buyers are actually rea
 
 Score each candidate quickly: is it new, is search interest rising, does it change a decision for our readers, and can we say something the top results do not? Pick the one that scores best on all four. Use the exact words people use on Reddit and in "People also ask" for headings and FAQs.
 
-If nothing clears the bar today, do not publish a thin post. Instead, refresh the post that `_performance.md` lists as closest to page one (better title, clearer answer, new facts, `updated:` set to today), or skip the day and say so. Google treats lots of low-value pages as spam; one strong post beats three weak ones.
+If nothing clears the bar today, do not publish a thin post. Instead, refresh the post that `_performance.md` lists as closest to page one (better title, clearer answer, new facts; the publish date stays), or skip the day and say so. Google treats lots of low-value pages as spam; one strong post beats three weak ones.
 
 ## Search, trends and what is working
 
@@ -366,7 +366,7 @@ Rankings move every week. Treat each pattern below as a known risk with a set re
 | Ranks in the UK but not in the US | The US results reward US specifics | Add US figures, US rules and US examples where they are true and sourced. Do not add a US section padded with generic text |
 | New post not ranking after 7 days | Too early, or not indexed | Do not run `site:` searches or ask for manual indexing (owner decision; Search Console data comes from the owner's assistant). Link to the post from two related posts that already get impressions. Judge rankings after 21 days, not before |
 | Trending post fades after a week | News phrases die | Expected. Leave it, link it from the next post on the same theme, and refresh only if the story returns |
-| Post loses ground to a newer competitor page | Fresher figures or a better table | Refresh the numbers from primary sources, set `updated:`, add the missing table or worked example. Never copy their structure line by line |
+| Post loses ground to a newer competitor page | Fresher figures or a better table | Refresh the numbers from primary sources (publish date stays), add the missing table or worked example. Never copy their structure line by line |
 | Thin or generic draft | No primary source, no worked example, no opinion | Do not publish it. A post needs at least one thing a reader cannot get from the first three results: our own model, a worked example, a primary document read in full, or a clear judgement with reasons |
 | Measurement tool fails (SerpApi rate limit, Exa off topic, Bing off topic) | Plan limits or a bad query | There are two SerpApi connectors, Serpapi and SerpApi1, with the same tools: when one answers with a rate limit or an invalid key, repeat that search and the rest of the run on the other one, and say in the report which one you used. Run SerpApi searches in batches of about 10 with a short pause, put US and UK first so they are measured before any limit, and mark anything not measured as "not measured" rather than guessing. Search Console figures in `_search-console.md` outrank SerpApi checks when they disagree |
 

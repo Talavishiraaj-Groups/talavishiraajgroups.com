@@ -88,7 +88,7 @@ for (const file of files) {
   slugs.add(key);
   if (local && data.translationOf && !fs.existsSync(path.join('content/blog', `${data.translationOf}.md`))) errors.push(`translationOf names an English post that does not exist: ${data.translationOf}`);
   for (const k of ['title', 'description', 'date', 'tags', 'answer', 'faq', 'sources']) if (!data[k]) errors.push(`missing frontmatter: ${k}`);
-  if (data.updated && !/^\d{4}-\d{2}-\d{2}$/.test(data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : String(data.updated))) errors.push('updated must be YYYY-MM-DD');
+  if (data.updated) errors.push('remove updated: posts show only their publish date, also after an improvement (owner decision 21 Dec 2026)');
   const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date || '');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) errors.push('date must be YYYY-MM-DD');
   if (data.title && String(data.title).length > 60) errors.push(`title is ${String(data.title).length} chars; keep it to 60 so search results show it in full`);

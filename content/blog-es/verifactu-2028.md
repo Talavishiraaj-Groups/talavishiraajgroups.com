@@ -2,7 +2,6 @@
 title: "Verifactu 2028: qué software necesita su empresa y cuándo"
 description: "Verifactu 2028 depende de la votación del 22 de diciembre. Fechas, qué pasa si el decreto decae, multas y qué software elegir en España."
 date: 2026-12-19
-updated: 2026-12-20
 author: Dhiraj T H
 keyword: verifactu 2028
 tags: [Verifactu, Facturación, España]

@@ -2,7 +2,6 @@
 title: "KI-Schulungspflicht nach Artikel 4: Was seit Juli 2026 gilt"
 description: "Die KI-Schulungspflicht gilt weiter, aber mit neuem Wortlaut. Was Artikel 4 seit dem KI-Omnibus verlangt, was nicht Pflicht ist und wie Sie es belegen."
 date: 2026-12-12
-updated: 2026-12-12
 author: Dhiraj T H
 keyword: ki schulungspflicht
 tags: [KI-Verordnung, Schulung, KI]
