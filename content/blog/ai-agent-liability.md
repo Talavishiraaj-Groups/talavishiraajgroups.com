@@ -19,7 +19,7 @@ faq:
   - q: "Can you insure against AI agent mistakes?"
     a: "Yes. Armilla, a Lloyd's coverholder, sells standalone AI liability cover with limits up to $25 million to US and Canadian companies with at least $2 million in revenue, and Munich Re's aiSure pays when a model misses an agreed performance level. Expect the insurer to ask about your limits, approvals and logs."
   - q: "Can an AI vendor be held liable for a defective agent?"
-    a: "In the EU, more often from 8 December 2026. The new Product Liability Directive covers software and AI systems and applies to products placed on the market after 8 December 2026. In the US it depends mostly on your contract, so negotiate liability caps, indemnities and audit rights before rollout."
+    a: "In the EU, more often from 8 December 2026. The new Product Liability Directive treats software and AI systems as products, for anything sold or released after 8 December 2026. In the US it depends mostly on your contract, so negotiate liability caps, indemnities and audit rights before rollout."
 sources:
   - title: "TechCrunch: More banks say customers using AI agents are on their own, even if they get hacked"
     url: "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/"
@@ -87,7 +87,7 @@ Lawyers at Mayer Brown, in an advisory [summarized by PYMNTS](https://www.pymnts
 
 ### Can a company blame the AI itself?
 
-No, and a tribunal has already said so. In Moffatt v. Air Canada in February 2024, a British Columbia tribunal held the airline liable for its chatbot's wrong advice on bereavement fares. It rejected the idea that the chatbot was a separate entity, saying "it makes no difference whether the information comes from a static page or a chatbot," as [Mayflower Specialty summarizes](https://mayflowerspecialty.com/guides/agentic-ai-liability).
+No, and a tribunal has already said so. In Moffatt v. Air Canada in February 2024, a British Columbia tribunal held the airline liable for its chatbot's wrong advice on bereavement fares. It rejected the idea that the chatbot was a separate entity, finding that a customer should not have to tell a chatbot answer apart from a web page answer, as [Mayflower Specialty summarizes](https://mayflowerspecialty.com/guides/agentic-ai-liability).
 
 California has written the same rule into law. According to [Montague Law](https://montague.law/ai-agent-law/), California Civil Code 1714.46, in force since 1 January 2026, says a defendant who developed, modified or used an AI "may not assert" that the AI "autonomously caused the harm."
 
@@ -140,7 +140,7 @@ What it controls, and little else unless your contract says more. Veronica Glick
 
 Your instructions and settings are the evidence. When an agent overspends and your setup allowed it, the vendor will point at your setup.
 
-The EU is moving faster. The European Commission says its [new Product Liability Directive](https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en) covers software, including AI systems, and applies to products placed on the market after 8 December 2026. A manufacturer can be liable for defects that appear later through updates or machine learning. Any company selling an AI product into the EU now carries that exposure too. German readers: see our [German post on the new law](/de/blog/produkthaftung-ki-software).
+The EU is moving faster. The European Commission says its [new Product Liability Directive](https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en) brings software, AI systems included, under product liability for anything put on sale after 8 December 2026. A manufacturer can be liable for defects that appear later through updates or machine learning. Any company selling an AI product into the EU now carries that exposure too. German readers: see our [German post on the new law](/de/blog/produkthaftung-ki-software).
 
 ## How do you limit AI agent liability before an agent touches money?
 

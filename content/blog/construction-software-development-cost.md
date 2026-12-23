@@ -9,7 +9,7 @@ cover: { motif: bars, palette: mint, layout: number }
 answer: "Construction software development cost is usually $40,000 to $140,000 for a field app with daily logs, timecards and offline sync, $80,000 to $280,000 for a construction management platform with RFIs, change orders and an accounting link, and $160,000 to $525,000 or more for a full platform with estimating and job costing, on Avenva's 2026 hour estimates at US agency rates. The accounting sync moves the number most."
 faq:
   - q: "How much does it cost to build construction management software?"
-    a: "Published 2026 ranges agree on the shape. Avenva puts a construction management platform with RFIs, submittals, change orders, a field app and an accounting link at 800 to 1,600 hours, or $80,000 to $280,000 at $100 to $175 an hour. Digital Heroes gives $150,000 to $300,000 for a full project management platform in 6 to 10 months. Both are agency planning ranges, not quotes."
+    a: "Published 2026 ranges agree on the shape. Avenva puts a platform that handles requests for information, submittals and change orders, with a field app and an accounting link, at 800 to 1,600 hours, or $80,000 to $280,000 at $100 to $175 an hour. Digital Heroes gives $150,000 to $300,000 for a full project management platform in 6 to 10 months. Both are agency planning ranges, not quotes."
   - q: "How much does a construction field app cost?"
     a: "Avenva estimates 400 to 800 hours for a focused field app with daily logs, timecards, photos and offline sync, which is $40,000 to $140,000 at US agency rates. GMTA prices a field operations build with daily logs, manpower, equipment, photos and inspections at $40,000 to $70,000. Reliable offline sync is the part that pushes the cost up."
   - q: "How long does it take to build construction software?"
@@ -54,8 +54,8 @@ Avenva published hour estimates on 25 September 2026 for three common builds. Ho
 | Build | Typical scope | Hours | Cost at $100 to $175/hr |
 | --- | --- | --- | --- |
 | Focused field app | Daily logs, timecards, photos, offline sync | 400 to 800 | $40,000 to $140,000 |
-| Construction management platform | RFIs, submittals, change orders, field app, accounting link | 800 to 1,600 | $80,000 to $280,000 |
-| Full construction platform | Estimating, scheduling, job costing, pay apps, client portal | 1,600 to 3,000+ | $160,000 to $525,000+ |
+| Construction management platform | Field app, RFIs and submittals, change orders, link to accounting | 800 to 1,600 | $80,000 to $280,000 |
+| Full construction platform | Adds estimates, schedules, cost tracking per job, pay applications and a portal for owners | 1,600 to 3,000+ | $160,000 to $525,000+ |
 
 Source: Avenva's 2026 guide. Treat these as planning ranges, because nobody can price a system they have not scoped.
 
@@ -89,10 +89,10 @@ For a fuller line by line view, Digital Heroes published a worked example for a 
 
 Four things move a quote from the bottom of a range to the top.
 
-1. Accounting sync, and which direction it runs. GMTA prices a basic integration at $8,000 to $15,000 and a financial integration with job costing, commitments and billing at $50,000 to $100,000. [Digital Heroes](https://digitalheroesco.com/journal/cost-custom-construction-management-software-digital-heroes/) says reading a nightly export from Sage 300 CRE, Viewpoint Vista or QuickBooks is contained work, while writing commitments and change orders back against your cost codes is usually the largest single line. Our post on [ERP integration cost](/blog/erp-integration-cost) explains why one connection can cost more than a screen.
+1. Accounting sync, and which direction it runs. GMTA prices a basic integration at $8,000 to $15,000 and a financial integration with job costing, commitments and billing at $50,000 to $100,000. [Digital Heroes](https://digitalheroesco.com/journal/cost-custom-construction-management-software-digital-heroes/) treats a once-a-night read of exported data from Sage 300 CRE, Viewpoint Vista or QuickBooks as a limited job, while writing commitments and change orders back against your cost codes is usually the largest single line. Our post on [ERP integration cost](/blog/erp-integration-cost) explains why one connection can cost more than a screen.
 2. Offline field capture. Basements, tunnels and rural sites have no signal. Making sync reliable, with a rule for two people editing the same punch item, is hard engineering, and Avenva, YuSMP and Digital Heroes all list it as a cost driver.
 3. Payroll and subcontractor rules. On contracts over $2,000 for US public buildings or public works, the [Davis-Bacon and Related Acts](https://www.dol.gov/agencies/whd/government-contracts/construction) require locally prevailing wages. The Department of Labor's [Form WH-347 page](https://www.dol.gov/agencies/whd/forms/wh347) says covered contractors must submit payroll information weekly, each certified payroll with a signed Statement of Compliance. In the UK, contractors in the Construction Industry Scheme must verify subcontractors, file monthly returns and deduct 20% from registered subcontractors' payments or 30% from unregistered ones, according to [GOV.UK](https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor). Software that produces these records needs extra fields, checks and tests.
-4. Model and design data. Pulling Revit or Navisworks data in for clash checks or quantity takeoff adds its own data pipeline. Digital Heroes calls it worth it for design build and heavy mechanical work, and not worth it for most general contractors in a first release.
+4. Model and design data. Pulling Revit or Navisworks data in for clash checks or quantity takeoff adds its own data pipeline. Digital Heroes sees the payoff in design build and heavy mechanical work; for a typical general contractor it suggests leaving it out of version one.
 
 ![US Department of Labor instructions on who must sign the Statement of Compliance on Form WH-347](/blog-images/dol-certified-payroll-form-wh-347.png "From the form: US Department of Labor | What the signature on a certified payroll involves, from the Department of Labor's Form WH-347 instructions. Payroll software has to support it every week. Highlight ours.")
 

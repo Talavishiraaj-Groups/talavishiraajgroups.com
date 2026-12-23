@@ -82,7 +82,7 @@ Note that this is a prediction about meeting goals, not a count of abandoned pro
 
 ## What drives ERP success and failure?
 
-- [Prosci's 2025 study of ERP implementations](https://www.prosci.com/blog/why-do-erp-implementations-fail) found that human factors matter 6 times more than technical factors in improving ERP benefits.
+- [Prosci's 2025 study of ERP implementations](https://www.prosci.com/blog/why-do-erp-implementations-fail) puts the people side of an ERP rollout at six times the weight of the technical side when it comes to getting the benefits.
 - Panorama's 2026 survey found fewer than a quarter of organizations reported an intense focus on organizational change management.
 - More than half of organizations in the 2026 survey improved only their key business processes, not most of them.
 - The share realizing benefits from "removing silos" rose from 55.2% to 77.4% year on year. Productivity and efficiency benefits were the ones most often realized as expected; new operating model benefits were the hardest.

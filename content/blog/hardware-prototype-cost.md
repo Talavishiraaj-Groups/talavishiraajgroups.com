@@ -98,7 +98,7 @@ Four decisions, mostly made in the first month, move the cost more than anything
 - How many board revisions you plan for. Interface RnD calls one revision optimistic on anything with a radio, two realistic and three normal on complex boards. A quote with one revision has moved the rest into change orders.
 - How finished the spec is. "Waterproof" leaves the engineer designing for the worst case. "Survives 30 minutes at one meter" gives them a target they can price.
 
-The rate card matters too. RMBG, an engineering firm, compiles senior embedded engineer rates of $120 to $180 an hour in the US, $90 to $130 in Western Europe and $40 to $70 in India, Vietnam or the Philippines. It also notes that offshore work gives up most US research and development tax relief, so the cheapest hour is not automatically the cheapest project.
+The rate card matters too. RMBG, an engineering firm, gathers hourly rates for a senior embedded engineer: $40 to $70 in India, Vietnam or the Philippines, $90 to $130 across Western Europe, and $120 to $180 in the US. It also notes that offshore work gives up most US research and development tax relief, so the cheapest hour is not automatically the cheapest project.
 
 ## What does a prototype cost a US company after tax?
 
@@ -112,7 +112,7 @@ On a $60,000 works-like prototype that qualifies, that is roughly the difference
 
 The stages are the same. The currency and the certification differ. DENOTEC, a UK electronics design firm, puts a functional prototype at £20,000 to £60,000 or more and a proof of concept at £10,000 to £30,000. For selling into Europe, testing for the CE mark (the EU's conformity marking) replaces or adds to the work for the US Federal Communications Commission (FCC).
 
-RMBG estimates EU plus US market access for [a typical connected consumer device](/sectors/iot-connected-devices) with a pre-certified radio at €60,000 to €120,000 all in, over about nine months. That is far above the Predictable Designs range because it covers a full certification campaign for an online consumer product rather than a simple device. Check which kind of product a figure describes before you budget with it.
+RMBG estimates EU plus US market access for [a typical connected consumer device](/sectors/iot-connected-devices) built around an already certified radio module at €60,000 to €120,000 all in, over about nine months. That is far above the Predictable Designs range because it covers a full certification campaign for an online consumer product rather than a simple device. Check which kind of product a figure describes before you budget with it.
 
 ## Questions to ask a vendor before you sign
 

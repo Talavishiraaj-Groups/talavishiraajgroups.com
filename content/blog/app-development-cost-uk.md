@@ -103,7 +103,7 @@ The offshore column needs one warning that most UK cost guides leave out, and it
 
 ## Does building abroad change your UK tax position?
 
-Yes, if any of the work would count as research and development. For accounting periods beginning on or after 1 April 2024, contractor payments for R&D done outside the UK are excluded from both the merged R&D expenditure credit (RDEC) scheme and enhanced R&D intensive support, according to HM Revenue and Customs (HMRC) in its manual at [CIRD150500](https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual/cird150500).
+Yes, if any of the work would count as research and development. From accounting periods that start on 1 April 2024, contractor payments for R&D done outside the UK are excluded from both the merged R&D expenditure credit (RDEC) scheme and enhanced R&D intensive support, according to HM Revenue and Customs (HMRC) in its manual at [CIRD150500](https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual/cird150500).
 
 ![HMRC manual paragraph excluding overseas contractor payments from research and development tax relief](/blog-images/hmrc-overseas-rd-contractors.png "From the manual: HMRC | HMRC manual CIRD150500, general rule. EPW means externally provided worker. Highlight ours. Contains public sector information licensed under the Open Government Licence v3.0.")
 

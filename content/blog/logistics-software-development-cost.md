@@ -67,11 +67,11 @@ Most buyers price a named system, such as a transport management system (TMS) or
 | --- | --- | --- | --- |
 | Route optimization or driver app | $25,000 to $60,000 | 2 to 4 months | GPS, map data, mobile app |
 | Fleet management and telematics | $40,000 to $120,000 | 3 to 6 months | Device and telematics feeds |
-| Transport management system (TMS) | $40,000 to $180,000 | 4 to 8 months | Carrier APIs, EDI, rate management |
+| Transport management system (TMS) | $40,000 to $180,000 | 4 to 8 months | Links to carriers, EDI, managing rates |
 | Warehouse management system (WMS) | $40,000 to $180,000 | 4 to 8 months | Scanning, inventory logic, ERP link |
 | Supply chain visibility or control tower | $180,000 to $500,000+ | 7 to 12 months | Live data from many sources |
 
-GlobeSoft bases these on an offshore team and says a US or Western European shop at $120 to $200 an hour costs two to three times as much. Two companies asking for "a TMS" can get prices three times apart, because one needs a single carrier connection and the other needs forty.
+GlobeSoft bases these on an offshore team and adds that the same work from a US or Western European firm, billing $120 to $200 an hour, costs two to three times more. Two companies asking for "a TMS" can get prices three times apart, because one needs a single carrier connection and the other needs forty.
 
 ### Why the same build can cost $24,000 or $240,000
 

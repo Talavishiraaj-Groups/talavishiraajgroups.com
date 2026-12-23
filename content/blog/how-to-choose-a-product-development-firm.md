@@ -65,7 +65,7 @@ Cardinal Peak adds two quick checks. Ask how many people are on their quality as
 
 Most US design firms charge from $100 to more than $200 an hour, according to [Cad Crowd](https://www.cadcrowd.com/blog/cost-estimation-for-an-electronic-product-design-services-rates-and-pricing-for-your-company/), and some offshore firms advertise $20 to $25. Cad Crowd's explanation for the gap is speed: an experienced team can finish in far fewer hours.
 
-RMBG compiled 2026 rates for a senior embedded engineer: $120 to $180 an hour in the US, $90 to $130 in Western Europe and $40 to $70 in India, Vietnam or the Philippines. Unbox publishes planning ranges by stage, which help you sanity check the total.
+By RMBG's 2026 figures, an hour of a senior embedded engineer runs about $40 to $70 in India, Vietnam or the Philippines, $90 to $130 in Western Europe and $120 to $180 in the US. Unbox publishes planning ranges by stage, which help you sanity check the total.
 
 | Stage | Typical timeline | Typical investment |
 | --- | --- | --- |
@@ -96,7 +96,7 @@ You should, but only if the contract says so. Under US copyright law, work by an
 
 ![US Copyright Office circular listing the categories of commissioned work that can be a work made for hire](/blog-images/copyright-office-work-made-for-hire.png "From the circular: US Copyright Office | Part of the list in the US Copyright Office's Circular 30. Firmware and CAD files are not named in it. Highlight ours.")
 
-Cardinal Peak warns about firms that keep a "predeveloped" piece of the design and use it to keep you tied to them. Unbox's list of manufacturing questions adds who owns the tooling, who controls the CAD and production documents, and whether the product can move to another factory if the first one fails.
+Cardinal Peak warns about firms that keep a "predeveloped" piece of the design and use it to keep you tied to them. Unbox's list of manufacturing questions adds three more: whose name the tooling is in, who holds the CAD files and production paperwork, and whether the product can move to another factory if the first one fails.
 
 ## Red flags and questions to ask before you sign
 

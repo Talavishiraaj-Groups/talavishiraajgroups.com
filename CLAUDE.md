@@ -11,7 +11,7 @@ Target markets in priority order: United States, United Kingdom, United Arab Emi
 
 ## Blog
 
-- Posts are Markdown in `content/blog/*.md`. Rules in `BLOG_WRITING_GUIDE.md`; quality gate `npm run blog:check`; IndexNow ping `npm run blog:ping -- /blog/<slug>`.
+- Posts are Markdown in `content/blog/*.md`. Rules in `BLOG_WRITING_GUIDE.md`; quality gate `npm run blog:check`; originality gate `npm run blog:original -- <post> <saved sources>` (no passage copied from a source, owner rule 23 Dec 2026); IndexNow ping `npm run blog:ping -- /blog/<slug>`.
 - Covers are generated from each post (`src/lib/cover.ts`); in-post `chart`, `stats` and `steps` blocks render as visuals (`src/lib/blog-visuals.ts`).
 - A daily cloud routine (9:40 PM IST) publishes a new post every day at a random time (owner decision 21 Dec 2026, reviewed at the AdSense resubmission on 11 Jan 2027); a weekly routine (Mondays 9:00 AM IST) checks rankings and trends and writes `content/blog/_performance.md`.
 

@@ -74,7 +74,7 @@ OpenAI's own numbers point at the same kinds of jobs.
 - Financial analysis. On an analyst test from Artificial Analysis, built on real spreadsheets and reports, Astra answered 62.5% of questions correctly on all five attempts.
 - Slides and documents. OpenAI says Astra follows company templates closely, down to fonts and layout.
 
-Sol, meanwhile, is close behind on a lot of everyday work. On Cognition's FrontierCode 2.0 coding test, OpenAI reports Sol within 0.5 points of Astra at about one fifth of the cost. GitHub says Sol caught nearly twice as many real issues in code review as GPT-6.1 Sol.
+Sol, meanwhile, is close behind on a lot of everyday work. On Cognition's FrontierCode 2.0 coding test, OpenAI reports Sol within 0.5 points of Astra at about one fifth of the cost. In GitHub's code review testing, the new Sol found close to double the genuine problems its 6.1 predecessor did.
 
 A simple rule we use: if a person would spend more than an hour checking or redoing the output, try Astra. If the task is short, repeated many times a day, or easy to check, use Sol.
 

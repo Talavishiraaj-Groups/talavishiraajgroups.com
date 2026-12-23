@@ -6,12 +6,12 @@ author: Dhiraj T H
 keyword: opus 5.6 vs sonnet 5.6
 tags: [AI models, Cost, Anthropic]
 cover: { motif: wave, palette: night, layout: data }
-answer: "Run Sonnet 5.6 by default and send Opus 5.6 only the jobs where it clearly wins. Sonnet costs $2 per million input tokens and $10 per million output tokens, half of Opus at $4 and $20. On Anthropic's own tests the gap is small for healthcare questions (76.7% against 76.1%) and large for robotics (82.2% against 59.6%) and CAD (91.4% against 82.0%). Both models reroute some biology and cryptography work to older models."
+answer: "Run Sonnet 5.6 by default and send Opus 5.6 only the jobs where it clearly wins. Sonnet costs half as much as Opus: $2 and $10 against $4 and $20 a million tokens in and out. On Anthropic's own tests the gap is small for healthcare questions (76.7% against 76.1%) and large for robotics (82.2% against 59.6%) and CAD (91.4% against 82.0%). Both models reroute some biology and cryptography work to older models."
 faq:
   - q: "Is Claude Opus 5.6 out?"
     a: "Yes. Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December 2026. Both are on the Claude Platform as claude-opus-5-6 and claude-sonnet-5-6, and on Amazon Web Services, Google Cloud and Microsoft Foundry. Sonnet 5.6 is also the new default for free claude.ai accounts."
   - q: "Is Opus 5.6 more expensive than Opus 5.5?"
-    a: "Not per token. Opus 5.6 keeps Opus 5.5's price of $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 keeps Sonnet 5.5's $2 and $10. Cost per task can still move: Anthropic says Sonnet 5.6 costs about 10% more at default settings in Claude Code because it pulls more tools into its context."
+    a: "Not per token. Each keeps its predecessor's rates: Opus 5.6 at $4 a million tokens in and $20 a million out, Sonnet 5.6 at $2 and $10. Cost per task can still move: Anthropic says Sonnet 5.6 costs about 10% more at default settings in Claude Code because it pulls more tools into its context."
   - q: "Which is better, GPT-6.3 Astra or Claude Opus 5.6?"
     a: "On the table Anthropic published, Opus 5.6 scores higher than GPT-6.3 Astra on most tests, including agentic coding (57.6% against 44.1% on FrontierCode 2.0). These are Anthropic's own runs, so test both on your own work. On business workflow automation the same table puts Google's Gemini 4 Neon first, at 71% against 63% for Opus 5.6."
   - q: "Can I turn off thinking on Opus 5.6 or Sonnet 5.6?"
@@ -33,9 +33,9 @@ Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026, at the sa
 
 ## What did Anthropic release on 21 December?
 
-Two models, priced exactly like the ones they replace. [Anthropic's announcement](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) lists Opus 5.6 at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 and $10. A fast mode for Opus 5.6, live on Google Cloud first, runs up to 2.5 times faster for $8 and $40.
+Two models, priced exactly like the ones they replace. [Anthropic's announcement](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) prices Opus 5.6 at $4 for every million tokens sent and $20 for every million generated; Sonnet 5.6 costs $2 and $10. A fast mode for Opus 5.6, live on Google Cloud first, runs up to 2.5 times faster for $8 and $40.
 
-Anthropic describes Opus 5.6 as better at vision and spatial work: reading dense charts, front-end design, 3D models and simulations. Sonnet 5.6 is pitched as the dependable model for high-volume work. One external tester had it audit 540 pages of company documents, and it found 94% of the planted errors against 65% for Sonnet 5.5.
+Anthropic describes Opus 5.6 as better at vision and spatial work: reading dense charts, front-end design, 3D models and simulations. Sonnet 5.6 is pitched as the dependable model for high-volume work. In one outside test it checked a 540-page set of company documents seeded with errors and caught 94% of them, where Sonnet 5.5 caught 65%.
 
 ```stats
 [ { "value": "$2 vs $4", "label": "Sonnet 5.6 and Opus 5.6 price per million input tokens" }, { "value": "+22.6 pts", "label": "Opus lead over Sonnet on the RoboDojo robotics test (82.2% vs 59.6%)" }, { "value": "+0.6 pts", "label": "Opus lead on HealthBench Professional (76.7% vs 76.1%)" }, { "value": "<0.1%", "label": "Anthropic's estimate of sessions hit by the new pretraining block" } ]

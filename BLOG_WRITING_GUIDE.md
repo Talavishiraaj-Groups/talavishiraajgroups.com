@@ -6,11 +6,43 @@ This is the brief for every post on /blog, including the ones written by the dai
 
 1. **No automated rank checking on Google.** Google's spam policies name "scraping results for rank-checking purposes" as a violation. The weekly review therefore skips step 3's Google rankings and the Google searches in step 3b of its prompt: never look up our own position, or whether we appear, with SerpApi's Google engines or a `site:` search. Take positions, queries and countries from `content/blog/_search-console.md` (real Google data) and say its date. Bing, Exa and asking assistants are fine. Keep SerpApi for a small number of topic checks before writing a post, never for our own rankings. Two SerpApi connectors are attached (Serpapi and Serpapi1): try one, and if it is out of searches, rate limited or failing, use the other straight away. Report a check as "not measured" only when both fail, and say under NEEDS OWNER which one is empty.
 2. **Value, not volume.** No post goes out only because a day is free. See the value test.
-3. **No copying.** Facts are restated in our own words with a link. A quote is short and marked as one. Pictures come from sources that allow reuse, with credit.
+3. **No copying, ever.** Facts are restated in our own words with a link. A quote is short and marked as one. Pictures come from sources that allow reuse, with credit. Every post and every improvement must pass the originality check before it is committed (see "Originality and our own angle"). Copied text can block AdSense approval, stop payouts and bring copyright claims.
 4. **Links.** Never buy, sell or swap links. A paid or sponsored link would need `rel="sponsored"`; we publish none.
 5. **Honest authorship.** Never invent a person, an experience, a review or a client, and never state that a person wrote or checked something unless that happened.
 6. **Natural wording.** Use the keyword where it reads naturally. If a sentence sounds odd read aloud, drop the keyword.
 7. **One date only.** A post shows the day it was published and nothing else, also after it is improved (owner decision 21 Dec 2026). Never add `updated:` (the checker refuses it) and never change `date:`. Improve a post only with real changes a returning reader would notice: new or corrected facts, a new section, table or worked example.
+
+## How to use these rules (owner, 23 December 2026)
+
+The goal is to rank first for our buyer questions in the United States, United Kingdom, UAE, Europe and India, and to turn those readers into enquiries, without ever giving anyone a reason to report the site. Nobody can promise first place; we earn it with the most useful, most honest page on each question, improved week by week from our own Search Console data.
+
+**Hard lines. Never bend these, whatever else happens:**
+
+1. Never copy: our own words, our own order, short marked quotes only (see "Originality and our own angle").
+2. Never invent: no made-up facts, figures, quotes, people, clients, results or experiences.
+3. Dates never move: a post or page shows the day it was first published, also after an improvement. Never add `updated:`, never change `date:`, never move a page date.
+4. No spam: no automated rank checks on Google, no doorway or near-duplicate pages, no keyword stuffing, no hidden text, no bought, sold or swapped links, no fake reviews, no asking anyone to click ads.
+5. No client information anywhere public, and nothing that touches money, accounts, credentials or outreach without the owner.
+6. Never force-push or rewrite history.
+
+**Everything else is judgment.** Word counts, section counts, the day plan, lanes, picture rules and checker warnings exist to make good posts likely, not to win arguments with reality. When following one of them would make a post worse for the reader (a story that needs 900 words, not 1,200; a news day with nothing worth writing; a source that has no reusable picture; a checker warning on a fixed legal phrase), do the sensible thing, stay inside the hard lines, and say in the run report which rule you set aside and why, in one line. An official name, a law's title or a defined term that cannot be said another way goes in quotation marks rather than being forced into odd wording.
+
+**Ask when it would help.** At the end of each week the Monday review may put up to three short questions or ideas for the owner ("Questions for Dhiraj"): something only the owner knows, a choice between two directions, or an idea that needs the owner's yes. Never questions that only check posts, and never more than three. The owner answers when there is time; the work does not wait for the answer.
+
+**The rules improve too.** These rules are a working draft, not a law. When the data, a Google policy change or a repeated "rule set aside" shows a rule is wrong, too strict or missing, the Monday review writes it under "Rules set aside this week" as "Rule upgrade suggested: <rule>, <change>, <evidence>". The owner's assistant applies sensible upgrades to this guide, the checkers and the routines at the next comeback and notes the date here. Soft rules can change on evidence alone; a hard line changes only with the owner's yes. Rule upgrades never move a published date and never loosen the originality check.
+
+## Originality and our own angle
+
+Owner rule, 23 December 2026: nothing on the site may read like the pages it was researched from. Facts cannot be owned, but the words, order and structure of someone else's page can, and Google's AdSense policies refuse ads on copied content and close accounts over copyright. So:
+
+1. **Read, close, then write.** Read each source, note the facts (number, date, who said it, the link), close the page, and write the post from the notes in our own words and our own order. Never paste a sentence and edit it.
+2. **Save every source you used.** While researching, save the text of each page or document you take a fact from as a file in `/tmp/sources/` (one `.txt` or `.html` per source). A PDF can be saved as text with `pdftotext`.
+3. **Run the originality check before every commit:** `npm run blog:original -- <post file> /tmp/sources`. It fails on 10 or more words in a row taken from a source outside quotation marks, on any quote over 30 words, and on more than 60 quoted words in a post. Rewrite every flagged passage from your own understanding (not by swapping a few words) and run it again until it says "Original". Prices, names and job titles may match in short runs; whole sentences may not.
+4. **Quotes are rare.** Quote only when the exact words matter (a law, a regulator's ruling, a company's own admission), mark them with quotation marks, name the source in the sentence and link it. At most three quotes in a post.
+5. **Take a different angle from the top results.** Before writing, open the top results for the keyword and write down in one line what each one says. Our post must take a position or angle none of them takes, for example: the decision the buyer actually faces instead of a definition; the cost over three years instead of the sticker price; what goes wrong and who pays; the view from a regulator's or court's document; a worked example with our own numbers; the opposite conclusion when the evidence supports it. Name that angle in the run report as "Angle:", next to "Adds:".
+6. **Our own structure.** Do not follow a source's headings or order. Headings come from the questions buyers type (Search Console, People also ask), and the order from what this reader needs first.
+7. **Pictures and data.** Only pictures we make (our calculators, our charts drawn from public numbers) or official documents whose licence allows reuse (governments, the EU, regulators), always credited in the caption. Never stock photos, generated images or other companies' pictures. Tables and charts are built by us from the numbers, never copied as a screenshot of someone else's table unless it is an official document that allows reuse.
+8. **If in doubt, leave it out.** If a fact cannot be said in our own words without losing its meaning, quote it briefly or drop it.
 
 ## Why the blog exists
 
@@ -585,7 +617,7 @@ Do not put an H1 in the body. Use `##` and `###` only.
 
    Catch-up and extra posts: when a missed day is made up later by hand, or an extra page such as a statistics page is added outside the daily slot, the post carries `catchup: true` in its frontmatter and the date it was actually published. A post with `catchup: true` does not count when the daily run checks whether today's post is already out, so the regular post for that day still goes out. Do not repeat a catch-up post's topic.
 4. Fact check before anything else. Go through the post line by line, including the title, description, short answer, FAQ answers, chart and stats numbers. For every fact, number, date and name, confirm it against the source page you opened. Remove anything you cannot confirm. Check that every link opens, and use the final address: if a link redirects (`curl -s -o /dev/null -w "%{http_code} %{redirect_url}" <url>` shows 301 or 302), replace it with the address it redirects to.
-5. Run `npm run blog:check -- content/blog/<slug>.md`. Fix every ERROR and look at every warning. Repeat until it passes. Then reread the whole post once more against the voice rules; the checker cannot catch everything.
+5. Run `npm run blog:original -- content/blog/<slug>.md /tmp/sources` and rewrite every flagged passage until it says "Original" (see "Originality and our own angle"). Then run `npm run blog:check -- content/blog/<slug>.md`. Fix every ERROR and look at every warning. Repeat until both pass. Then reread the whole post once more against the voice rules; the checker cannot catch everything.
 6. Commit only that file with the message `Blog: <title>` and push to `main`. Vercel publishes it in about two minutes.
 7. Wait three minutes, check that `https://www.talavishiraajgroups.com/blog/<slug>` returns 200, then run `npm run blog:ping -- /blog/<slug>`.
 8. If the Vercel build fails, revert the commit so the site stays up, and report why.

@@ -60,7 +60,7 @@ Think of it as moving from "sold as is" to "sold with a service contract the law
 
 ## How long must you support a product?
 
-At least five years, unless the product is expected to be in use for less, in which case the support period matches its expected life. Article 13 says the period must reflect how long customers will reasonably use the product. By that test, a router or factory controller that stays on a wall for ten years is likely to need more than five.
+Five years is the floor. A product with a shorter expected life can have a support period that simply matches that life. Article 13 says the period must reflect how long customers will reasonably use the product. By that test, a router or factory controller that stays on a wall for ten years is likely to need more than five.
 
 Three more numbers in Article 13 matter for budgets:
 

@@ -86,7 +86,7 @@ Most people expect failing projects to overspend. In this data the opposite is f
 
 Across all 144, 78 projects (54%) forecast spending at least 5% below their plan for the year, 49 (34%) were within 5% either way, and 17 (12%) were more than 5% over. Together the forecasts came in 8% below the combined plan for the year. For ICT the median project was 11.7% under.
 
-Why does that matter? Because on a funded project, money not spent usually means work not done. When we searched the written explanations of the 78 underspending projects, 42 used words such as "delay", "slip" or "re-profile". The Ministry of Justice networks project put it plainly: "The underspend is due to reduced in-year activities, requiring costs to be re-profiled into future years."
+Why does that matter? Because on a funded project, money not spent usually means work not done. When we searched the written explanations of the 78 underspending projects, 42 used words such as "delay", "slip" or "re-profile". The Ministry of Justice networks project is a plain example: it spent less because it did less work this year, and moved the costs into later years.
 
 Not every underspend is a delay. The Home Office's Law Enforcement Data Service says its reported gap compares a baseline that includes optimism bias with actual spend, and that its real variance was 4.6%. So read the explanation before you panic. But as a first screen, a project that is spending well below plan is usually a project that is running late.
 
@@ -96,11 +96,11 @@ The written explanations in the data file are more useful than the ratings. Four
 
 ### Optimistic plans
 
-The Ministry of Defence's New Style of IT (Deployed) programme is rated Red. Its own explanation says it is 12 months behind schedule for its maritime and land users, and that "the delays stem from overly optimistic planning assumptions, ongoing resource and funding constraints". Its end date moved from 31 March 2029 to 30 April 2030, and it "is currently being reset with a reduced scope to ensure it can deliver within budget". Whole life cost: £1.6 billion in 2024 to 2025 prices.
+The Ministry of Defence's New Style of IT (Deployed) programme is rated Red. Its own explanation says it is 12 months behind schedule for its maritime and land users, and that "the delays stem from overly optimistic planning assumptions, ongoing resource and funding constraints". Its end date moved from 31 March 2029 to 30 April 2030, and it is now being reset with less scope so it can stay inside its budget. Whole life cost: £1.6 billion in 2024 to 2025 prices.
 
 ### Rescoping when the old system cannot wait
 
-The Police National Database programme changed course. The Home Office says it decided to bring the service in house because of "the ageing platform, increasing instability, and its inability to meet modern security standards". Whole life cost fell from £387.64 million to £289.42 million, and the end date moved from 31 March 2026 to 27 October 2027. The rating improved to Amber after the reset. Cutting scope to protect continuity shows up as both a smaller budget and a later date.
+The Police National Database programme changed course. The Home Office says it decided to bring the service in house because of "the ageing platform, increasing instability, and its inability to meet modern security standards". Whole life cost fell from £387.64 million to £289.42 million, and completion slipped by about 19 months, from 31 March 2026 to 27 October 2027. The rating improved to Amber after the reset. Cutting scope to protect continuity shows up as both a smaller budget and a later date.
 
 ### Contingency that turns Amber into Green
 

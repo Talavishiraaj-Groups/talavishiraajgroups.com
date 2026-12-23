@@ -17,7 +17,7 @@ faq:
   - q: "How do you measure AI ROI beyond usage metrics and seat counts?"
     a: "Usage and seat counts show that people open the tool, not that it pays. Track the business number the tool should move for the teams that use it, against a similar team that does not, and count the hours saved only where they went into work that earns or saves money."
   - q: "Why do so many AI projects fail to show ROI?"
-    a: "Mostly because the value was never defined. Gartner found that at least 50% of generative AI projects were abandoned after proof of concept by the end of 2025, citing poor data, weak risk controls, rising costs or unclear value. Picking the business number first fixes the last of those."
+    a: "Mostly because the value was never defined. Gartner says half or more of generative AI projects were dropped after the proof of concept stage by the end of 2025, citing poor data, weak risk controls, rising costs or unclear value. Picking the business number first fixes the last of those."
 sources:
   - title: "IBM: How to maximize AI ROI in 2026"
     url: "https://www.ibm.com/think/insights/ai-roi"
@@ -121,7 +121,7 @@ There is no universal benchmark, so be wary of anyone who quotes one. The useful
 
 Published surveys show how wide the spread is. Among technology companies, [EY found](https://www.ey.com/en_us/insights/tech-sector/how-can-you-break-out-of-the-ai-roi-trap) that about 16% report zero ROI from generative AI copilot projects, while 43% see returns above 50%. In [BCG's 2025 study](https://media-publications.bcg.com/The-Widening-AI-Value-Gap-October-2025.pdf) of more than 1,250 firms, 60% reported no material value at all.
 
-Our rule of thumb: set a payback period your finance team would accept for any other investment, often 12 to 24 months, and a kill threshold before launch. If the pilot has not moved the business number by the first review, stop or change course. [Gartner found](https://www.gartner.com/en/articles/genai-project-failure) that at least 50% of generative AI projects were abandoned after proof of concept by the end of 2025. Dropping a weak pilot early is cheaper than funding it for another year.
+Our rule of thumb: set a payback period your finance team would accept for any other investment, often 12 to 24 months, and a kill threshold before launch. If the pilot has not moved the business number by the first review, stop or change course. [Gartner found](https://www.gartner.com/en/articles/genai-project-failure) that half or more of generative AI projects were dropped once the proof of concept ended, by the end of 2025. Dropping a weak pilot early is cheaper than funding it for another year.
 
 ## Record the baseline this week
 

@@ -17,7 +17,7 @@ faq:
   - q: "Should an insurer build or buy a policy administration system?"
     a: "Most should buy the core and build around it. Core policy, billing and claims platforms already exist and are widely used, so a custom core makes sense mainly for new product types or unusual models. The custom budget usually goes to portals, quoting, integrations and automation."
   - q: "What do insurance regulators expect from a software vendor?"
-    a: "In US states that adopted the NAIC Insurance Data Security Model Law, an insurer must use due diligence when picking a third-party service provider and require it to protect the systems and data it can reach. In the EU, DORA has applied to insurers since 17 January 2025, including rules on technology providers."
+    a: "In US states that adopted the NAIC Insurance Data Security Model Law, an insurer must use due diligence when picking a third-party service provider and require it to protect the systems and data it can reach. In the EU, insurers have been under DORA since 17 January 2025, and it reaches their technology providers too."
 sources:
   - title: "Hyperlink InfoSystem: Insurance App Development Cost 2027, Complete Cost Breakdown (13 November 2026)"
     url: "https://www.hyperlinkinfosystem.com/blog/insurance-app-development-cost"
@@ -50,8 +50,8 @@ UpBusiness published hour estimates for each system type on 10 November. We like
 | System | Typical hours | At $35/hr (India) | At $120/hr (US, our calculation) | Typical timeline |
 | --- | --- | --- | --- | --- |
 | Customer self-service app | 600 to 1,200 | $21,000 to $42,000 | $72,000 to $144,000 | 3 to 6 months |
-| Agent or broker portal | 600 to 1,500 | $21,000 to $52,500 | $72,000 to $180,000 | 3 to 6 months |
-| Rating and quoting engine | 800 to 2,000 | $28,000 to $70,000 | $96,000 to $240,000 | 4 to 8 months |
+| Portal for agents and brokers | 600 to 1,500 | $21,000 to $52,500 | $72,000 to $180,000 | 3 to 6 months |
+| Engine for rating and quotes | 800 to 2,000 | $28,000 to $70,000 | $96,000 to $240,000 | 4 to 8 months |
 | Underwriting workbench | 1,000 to 2,500 | $35,000 to $87,500 | $120,000 to $300,000 | Not given |
 | Claims management system | 1,200 to 3,000 | $42,000 to $105,000 | $144,000 to $360,000 | 6 to 12 months |
 | Policy administration system | 2,000 to 5,000+ | $70,000 to $175,000+ | $240,000 to $600,000+ | 9 to 18 months+ |
@@ -82,7 +82,7 @@ We applied the rate bands Hyperlink publishes for other regions to the same 1,60
 { "title": "Same 1,600 hour claims portal, different team rates", "unit": "$", "data": [ { "label": "India, $35/hr", "value": 56000 }, { "label": "Eastern Europe or Latin America, $50/hr", "value": 80000 }, { "label": "Eastern Europe or Latin America, $95/hr", "value": 152000 }, { "label": "US or Western Europe, $120/hr", "value": 192000 }, { "label": "US or Western Europe, $200/hr", "value": 320000 } ], "highlight": 3, "note": "Our calculation from UpBusiness's 1,600 hour estimate and Hyperlink InfoSystem's regional rate table" }
 ```
 
-So the honest range for one claims portal is about $56,000 to $320,000 before anyone debates features. Two lines sit outside both ends. UpBusiness says to plan 15% to 25% of the build cost each year for support and changes, which is $8,400 to $14,000 a year on the $56,000 version and $28,800 to $48,000 on the $192,000 one. And integration fees for payments, identity checks and document services keep running after launch.
+So the honest range for one claims portal is about $56,000 to $320,000 before anyone debates features. Two lines sit outside both ends. UpBusiness budgets support and changes at 15% to 25% of the build cost a year, which is $8,400 to $14,000 a year on the $56,000 version and $28,800 to $48,000 on the $192,000 one. And integration fees for payments, identity checks and document services keep running after launch.
 
 Building it in house looks different again. The US Bureau of Labor Statistics puts the [median software developer wage](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) at $135,980 a year in May 2025. At about 2,080 working hours a year, that is roughly $65 an hour, so 1,600 hours is about $105,000 in salary alone, before benefits, recruiting and the months spent hiring people who know claims. Our [in-house vs agency](/in-house-vs-agency) page walks through that choice.
 
@@ -92,7 +92,7 @@ Four things move a quote from the bottom of a range to the top.
 
 1. Product lines. Each line brings its own rating rules, forms and documents. A portal for one personal auto product is a different job from one covering auto, home and small commercial.
 2. Core system integrations. Hyperlink prices core system integration alone at $15,000 to $35,000 inside a $90,000 to $200,000 app. Systems with documented APIs cost less to connect than old ones with none. Our post on [ERP integration cost](/blog/erp-integration-cost) explains why one connection can cost more than a screen.
-3. Data migration. Moving years of policies and claims out of an old system is often a project of its own, and UpBusiness lists it as a separate cost driver. Check totals match before you switch.
+3. Data migration. Getting years of policy and claim records out of a legacy system can be as big as a small build, and UpBusiness lists it as a separate cost driver. Check totals match before you switch.
 4. Security and audit evidence. Encryption, access logs, penetration tests and records regulators can inspect. Hyperlink prices security, testing and launch at $10,000 to $22,000 on a mid-size app, and that is the line buyers cut and later regret.
 
 AI features add their own lines. Hyperlink lists AI document reading at $12,000 to $30,000 and AI fraud detection at $25,000 to $65,000 or more upfront, both with running costs for model use and monitoring. Deorwine's advice is sensible: start with rules-based workflows and add AI where it pays.
@@ -107,7 +107,7 @@ The NAIC's state page shows states such as Alabama, Delaware, Illinois and India
 
 In the UK, insurers are in scope of the Financial Conduct Authority's [operational resilience rules](https://www.fca.org.uk/firms/operational-resilience). Firms had until 31 March 2025 to show they could keep their important business services within set limits on disruption. New software that touches a policyholder service should fit that mapping, so ask your vendor how it supports testing and recovery.
 
-In the EU, the [Digital Operational Resilience Act](https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en) (DORA) has applied to insurers since 17 January 2025. It covers technology risk management, incident reporting, resilience testing and key contract terms with technology providers. A vendor that cannot sign DORA-ready contract clauses is a vendor you will replace later at your own cost.
+In the EU, the [Digital Operational Resilience Act](https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en) (DORA) has bound insurers since 17 January 2025. It covers technology risk management, incident reporting, resilience testing and key contract terms with technology providers. A vendor that cannot sign DORA-ready contract clauses is a vendor you will replace later at your own cost.
 
 ## Questions to ask a vendor before you sign
 

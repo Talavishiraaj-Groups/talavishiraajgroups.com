@@ -15,7 +15,7 @@ faq:
   - q: "Is RSA still used today, and is it safer than ML-KEM now?"
     a: "RSA is still widely used, and this research does not touch it. It does not make RSA the safer choice either: the reviewers note that today's RSA and elliptic curve systems can be broken with far fewer quantum resources than Anthropic's attack needs. Staying on them only extends your exposure."
   - q: "Do I need to replace ML-KEM or ML-DSA?"
-    a: "Not on this evidence. Anthropic itself says the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA. What changes is the margin: plan for the larger parameter sets, run a hybrid with a classical scheme, and make sure you can swap algorithms quickly if a later result is worse."
+    a: "Not on this evidence. Anthropic itself says the attacks cannot be run against the key sizes ML-KEM and ML-DSA actually use. What changes is the margin: plan for the larger parameter sets, run a hybrid with a classical scheme, and make sure you can swap algorithms quickly if a later result is worse."
 sources:
   - title: "Anthropic (GitHub): Lattice papers and Lean formalization"
     url: "https://github.com/anthropics/formal-math/tree/main/lattices"
@@ -45,17 +45,17 @@ The headline paper is titled "Galactic quasi-polynomial quantum algorithms for i
 
 The other three papers mostly support lattice cryptography. According to the [Cryptography Incident Review Group](https://cirg.org/statements/1/) (CIRG), Anthropic found no better quantum attack on unstructured lattices, and no better classical attack on any mainstream lattice system.
 
-One caution. [The Record](https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat) reports that human mathematicians have not yet checked the proofs; only AI models have compared the formal statements with the papers. Anthropic's own notes say "that the statements say what the papers say is for the reader to judge".
+One caution. [The Record](https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat) reports that human mathematicians have not yet checked the proofs; only AI models have compared the formal statements with the papers. Anthropic's own notes leave it to readers to decide whether the formal statements match the papers.
 
 ## Is post-quantum cryptography still safe?
 
 Yes, for any system you will run this decade. Every independent reviewer so far reached the same view.
 
-The numbers explain why. CIRG puts the attack's cost against the smallest settings (ML-KEM-512 and ML-DSA-44) at far above 2^1000 quantum operations, and says it "falls far short of compromising the current NIST standards." [Cloudflare](https://blog.cloudflare.com/pq-is-still-safe/) adds that a straightforward version would need "at least billions of logical quantum bits", while today's machines have thousands. It would also be "orders of magnitude slower" than the best known attacks on ordinary computers.
+The numbers explain why. CIRG puts the attack's cost against the smallest settings (ML-KEM-512 and ML-DSA-44) at far above 2^1000 quantum operations, and concludes that the result comes nowhere near breaking the current NIST standards. [Cloudflare](https://blog.cloudflare.com/pq-is-still-safe/) adds that a straightforward version would need "at least billions of logical quantum bits", while today's machines have thousands. It would also be "orders of magnitude slower" than the best known attacks on ordinary computers.
 
 Think of it like a new route to a city that is shorter on a world map but runs through a mountain range. It matters to people who draw maps. Nobody drives it.
 
-What it does change is the long run. CIRG's reading is that the quantum security of these schemes "would increase much more slowly than previously believed" as parameters grow. Turning up the key size buys less safety than the designers assumed. That is a reason to stop relying on one family of math, not a reason to stop migrating.
+What it does change is the long run. CIRG's reading is that larger parameters now add quantum security at a slower rate than people had assumed. Turning up the key size buys less safety than the designers assumed. That is a reason to stop relying on one family of math, not a reason to stop migrating.
 
 ## What changes for your post-quantum plan?
 

@@ -46,7 +46,7 @@ The Azure outage that started at 17:20 UTC on Sunday 13 December 2026 took stora
 
 Software on Microsoft's own storage servers failed in many places at once. According to [Microsoft's incident note](https://azure.status.microsoft/en-us/status/history/) (tracking ID YG6T-SK8), the Host Agent, known as RDAgent, kept terminating or failing to start. Servers running it went unhealthy and stopped answering storage requests. Microsoft later found signs of memory corruption inside the agent. It has stopped "the activity associated with triggering these failures" but has not yet named the change behind it, and it found no evidence of a cyberattack.
 
-Only a subset of storage clusters failed, not every storage account in each region. But almost everything in a cloud sits on storage. Network World counted more than a dozen affected Azure services, including SQL Database, Cosmos DB, Key Vault, Service Bus, Event Hubs, Databricks, Virtual Machines and Web Apps. GeekWire reported that MongoDB, Snowflake and Elastic warned their Azure-hosted services could fail or slow down, that PowerSchool's student information system had intermittent problems, and that IndiGo, India's largest airline, canceled more than 260 flights.
+Only a subset of storage clusters failed, not every storage account in each region. But almost everything in a cloud sits on storage. Network World counted more than a dozen affected Azure services, among them core pieces such as Virtual Machines, Web Apps, SQL Database, Cosmos DB, Key Vault, Databricks, Service Bus and Event Hubs. GeekWire reported that MongoDB, Snowflake and Elastic warned their Azure-hosted services could fail or slow down, that PowerSchool's student information system had intermittent problems, and that IndiGo, India's largest airline, canceled more than 260 flights.
 
 ```timeline
 { "title": "How the Azure Storage outage unfolded", "items": [
@@ -80,7 +80,7 @@ The table is our reading of Microsoft's [storage redundancy documentation](https
 
 ## What happens to your data in an Azure failover?
 
-You lose whatever had not reached the secondary yet, and you lose your redundancy too. Microsoft's [disaster recovery guidance](https://learn.microsoft.com/en-us/azure/storage/common/storage-disaster-recovery-guidance) is plain about it: in a customer-managed unplanned failover, "any data written to the primary that doesn't yet exist within the secondary region is lost permanently". The copy in the old primary is deleted, and the account becomes locally redundant until you turn geo-redundancy back on.
+You lose whatever had not reached the secondary yet, and you lose your redundancy too. Microsoft's [disaster recovery guidance](https://learn.microsoft.com/en-us/azure/storage/common/storage-disaster-recovery-guidance) is plain about it: in an unplanned failover you start yourself, writes that had not yet been copied to the secondary region are gone for good. The copy in the old primary is deleted, and the account becomes locally redundant until you turn geo-redundancy back on.
 
 How much data is at risk depends on the gap between the last write in the primary and the last write copied to the secondary. Microsoft calls this the recovery point objective (RPO). For block blobs, its Geo priority replication option keeps that gap at 15 minutes or less. Either way, check each account's last sync time before you decide.
 

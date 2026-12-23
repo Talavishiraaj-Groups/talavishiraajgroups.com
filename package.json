@@ -8,7 +8,8 @@
     "start": "next start",
     "content": "node scripts/build-content.mjs",
     "blog:check": "node scripts/blog-check.mjs",
-    "blog:ping": "node scripts/indexnow.mjs"
+    "blog:ping": "node scripts/indexnow.mjs",
+    "blog:original": "node scripts/originality-check.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^1.4.1",
