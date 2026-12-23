@@ -1,19 +1,19 @@
 ---
 title: "Verifactu 2028: qué software necesita su empresa y cuándo"
-description: "Verifactu 2028 depende de la votación del 22 de diciembre. Fechas, qué pasa si el decreto decae, multas y qué software elegir en España."
+description: "Verifactu 2028 ya es firme: el Congreso convalidó el aplazamiento el 22 de diciembre. Fechas, semanas de margen, multas y qué software elegir."
 date: 2026-12-19
 author: Dhiraj T H
 keyword: verifactu 2028
 tags: [Verifactu, Facturación, España]
 cover: { motif: grid, palette: sand }
-answer: "Según el Real Decreto-ley 43/2026, las empresas y autónomos de España deben tener su software de facturación adaptado a Verifactu antes del 6 de octubre de 2028. Ese decreto aún debe convalidarse: la Diputación Permanente del Congreso tiene prevista la votación el 22 de diciembre de 2026. Si decae, vuelven las fechas anteriores: 1 de enero de 2027 para sociedades y 1 de julio de 2027 para el resto."
+answer: "Según el Real Decreto-ley 43/2026, las empresas y autónomos de España deben tener su software de facturación adaptado a Verifactu antes del 6 de octubre de 2028. La Diputación Permanente del Congreso convalidó el decreto el 22 de diciembre de 2026, así que las fechas anteriores de 2027 ya no se aplican. Las empresas con más de 8 millones de euros de volumen tienen antes la factura electrónica, el 6 de octubre de 2027."
 faq:
   - q: "¿Cuándo entra en vigor Verifactu?"
-    a: "Con el Real Decreto-ley 43/2026, el plazo de adaptación termina el 6 de octubre de 2028 para todos los obligados. El decreto está en vigor desde su publicación en el BOE del 25 de noviembre de 2026, pero debe convalidarse. Si no se convalida, vuelven el 1 de enero de 2027 para las sociedades y el 1 de julio de 2027 para el resto."
+    a: "Con el Real Decreto-ley 43/2026, el plazo de adaptación termina el 6 de octubre de 2028 para todos los obligados. El decreto está en vigor desde el 26 de noviembre de 2026 y la Diputación Permanente del Congreso lo convalidó el 22 de diciembre de 2026. Las fechas de 2027 (1 de enero para sociedades y 1 de julio para el resto) han dejado de aplicarse."
   - q: "¿Quién está obligado a usar Verifactu?"
     a: "Según la Agencia Tributaria, todos los empresarios y profesionales que tributan por IRPF por actividades económicas, por el Impuesto sobre Sociedades o por el de no residentes con establecimiento permanente, en territorio de régimen común. Quedan fuera quienes llevan los libros de IVA por el Suministro Inmediato de Información (SII) y los residentes en el País Vasco o Navarra."
   - q: "¿Es obligatorio Verifactu en 2026?"
-    a: "No. Con el calendario vigente, nadie está obligado en 2026. Si el Real Decreto-ley 43/2026 decayera, la primera fecha sería el 1 de enero de 2027 para las sociedades. La Agencia Tributaria ofrece además una aplicación de facturación gratuita."
+    a: "No. Nadie está obligado en 2026, y tras la convalidación del 22 de diciembre tampoco en 2027: el límite de Verifactu es el 6 de octubre de 2028. La Agencia Tributaria ofrece además una aplicación de facturación gratuita."
   - q: "¿Qué pasa si no uso Verifactu?"
     a: "Usar Verifactu, el envío en línea a la Agencia Tributaria, es voluntario. Lo obligatorio es que su software cumpla el reglamento, en modalidad Verifactu o en la otra. Tener un sistema sin la certificación exigida o alterado se sanciona con 50.000 euros por ejercicio, según el artículo 201 bis de la Ley General Tributaria."
   - q: "¿Verifactu y factura electrónica es lo mismo?"
@@ -29,16 +29,18 @@ sources:
     url: "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html"
   - title: "Agencia Tributaria: Modalidades de cumplimiento de los SIF"
     url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/cuestiones-generales/modalidades-cumplimiento-obligaciones.html"
-  - title: "El Confidencial (EFE): La Diputación Permanente vota el 22 de diciembre los últimos cuatro decretos del Gobierno"
-    url: "https://www.elconfidencial.com/espana/2026-12-14/congreso-votara-decretos-pensiones-1tps_4484035/"
+  - title: "Congreso de los Diputados: expediente 130/000074, Real Decreto-ley 43/2026 (convalidado)"
+    url: "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=130/000074"
+  - title: "EFE: ¿Qué medidas ha aprobado el Congreso el último día de legislatura?"
+    url: "https://efe.com/espana/2026-12-22/medidas-gobierno-congreso-legislatura/"
 ---
 
-Verifactu 2028 es la fecha que hoy marca la ley para adaptar su software de facturación en España: el 6 de octubre de 2028. Pero esa fecha depende de una votación. El Real Decreto-ley 43/2026 que la fija debe convalidarse, y la Diputación Permanente del Congreso tiene previsto votarlo el 22 de diciembre de 2026. Si decae, las sociedades vuelven a tener como límite el 1 de enero de 2027.
+Verifactu 2028 ya es una fecha firme: su software de facturación en España debe estar adaptado antes del 6 de octubre de 2028. El 22 de diciembre de 2026 la Diputación Permanente del Congreso convalidó el Real Decreto-ley 43/2026, que fija ese plazo. El límite del 1 de enero de 2027 para las sociedades desaparece.
 
 Este artículo está escrito para empresas con sede en España. Somos una firma de ingeniería de software, no un despacho fiscal: para su caso concreto, consulte con su asesor.
 
 ```stats
-[ { "value": "6 oct 2028", "label": "límite para adaptar el software de facturación, según el Real Decreto-ley 43/2026" }, { "value": "22 dic 2026", "label": "votación prevista para convalidar o derogar ese decreto" }, { "value": "50.000 €", "label": "multa por ejercicio por tener un sistema sin la certificación exigida (art. 201 bis LGT)" } ]
+[ { "value": "6 oct 2028", "label": "límite para adaptar el software de facturación, según el Real Decreto-ley 43/2026" }, { "value": "93 semanas", "label": "de margen desde el 23 de diciembre de 2026 hasta ese límite" }, { "value": "50.000 €", "label": "multa por ejercicio por tener un sistema sin la certificación exigida (art. 201 bis LGT)" } ]
 ```
 
 ## ¿Cuándo entra en vigor Verifactu?
@@ -47,19 +49,29 @@ Con el texto vigente, antes del 6 de octubre de 2028, para sociedades y autónom
 
 ![Nota de la Agencia Tributaria que fija el 6 de octubre de 2028 como fecha límite de Verifactu](/blog-images/agencia-tributaria-ampliacion-verifactu.png "De la nota: Agencia Tributaria | La nota informativa de la Agencia Tributaria del 10 de diciembre de 2026. Resaltado nuestro.")
 
-El matiz está en la convalidación. Un real decreto-ley se aplica desde su publicación, pero el Congreso debe convalidarlo en los treinta días siguientes. Con las Cortes disueltas tras las elecciones del 29 de noviembre, vota la Diputación Permanente. Según [EFE en El Confidencial](https://www.elconfidencial.com/espana/2026-12-14/congreso-votara-decretos-pensiones-1tps_4484035/), lo hará el 22 de diciembre, junto con otros tres decretos.
+### ¿Se convalidó el aplazamiento de Verifactu?
 
-La votación es en bloque. El mismo decreto prorroga en 2027 el impuesto sobre el margen de intereses y comisiones de la banca, y también incluye medidas fiscales para autónomos. Quien rechace una de esas partes no puede aprobar solo el aplazamiento de Verifactu.
+Sí. Un real decreto-ley rige desde que se publica, pero el Congreso tiene treinta días para convalidarlo o derogarlo. Con las Cortes disueltas tras las elecciones del 29 de noviembre, esa votación correspondía a la Diputación Permanente. El 22 de diciembre, la víspera de constituirse las nuevas Cortes, la Diputación Permanente lo convalidó. El [expediente 130/000074 del Congreso](https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=130/000074) figura como concluido y convalidado desde ese día.
 
-### ¿Qué pasa si el decreto decae?
+Según [EFE](https://efe.com/espana/2026-12-22/medidas-gobierno-congreso-legislatura/), esa sesión aprobó cinco decretos, y el PP solo votó el de las pensiones. El texto de Verifactu iba en el mismo decreto que la prórroga del impuesto a la banca y las medidas fiscales para autónomos, así que se aprobó todo junto y sin cambios.
 
-Vuelve el calendario del [Real Decreto-ley 15/2025](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-24446). Las empresas que presentan el Impuesto sobre Sociedades tendrían que estar adaptadas antes del 1 de enero de 2027. El resto, incluidos los autónomos, antes del 1 de julio de 2027.
+Las fechas del [Real Decreto-ley 15/2025](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-24446) (1 de enero de 2027 para sociedades y 1 de julio de 2027 para el resto) ya no son el límite legal.
 
 ```timeline
-{ "title": "Fechas de Verifactu y de la factura electrónica en España", "items": [ { "when": "25 nov 2026", "what": "El BOE publica el Real Decreto-ley 43/2026" }, { "when": "22 dic 2026", "what": "Votación prevista de convalidación en la Diputación Permanente" }, { "when": "1 ene 2027", "what": "Límite para sociedades solo si el decreto decae" }, { "when": "1 jul 2027", "what": "Límite para el resto solo si el decreto decae" }, { "when": "6 oct 2027", "what": "Factura electrónica obligatoria para empresas de más de 8 millones de euros" }, { "when": "6 oct 2028", "what": "Límite de Verifactu para todos y factura electrónica para el resto" } ], "highlight": 1, "note": "Fuentes: BOE (RDL 43/2026 y RDL 15/2025) y calendario de la Agencia Tributaria" }
+{ "title": "Fechas de Verifactu y de la factura electrónica en España", "items": [ { "when": "25 nov 2026", "what": "El BOE publica el Real Decreto-ley 43/2026" }, { "when": "22 dic 2026", "what": "La Diputación Permanente convalida el decreto" }, { "when": "6 oct 2027", "what": "Factura electrónica obligatoria para empresas de más de 8 millones de euros" }, { "when": "6 oct 2028", "what": "Límite de Verifactu para todos y factura electrónica para el resto" } ], "highlight": 1, "note": "Fuentes: BOE (RDL 43/2026), expediente 130/000074 del Congreso y calendario de la Agencia Tributaria" }
 ```
 
-Para una sociedad, eso dejaría menos de dos semanas de margen. Por eso nuestro consejo es sencillo: no pare un proyecto de adaptación que ya esté en marcha. Si la convalidación sale adelante, habrá ganado tiempo para probar. Si no, habrá evitado una urgencia.
+### ¿Cuánto margen le queda?
+
+Hemos contado las semanas desde el 23 de diciembre de 2026 hasta cada fecha. La columna de la derecha aplica nuestra regla práctica: dejar al menos tres meses para probar el sistema adaptado con facturas reales antes del límite, porque es cuando aparecen los fallos de integración.
+
+| Su caso | Fecha límite | Semanas desde el 23 dic 2026 | Sistema listo para pruebas (nuestra regla) |
+| --- | --- | --- | --- |
+| Volumen de operaciones superior a 8 millones de euros (factura electrónica) | 6 oct 2027 | 41 | Julio de 2027 |
+| Resto de empresas y autónomos (Verifactu y factura electrónica) | 6 oct 2028 | 93 | Julio de 2028 |
+| Sociedad, con el calendario anterior ya derogado | 1 ene 2027 | 1 | Ya no aplica |
+
+La lectura es clara. Para una pyme, el aplazamiento da casi dos años, tiempo suficiente para hacer Verifactu y factura electrónica en un solo proyecto en lugar de dos. No pare lo que ya tenga en marcha: use el margen para probar mejor, no para empezar más tarde.
 
 ## ¿Quién está obligado a usar Verifactu?
 
@@ -101,7 +113,7 @@ Según el [calendario de la Agencia Tributaria](https://sede.agenciatributaria.g
 
 Si su facturación sale de un ERP o de un sistema a medida conectado a otros programas, el trabajo real está en las integraciones: pedidos, almacén, contabilidad y portal de clientes. En nuestro artículo en inglés sobre el [coste de integrar un ERP](/blog/erp-integration-cost) explicamos qué encarece esas conexiones.
 
-## Verifactu 2028: qué hacer antes de 2027
+## Verifactu 2028: qué hacer en 2027
 
 Empiece por saber qué programa emite cada factura de su empresa. Puede haber más de uno: el ERP, una tienda online o un terminal de punto de venta.
 
