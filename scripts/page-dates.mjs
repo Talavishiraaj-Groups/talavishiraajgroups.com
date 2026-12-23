@@ -1,6 +1,6 @@
-// Records when each page's own copy last changed, read from git, for the sitemap's lastmod.
+// Records the day each page was first published, for the sitemap's lastmod. Recorded dates never change.
 //
-//   node scripts/page-dates.mjs        run after changing page copy, before the commit
+//   node scripts/page-dates.mjs        run after adding a page, before the commit
 //
 // A page's date is the newest change to its own record in the content files (or its own page file),
 // so a shared edit does not move every page to the same day. Blog posts carry their own dates.
@@ -67,7 +67,12 @@ const changed = (f) => (git('status', '--porcelain', '--', f).trim() ? today : g
 own('src/app');
 bump('/', changed('src/app/page.tsx'));
 
-fs.writeFileSync(C + 'generated/page-dates.json', JSON.stringify(Object.fromEntries(Object.entries(dates).sort()), null, 1) + '\n');
+// Owner decision 23 Dec 2026: a page keeps the day it was first published, also after its copy changes,
+// the same rule as blog posts. Dates already recorded never move; only a new page gets a date (the day found above).
+const FILE = C + 'generated/page-dates.json';
+const kept = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : {};
+for (const [path, d] of Object.entries(kept)) dates[path] = d;
+fs.writeFileSync(FILE, JSON.stringify(Object.fromEntries(Object.entries(dates).sort()), null, 1) + '\n');
 const n = {};
 for (const d of Object.values(dates)) n[d] = (n[d] || 0) + 1;
 console.log(`${Object.keys(dates).length} pages dated`, Object.fromEntries(Object.entries(n).sort()));

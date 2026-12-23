@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ...(p.translationOf ? { alternates: { languages: { en: `${BASE}/blog/${p.translationOf}`, [lang]: `${BASE}/${lang}/blog/${p.slug}` } } } : {}),
       });
   }
-  // Each page carries the day its own copy last changed (scripts/page-dates.mjs). A page without a date sends none.
+  // Each page carries the day it was first published (scripts/page-dates.mjs); it never moves. A page without a date sends none.
   const dates = pageDates as Record<string, string>;
   const pages: MetadataRoute.Sitemap = urls.map((u) => ({
     url: BASE + u,

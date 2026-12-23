@@ -21,7 +21,7 @@ Target markets in priority order: United States, United Kingdom, United Arab Emi
 - Every enquiry email carries the visitor's first page and source (`src/components/Attribution.tsx`, `sourceInfo` in `src/lib/mail.ts`).
 - Search titles and descriptions for every URL the old site had come from `src/content/generated/seo-legacy.json` via `withLegacySeo` in `src/lib/seo.ts`. They are tuned to buyer searches; do not replace them without a reason backed by ranking data.
 - Article-style pages carry Article, BreadcrumbList and (where headings are questions) FAQPage data from `src/lib/schema.tsx`.
-- The sitemap dates each static page with the day its own copy last changed, from `src/content/generated/page-dates.json`. After changing page copy run `node scripts/page-dates.mjs` before the commit. Never set one shared date for all pages.
+- Every page and post shows only the day it was first published (owner decision 21 and 23 Dec 2026), also after its copy changes: no `updated:` on posts, no "Updated" on guides, and the sitemap dates each static page from `src/content/generated/page-dates.json`, whose recorded dates never change. After adding a new page run `node scripts/page-dates.mjs` before the commit. Never set one shared date for many pages.
 - After any change to existing pages is live, submit it to IndexNow: `node scripts/indexnow.mjs /changed/path ...`, or `node scripts/indexnow.mjs --sitemap` for site-wide changes. In Git Bash prefix with `MSYS_NO_PATHCONV=1`.
 
 ## Coming back
