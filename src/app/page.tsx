@@ -2,7 +2,7 @@ import { capabilities } from '@/content/capabilities';
 import { servicesIn } from '@/content/service-catalog';
 import { Audiences, CapabilityBento, Differentiators, HomeHero, HowWeWork, PrismTeaser, ProblemPicker, WhoWeAre, WorkRail } from '@/components/home';
 import { CtaBand } from '@/components/ui';
-import { LatestPosts } from '@/components/LatestPosts';
+import { LatestPosts, StartHerePosts } from '@/components/LatestPosts';
 import type { Metadata } from 'next';
 import { withLegacySeo } from '@/lib/seo';
 
@@ -21,6 +21,7 @@ export default function Home() {
       <WorkRail />
       <Differentiators />
       <LatestPosts />
+      <StartHerePosts />
       <CtaBand />
     </>
   );
