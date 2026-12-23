@@ -151,6 +151,20 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
                   </section>
                 ))}
               </div>
+              {a.sources && a.sources.length > 0 && (
+                <section aria-label="Sources" className="mt-12 border-t border-line pt-6">
+                  <h2 className="text-[15px] font-medium">Sources</h2>
+                  <ul className="mt-3 space-y-2 text-[15px] text-muted">
+                    {a.sources.map((s) => (
+                      <li key={s.url}>
+                        <a href={s.url} target="_blank" rel="noopener" className="underline decoration-line underline-offset-4 transition-colors hover:text-signal">
+                          {s.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
               {(reads.length > 0 || plan?.tool) && (
                 <nav aria-label="Read next" className="mt-14">
                   <p className="text-[13px] text-muted">Read next</p>

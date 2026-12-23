@@ -17,6 +17,7 @@ export type Insight = {
   updated?: string;
   inShort: string[];
   sections: { heading: string; blocks: Block[] }[];
+  sources?: { title: string; url: string }[];
 };
 
 export type Sector = {

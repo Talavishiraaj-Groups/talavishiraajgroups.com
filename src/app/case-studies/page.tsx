@@ -13,7 +13,7 @@ import { withLegacySeo } from '@/lib/seo';
 
 export const metadata: Metadata = withLegacySeo('/case-studies', {
   title: 'Case studies',
-  description: 'Six engagements across AI and automation, operations, growth systems and moving research into production, each set out in full.',
+  description: 'Six client engagements and one project on our own website, across AI and automation, operations, growth systems and moving research into production, each set out in full.',
 });
 
 const principles = [
@@ -31,7 +31,7 @@ export default function CaseStudiesPage() {
         eyebrow="Case studies"
         title="What the work looks like when it is finished"
         italic={['finished']}
-        lead="Six engagements across AI and automation, operations, growth systems and moving research into production. Each one sets out the situation, the problem, what was actually built, how it was implemented and what changed. Client names and commercially sensitive figures are withheld at our clients’ request."
+        lead="Six client engagements and one project on our own website, across AI and automation, operations, growth systems and moving research into production. Each one sets out the situation, the problem, what was actually built, how it was implemented and what changed. Client names and commercially sensitive figures are withheld at our clients’ request."
       />
       <section className="wrap pb-24">
         <CaseIndex />
@@ -55,7 +55,7 @@ export default function CaseStudiesPage() {
       <section className="wrap py-24 md:py-32">
         <SectionHead
           eyebrow="Sectors"
-          title="Six published engagements. Rather more sectors than that."
+          title="Seven published case studies. Rather more sectors than that."
           lead="The work itself spans a wider range, and the problems below are the ones that recur. If yours is here in different words, that is usually a good sign."
         />
         <div className="mt-14 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
