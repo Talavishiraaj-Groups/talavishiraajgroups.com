@@ -31,6 +31,16 @@ The goal is to rank first for our buyer questions in the United States, United K
 
 **The rules improve too.** These rules are a working draft, not a law. When the data, a Google policy change or a repeated "rule set aside" shows a rule is wrong, too strict or missing, the Monday review writes it under "Rules set aside this week" as "Rule upgrade suggested: <rule>, <change>, <evidence>". The owner's assistant applies sensible upgrades to this guide, the checkers and the routines at the next comeback and notes the date here. Soft rules can change on evidence alone; a hard line changes only with the owner's yes. Owner, 23 December 2026: the assistant may invent freely on its own judgment: new post formats, angles, calculators, visuals, ways to measure, and upgrades to soft rules, applied without waiting to ask and reported afterwards. Inventing never extends to facts: figures, quotes, clients, results, experiences and dates always come from real sources. Rule upgrades never move a published date and never loosen the originality check.
 
+## Owner answers (23 December 2026)
+
+1. **Focus: all five areas equally.** AI agents and chatbots; custom software and apps; hardware and IoT prototypes; ERP and business systems; research. Over any two weeks, buyer posts should touch at least four of the five, and the Monday review reports the mix under Topic mix.
+2. **Any project size is welcome.** Write for small firms and first-time buyers as well as large companies; a post should never suggest we only take big budgets. Prices stay unpublished.
+3. **All five markets are served fully** (United States, United Kingdom, UAE, Europe, India), in the priority order above.
+4. **Our views come from the data we collect.** A post may state the firm's own position when it rests on numbers we gathered or worked out, written as "our reading" or "our rule of thumb" with the working shown. It is never presented as Dhiraj's personal opinion or experience.
+5. **Real lessons come from the owner.** To use experience from real work, the assistant writes two or three short scenarios and asks the owner what happens in practice (questionnaire format). Only what the owner answers is used, without client names or identifying details.
+6. **Replies:** enquiries are answered within one business day and a team member takes the first call. Posts and pages may say "we reply within one business day"; never promise that Dhiraj personally takes the first call.
+7. **No topic is off limits** inside our fields and the hard lines. Our sectors are many: rotate through every sector in src/content/generated/sectors.json so none goes more than a month without a post, and log which sectors were covered in _performance.md.
+
 ## Originality and our own angle
 
 Owner rule, 23 December 2026: nothing on the site may read like the pages it was researched from. Facts cannot be owned, but the words, order and structure of someone else's page can, and Google's AdSense policies refuse ads on copied content and close accounts over copyright. So:
