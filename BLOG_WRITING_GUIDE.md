@@ -37,9 +37,22 @@ The goal is to rank first for our buyer questions in the United States, United K
 2. **Any project size is welcome.** Write for small firms and first-time buyers as well as large companies; a post should never suggest we only take big budgets. Prices stay unpublished.
 3. **All five markets are served fully** (United States, United Kingdom, UAE, Europe, India), in the priority order above.
 4. **Our views come from the data we collect.** A post may state the firm's own position when it rests on numbers we gathered or worked out, written as "our reading" or "our rule of thumb" with the working shown. It is never presented as Dhiraj's personal opinion or experience.
-5. **Real lessons come from the owner.** To use experience from real work, the assistant writes two or three short scenarios and asks the owner what happens in practice (questionnaire format). Only what the owner answers is used, without client names or identifying details.
+5. **Real lessons come from the owner, and the owner will not be asked about every post.** Use `content/blog/_owner-thinking.md` (how the owner decides, in the owner's own answers) wherever it fits. Otherwise base the post on data and on what real buyers say (see "Reader voices and psychology"), and when real experience is needed, the assistant writes two or three short scenarios and asks the owner what happens in practice (questionnaire format). Only what the owner answers is used, without client names or identifying details.
 6. **Replies:** enquiries are answered within one business day and a team member takes the first call. Posts and pages may say "we reply within one business day"; never promise that Dhiraj personally takes the first call.
 7. **No topic is off limits** inside our fields and the hard lines. Our sectors are many: rotate through every sector in src/content/generated/sectors.json so none goes more than a month without a post, and log which sectors were covered in _performance.md.
+
+## Reader voices and psychology
+
+The owner cannot answer a question for every post, so learn from the people we write for. Before writing a buyer or evergreen post:
+
+1. **Find real voices.** Search Reddit (for example r/smallbusiness, r/startups, r/SaaS, r/Entrepreneur, r/hardware, r/ERP and the sector's own communities), Hacker News, Quora, review sites, forums and People also ask for how buyers describe this problem in their own words. Use the Exa search tool or WebSearch; if a site blocks automated reading, move on and never get around the block.
+2. **Write down what they feel, not just what they ask.** The fear behind the question (overpaying, being locked in to a vendor, a project that never ends, looking foolish to a boss or board, losing data or customers), what they have already tried, and the words they use. Add useful phrases to "Phrases people use" in _performance.md.
+3. **Answer the fear first.** Open with what removes the biggest worry, then the facts. Give the reader a way to judge for themselves (a checklist, a worked example, a question to ask a vendor), because people trust what they can check.
+4. **Use psychology honestly.** Clarity, specific numbers, showing the working, naming the risks and saying when we are not the right choice all build trust. Never use pressure: no fake urgency or scarcity, no invented social proof, no fear stories that go beyond the evidence, no dark patterns in calls to action.
+5. **Keep people private and words our own.** Never name or quote a Reddit or forum user, and never copy their posts. Describe patterns ("buyers often say...") and, where it helps, link a public thread as a source. These voices are evidence of concerns, not facts about costs or results.
+6. **Scenarios for the owner.** When a recurring concern would be answered best by the owner's real approach and `_owner-thinking.md` has nothing on it, the Monday review adds a short scenario question (questionnaire format) to "Questions for Dhiraj".
+
+**Weekend learning ("think like the owner").** Each Monday review rereads `_owner-thinking.md` and the owner's latest answers, checks whether last week's posts followed them, and notes under "Lessons from our posts" where a post decided differently from how the owner would. At each comeback the owner's assistant adds any new answers from the owner to `_owner-thinking.md`.
 
 ## Originality and our own angle
 
