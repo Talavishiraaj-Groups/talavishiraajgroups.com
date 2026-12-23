@@ -22,7 +22,7 @@
   "faqs": [
    {
     "q": "What does supply chain and logistics technology work involve?",
-    "a": "Movements tracked in three systems that disagree, and a planner reconciling them by hand before anyone can act. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Mostly integration and exception handling. A typical piece of work maps each carrier and warehouse feed into one shipment record, assigns an owner to every mapping, and sets rules that raise a late or missing movement before the customer notices. The morning reconciliation then shrinks to the few loads that need a person."
    },
    {
     "q": "Do you take on supply chain and logistics projects?",
@@ -53,7 +53,7 @@
   "faqs": [
    {
     "q": "What does manufacturing technology work involve?",
-    "a": "Line and quality data that exists but never reaches the people deciding what to run next, or arrives a shift too late. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Getting line data to the people who plan the next run while it is still useful. That means joining machine, quality and maintenance records by batch and time, building views for schedulers and supervisors, and, where a reading is missing, adding the sensor or controller that provides it."
    },
    {
     "q": "Do you take on manufacturing projects?",
@@ -84,7 +84,7 @@
   "faqs": [
    {
     "q": "What does healthcare technology work involve?",
-    "a": "Clinical and administrative systems that were bought separately, where the integration work is the project and the interface is the easy part. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Integration first. The work links records, scheduling, billing, laboratory and imaging systems so information moves without retyping, with access rules and an audit trail from the start. Alongside the build we settle who owns a wrong output, so the rollout does not stall waiting for a decision."
    },
    {
     "q": "Do you take on healthcare projects?",
@@ -114,7 +114,7 @@
   "faqs": [
    {
     "q": "What does financial services technology work involve?",
-    "a": "Decisions made by a handful of experienced people, under review requirements that make an unexplainable model useless however accurate it is. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Decision support that can be defended in a review. We build tools that log every input, show the reasons behind a recommendation and leave the decision to a named person, and we make sure each control the policy describes is enforced by the system itself rather than by a separate checklist."
    },
    {
     "q": "Do you take on financial services projects?",
@@ -143,8 +143,8 @@
   ],
   "faqs": [
    {
-    "q": "What does iot and connected devices technology work involve?",
-    "a": "Firmware, gateway and cloud built by teams that are not talking to each other, with the integration failures visible months before anyone acts. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "q": "What does IoT and connected devices technology work involve?",
+    "a": "Work across the board, firmware, gateway and cloud, with the joins between them tested early on real hardware and weak networks. Before launch it also covers how devices prove who they are, how the fleet is updated safely and what a healthy device looks like, so odd readings stand out."
    },
    {
     "q": "Do you take on IoT and connected devices projects?",
@@ -171,8 +171,8 @@
   "reading": [],
   "faqs": [
    {
-    "q": "What does saas technology work involve?",
-    "a": "A product that works and an operation around it that does not, where onboarding, support and reporting are still held together by people. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "q": "What does SaaS technology work involve?",
+    "a": "The operation around the product rather than the product itself: onboarding that runs without a person chasing each step, support that sees an account's history in one place, billing that matches usage, and usage data that flags which accounts are drifting while there is still time to help them."
    },
    {
     "q": "Do you take on SaaS projects?",
@@ -200,7 +200,7 @@
   "faqs": [
    {
     "q": "What does agritech technology work involve?",
-    "a": "Sensor and field data collected faithfully and used for very little, because nobody has defined the decision it should change. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Turning field readings into one decision a grower can act on. We define that decision first, then build the data collection, the model and the offline behaviour it needs, and test it against how the site really behaves: patchy coverage, drifting sensors and seasons that never repeat exactly."
    },
    {
     "q": "Do you take on agritech projects?",
@@ -231,7 +231,7 @@
   "faqs": [
    {
     "q": "What does ecommerce technology work involve?",
-    "a": "Catalogue, stock and fulfilment that each hold a different version of the truth, which customers discover before the business does. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Keeping what the store shows in line with what the business can ship. The work joins storefront, stock, orders, warehouse and payments so availability and delivery promises come from live records, and then links orders to margin so marketing spend can be judged on profit."
    },
    {
     "q": "Do you take on ecommerce projects?",
@@ -262,7 +262,7 @@
   "faqs": [
    {
     "q": "What does agetech and care technology work involve?",
-    "a": "Monitoring that generates alerts nobody can triage, where the cost of a false alarm is measured in trust rather than money. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Monitoring designed around the person who responds. We work out which alerts matter, who receives them and what they need to see first, tune thresholds with care staff so false alarms fall, and keep devices simple enough for residents who will never change a setting."
    },
    {
     "q": "Do you take on agetech and care projects?",
@@ -290,7 +290,7 @@
   "faqs": [
    {
     "q": "What does research and development technology work involve?",
-    "a": "An investment decision waiting on a technical answer that does not exist yet, with internal capacity already committed to the roadmap. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Feasibility studies and prototypes built to answer one investment question. We write the pass and fail criteria before the work starts, build only what the test needs, and report the result in plain terms, including a recommendation to stop when the evidence points that way."
    },
    {
     "q": "Do you take on research and development projects?",
@@ -318,10 +318,10 @@
   "faqs": [
    {
     "q": "What does biotechnology and life sciences technology work involve?",
-    "a": "Research code that works in a notebook, in the hands of the person who wrote it, and cannot yet be relied on by anyone else. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Making research code dependable for people other than its author. The work adds version control for data and code, records the parameters behind every result, automates checks, and connects analysis to instruments and laboratory systems, while the scientific method stays with your scientists."
    },
    {
-    "q": "Do you take on bIoTechnology and life sciences projects?",
+    "q": "Do you take on biotechnology and life sciences projects?",
     "a": "Yes. Your scientists own the science. Our part is making the analysis repeatable, tracked by version and usable by someone who did not write it, with validation needs settled at the start. We do not name clients or publish a client list."
    }
   ],
@@ -348,7 +348,7 @@
   "faqs": [
    {
     "q": "What does electric vehicles and charging technology work involve?",
-    "a": "A network of hardware in the field, reporting unevenly, where uptime is the product and visibility arrives after the complaint. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Keeping chargers working and charges explainable. We build telemetry and fault detection that warn an operator before a driver finds a dead unit, and match session, billing and support records so a disputed charge can be settled without three teams comparing notes."
    },
    {
     "q": "Do you take on electric vehicles and charging projects?",
@@ -378,7 +378,7 @@
   "faqs": [
    {
     "q": "What does water and utilities technology work involve?",
-    "a": "Long lived assets with telemetry added later, where detection has to work against a baseline nobody has validated. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Adding detection and reporting to assets that were installed long before software was attached to them. We establish what normal looks like at each site before trusting any alarm, keep control networks separate from reporting, and capture regulatory evidence as the work is done."
    },
    {
     "q": "Do you take on water and utilities projects?",
@@ -408,7 +408,7 @@
   "faqs": [
    {
     "q": "What does chemical and process industries technology work involve?",
-    "a": "Process data, compliance evidence and maintenance history held in separate places, assembled by hand whenever anyone asks a question. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Linking the records that explain a change in yield. We join historian data, lab results, work orders and procedure changes by batch and time, so an engineer can trace a cause quickly, and the same trail supplies change control and compliance evidence."
    },
    {
     "q": "Do you take on chemical and process industries projects?",
@@ -439,7 +439,7 @@
   "faqs": [
    {
     "q": "What does insurance technology work involve?",
-    "a": "Assessment decisions concentrated in a few experienced people, where consistency matters as much as speed and every call has to be explainable. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Consistency and explanation in claims and underwriting. We build tools that pull a case together from policy, claims and customer systems, apply the agreed rules and show the reasoning for a handler to accept or overrule, with every decision kept alongside its evidence."
    },
    {
     "q": "Do you take on insurance projects?",
@@ -467,7 +467,7 @@
   "faqs": [
    {
     "q": "What does real estate and proptech technology work involve?",
-    "a": "Portfolio, tenancy and building systems bought at different times, where a simple question takes a week because nothing reconciles. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Building one trusted record of each asset. We connect property, tenancy, finance and building data around it, settle which source is correct when they disagree, and give owners, managers and site teams the same numbers to answer portfolio questions in minutes."
    },
    {
     "q": "Do you take on real estate and proptech projects?",
@@ -495,7 +495,7 @@
   "faqs": [
    {
     "q": "What does education and edtech technology work involve?",
-    "a": "Learner data spread across enrolment, delivery and assessment tools, so nobody can see a cohort end to end while there is still time to act. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Joining enrolment, attendance, coursework and assessment data so tutors can spot a learner who is slipping during the term rather than after it. The same records then produce funder and regulator returns, with privacy rules for young people built in."
    },
    {
     "q": "Do you take on education and edtech projects?",
@@ -523,7 +523,7 @@
   "faqs": [
    {
     "q": "What does construction and infrastructure technology work involve?",
-    "a": "Site reality and the plan diverging quietly, reported upward in documents written after the fact rather than from what the systems hold. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Reading progress from the work rather than from reports written afterwards. We link schedules, cost, site records, equipment and subcontractor data, and build field tools that work with gloves, in sunlight and without signal, so what happens on site is captured when it happens."
    },
    {
     "q": "Do you take on construction and infrastructure projects?",
@@ -551,7 +551,7 @@
   "faqs": [
    {
     "q": "What does telecommunications technology work involve?",
-    "a": "Network and customer systems at different speeds, where the operational picture is assembled nightly and the questions are asked hourly. We cover software and systems engineering, applied AI and automation, and the hardware side where the problem reaches it."
+    "a": "Event pipelines and shared identifiers that let network, field and customer teams see the same fault at the same moment. We group related alarms by likely cause so engineers start at the source, and close the gap between a network that changes by the second and systems that update overnight."
    },
    {
     "q": "Do you take on telecommunications projects?",

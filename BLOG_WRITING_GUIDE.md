@@ -20,7 +20,7 @@ This is the brief for every post on /blog, including the ones written by the dai
    - Automatically generated content needs manual review or curation before ads run on it (Google publisher policy). Who does that review is the owner's decision (asked 23 December 2026, answer pending); until it is recorded here, ads are not switched on for posts no person has read.
    - Scaled content abuse is many pages made to rank rather than to help. Volume never decides publishing: one useful post a day at most, each passing the value test, the originality check and blog:check.
    - No broken links, no fake download or play buttons, every menu link works, pages work on phone, tablet and laptop and in every common browser. About, Contact, Privacy policy and Disclaimer pages exist and stay linked in the footer.
-   - Pages must not look alike: sector, service and case study pages are checked for shared text at the monthly audit (23 December 2026: at most 21% shared, mostly the shared call to action).
+   - Pages must not look alike: sector, service and case study pages are checked for shared text at the monthly audit (23 December 2026: at most 21% shared, mostly the shared call to action). Apart from legal notes, the contact form and links to shared articles, no sentence appears word for word on more than two of these pages; each sector FAQ answer is written for that sector (fixed 23 December 2026, when one stock sentence sat on all 19).
 
 ## How to use these rules (owner, 23 December 2026)
 
