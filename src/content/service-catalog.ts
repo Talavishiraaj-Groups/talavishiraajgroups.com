@@ -764,7 +764,7 @@ export const services: Service[] = [
       'Ideal customer definition and qualification structure',
       'Outbound and inbound sequences with tracking',
       'Lead routing and follow up rules',
-      'Reporting from first touch to qualified conversation',
+      'Stage by stage reporting up to the qualified conversation',
       'Regular review of what to stop and what to scale',
     ],
     signals: [

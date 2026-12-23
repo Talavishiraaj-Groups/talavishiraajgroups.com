@@ -182,7 +182,7 @@ export const sectorDepth: Record<string, SectorDepth> = {
   },
 
   'research-development': {
-    landscape: 'R&D teams work with lab equipment, simulation tools, prototypes, research papers and project management systems, under pressure from a roadmap that already uses most of the team\'s capacity.\n\nThe common situation is an investment decision waiting on a technical answer nobody has had time to produce.',
+    landscape: 'R&D teams work with lab equipment, simulation tools, prototypes, research papers and project management systems, under pressure from a roadmap that already uses most of the team\'s capacity.\n\nThe usual hold-up is a funding or go ahead call that depends on a feasibility result no one has had the hours to work out.',
     uses: [
       { title: 'Feasibility studies', text: 'Answering whether something can be built, at what cost and risk, before a budget is committed.' },
       { title: 'Prototypes that answer a question', text: 'Building the smallest prototype that tests the critical assumption, not a demo.' },
@@ -342,7 +342,7 @@ export const sectorDepth: Record<string, SectorDepth> = {
   },
 
   'construction-infrastructure': {
-    landscape: 'Construction and infrastructure firms use project management and scheduling tools, BIM models, document management, cost control, equipment tracking and subcontractor systems. Site progress is often reported in documents written after the fact.\n\nThe plan and site reality drift apart between reporting cycles, and the gap is discovered late.',
+    landscape: 'Construction and infrastructure firms use project management and scheduling tools, BIM models, document management, cost control, equipment tracking and subcontractor systems. Site progress often reaches head office as reports typed up days later.\n\nThe plan and site reality drift apart between reporting cycles, and the gap is discovered late.',
     uses: [
       { title: 'Progress from data', text: 'Reporting progress from the systems and site data rather than from written summaries.' },
       { title: 'Document control', text: 'Keeping drawings, changes and approvals traceable.' },

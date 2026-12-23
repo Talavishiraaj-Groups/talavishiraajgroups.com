@@ -21,6 +21,7 @@ This is the brief for every post on /blog, including the ones written by the dai
    - Scaled content abuse is many pages made to rank rather than to help. Volume never decides publishing: one useful post a day at most, each passing the value test, the originality check and blog:check.
    - No broken links, no fake download or play buttons, every menu link works, pages work on phone, tablet and laptop and in every common browser. About, Contact, Privacy policy and Disclaimer pages exist and stay linked in the footer.
    - Pages must not look alike: sector, service and case study pages are checked for shared text at the monthly audit (23 December 2026: at most 21% shared, mostly the shared call to action). Apart from legal notes, the contact form and links to shared articles, no sentence appears word for word on more than two of these pages; each sector FAQ answer is written for that sector (fixed 23 December 2026, when one stock sentence sat on all 19).
+   - Within one page, avoid templated rhythm: no phrase of four or more words used three times or more (names, product terms and calculator field labels excepted), no two sentences in a row opening the same way, and a mix of short and long sentences. An outside AdSense auditor flagged /blog/ai-chatbot-cost-for-business for repeated sentence structure on 23 December 2026; the post was rewritten the same day with a worked single-chat example, numbered demo questions and varied openings, and the whole site was scanned the same way.
 
 ## How to use these rules (owner, 23 December 2026)
 

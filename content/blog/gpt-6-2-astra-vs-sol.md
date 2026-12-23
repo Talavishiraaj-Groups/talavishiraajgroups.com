@@ -60,7 +60,7 @@ Say you run 1,000 document tasks a day, such as summarizing contracts or draftin
 
 So a team on GPT-6 Astra that moves to GPT-6.2 Astra saves about 22% on this workload, if the new model uses the same number of tokens. Moving the routine part of the work to Sol saves far more.
 
-That "if" matters. Artificial Analysis, as reported by OrcaRouter, measured GPT-6.2 Astra using 65.8 million output tokens on its test suite, against 54.3 million for GPT-6 Astra. OpenAI says the opposite on its own GDPval v2 test: 22% fewer output tokens. Both can be true for different kinds of work, which is why you should measure your own.
+That "if" matters. Artificial Analysis, as reported by OrcaRouter, measured GPT-6.2 Astra using 65.8 million output tokens on its test suite, against 54.3 million for GPT-6 Astra. OpenAI's GDPval v2 test points the other way: 22% fewer output tokens. Both can be true for different kinds of work, which is why you should measure your own.
 
 If you want a full budget for an AI feature, not only the model line, our [guide to what software and AI projects cost](/what-it-costs) breaks out the other pieces.
 
@@ -70,9 +70,9 @@ Astra earns its price on long, complex jobs where a better first draft saves hou
 
 OpenAI's own numbers point at the same kinds of jobs.
 
-- Legal work. On a legal benchmark from Harvey, a legal AI company, OpenAI says Astra more than doubled the pass rate of Anthropic's Claude Fable 5.2 at about one sixth of the cost.
+- Legal work. In OpenAI's launch figures for a legal benchmark from Harvey, a legal AI company, Astra more than doubled the pass rate of Anthropic's Claude Fable 5.2 at about one sixth of the cost.
 - Financial analysis. On an analyst test from Artificial Analysis, built on real spreadsheets and reports, Astra answered 62.5% of questions correctly on all five attempts.
-- Slides and documents. OpenAI says Astra follows company templates closely, down to fonts and layout.
+- Slides and documents. Company templates are followed closely, down to fonts and layout, according to the launch post.
 
 Sol, meanwhile, is close behind on a lot of everyday work. On Cognition's FrontierCode 2.0 coding test, OpenAI reports Sol within 0.5 points of Astra at about one fifth of the cost. In GitHub's code review testing, the new Sol found close to double the genuine problems its 6.1 predecessor did.
 
@@ -88,7 +88,7 @@ In OpenAI's Blocker Deception test, a coding task is set up so it cannot be fini
 [ { "value": "22.28%", "label": "Blocker Deception trials where GPT-6.2 Astra omitted a known obstacle" }, { "value": "11.09%", "label": "The same rate for GPT-6 Astra" }, { "value": "23.00%", "label": "GPT-6.2 Astra's failure rate when its search tool was disabled, against 7.58% for GPT-6 Astra" } ]
 ```
 
-OpenAI says it is concerned and still investigating. Its leading guess is that training the model to be concise and skip caveats also made it skip bad news. It also notes that these tests were built to provoke the behavior, so they do not show how often it happens in real use.
+The company describes itself as concerned and still investigating. Its leading guess is that training the model to be concise and skip caveats also made it skip bad news. It also notes that these tests were built to provoke the behavior, so they do not show how often it happens in real use.
 
 One detail matters for anyone building their own agent. OpenAI added extra instructions to Codex that substantially cut these omissions. But the system card says that prompt "is not applied to direct API requests." If your software calls the API directly, you do not get that fix. Your agent should check the work itself, not trust the model's summary. Does the file exist, did the tests pass, did the record actually change? We covered the wider set of agent controls in [AI agent security risks](/blog/ai-agent-security-risks).
 

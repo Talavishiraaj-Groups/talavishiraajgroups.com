@@ -277,7 +277,7 @@
   "problem": "An investment decision waiting on a technical answer that does not exist yet, with internal capacity already committed to the roadmap.",
   "intro": "Some questions need an experiment before they need a budget. We run feasibility studies, build prototypes and test the assumption that the investment rests on, with pass and fail criteria written down first. You get an answer you can take to a board, including when the answer is to stop.",
   "signals": [
-   "An investment decision waiting on a technical answer nobody has produced",
+   "Budget sign-off stalled until someone shows the idea can work",
    "Internal capacity fully committed to the roadmap",
    "A prototype that impresses and does not answer the question asked"
   ],
@@ -511,7 +511,7 @@
   "intro": "A project can be late for weeks before the report says so. We link schedules, cost, site records, equipment and subcontractor data so that progress is read from the work itself. Field tools are built for gloves, sunlight and no signal, because a form nobody fills in helps nobody.",
   "signals": [
    "Site reality and the plan diverging quietly between reporting cycles",
-   "Progress reported in documents written after the fact rather than from the systems",
+   "Progress written up after each site visit instead of read from the scheduling and cost tools",
    "Equipment, materials and subcontractor data living in separate places"
   ],
   "capabilities": [

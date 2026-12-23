@@ -71,14 +71,14 @@ export const growthDeliveryDepth: Record<string, ServiceDepth> = {
       { title: 'Define the customer', text: 'We write down the ideal customer, the buying roles and the signals that mark a good account.' },
       { title: 'Qualification rules', text: 'We agree what makes a lead qualified and how leads move from first touch to conversation.' },
       { title: 'Build sequences and routing', text: 'Outbound and inbound sequences are built with tracking, and leads are routed to the right person quickly.' },
-      { title: 'Report and adjust', text: 'Reporting from first touch to qualified conversation shows what to stop and what to scale.' },
+      { title: 'Report and adjust', text: 'Numbers on every stage, from the first reply to a qualified conversation, decide which channels get more effort and which are cut.' },
     ],
     deliverables: [
       'An ideal customer definition and qualification rules',
       'Tracked outbound and inbound sequences',
       'Lead routing and follow up rules in your CRM',
       'Reporting from first touch to qualified conversation',
-      'A review rhythm for what to stop and what to scale',
+      'A regular review that moves effort to the channels producing conversations',
     ],
     mistakes: [
       { title: 'Volume before targeting', text: 'Sending more messages to the wrong accounts damages your sender reputation and brand.' },
