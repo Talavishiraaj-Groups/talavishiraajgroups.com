@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PageHero } from '@/components/PageHero';
 import { IntegrationCalculator } from '@/components/IntegrationCalculator';
+import { HowToSection, ProseSection } from '@/components/depth';
+import { toolGuides, toolHowTo } from '@/content/depth/tools';
 import { JsonLd, breadcrumbLd } from '@/lib/schema';
 import { withLegacySeo } from '@/lib/seo';
 
@@ -65,6 +67,10 @@ export default function IntegrationCalculatorPage() {
       <section className="wrap pb-16">
         <IntegrationCalculator />
       </section>
+      <HowToSection {...toolHowTo[PATH]} />
+      {(toolGuides[PATH] ?? []).map((g, i) => (
+        <ProseSection key={g.title} title={g.title} text={g.text} tinted={i % 2 === 0} />
+      ))}
       <section className="wrap pb-24">
         <div className="max-w-3xl">
           <h2 className="text-2xl font-medium tracking-tight">Questions people ask</h2>

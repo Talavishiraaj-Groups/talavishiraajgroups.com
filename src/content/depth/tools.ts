@@ -108,3 +108,88 @@ export const toolGuides: Record<string, { title: string; text: string }[]> = {
     },
   ],
 };
+
+/**
+ * Step by step use and one worked example for each calculator, shown above the written guide.
+ * The worked example always uses the numbers the calculator opens with, so a visitor sees the
+ * same result on screen. All arithmetic follows the formulas in the calculator component.
+ */
+export const toolHowTo: Record<string, { steps: string[]; example: string }> = {
+  '/tools/break-even-calculator': {
+    steps: [
+      'Add up your fixed costs for one month: rent, salaries, software, insurance and anything else you pay whether you sell or not.',
+      'Enter your price per sale, before any sales tax.',
+      'Enter the variable cost of one sale: materials, delivery, payment fees and commission.',
+      'If you want to see a profit goal, enter the monthly profit you are aiming for. Leave it at zero to see the plain break-even point.',
+      'Read the units and sales needed, then compare them with the sales you make today.',
+    ],
+    example:
+      'The calculator opens with $20,000 of fixed costs, a $99 price and $30 of variable cost per sale. Each sale leaves $69 to cover fixed costs, a contribution margin of about 70%. Dividing $20,000 by $69 gives 289.9, so you need 290 sales a month, about $28,710 in revenue, to break even.\n\nWith the $5,000 profit goal, you divide $25,000 by $69 instead: 363 sales, about $35,937 in revenue. Those 73 extra sales are the cost of the profit goal, which is a useful number to test against your marketing plan.',
+  },
+  '/tools/hourly-to-salary-calculator': {
+    steps: [
+      'Pick the direction: from an hourly rate to a yearly salary, or from a salary back to an hourly rate.',
+      'Enter the rate or the salary, before tax.',
+      'Enter the hours you are paid for in a normal week.',
+      'Enter the weeks a year you are not paid, for example unpaid leave or gaps between contracts.',
+      'For hourly work with overtime, add the overtime hours per week and the multiplier, such as 1.5 for time and a half.',
+    ],
+    example:
+      'The calculator opens at $25 an hour for 40 hours a week with no unpaid weeks. That is $25 x 40 x 52 weeks, or $52,000 a year before tax. Turn it around and a $52,000 salary over the same 2,080 paid hours is $25 an hour.\n\nNow change two things. With 2 unpaid weeks off, only 50 weeks are paid and the year comes to $50,000. Add 5 overtime hours a week at 1.5 times the rate and the overtime adds $25 x 1.5 x 5 x 50 = $9,375, for $59,375 in total. This is why two offers with the same hourly rate can be thousands of dollars apart.',
+  },
+  '/tools/contractor-vs-employee-cost-calculator': {
+    steps: [
+      'Enter the yearly salary you would pay an employee for the role.',
+      'Enter employer on-costs as a percentage of salary: payroll taxes, benefits, pension and paid leave.',
+      'Add the yearly overhead per employee, such as equipment, software seats and office space, and any one-off hiring cost.',
+      'Enter the contractor hourly rate and the hours of work you need each month.',
+      'Set how many months you need the work, then compare the two totals and the break-even hourly rate.',
+    ],
+    example:
+      'The calculator opens with a $100,000 salary, 30% on-costs, $6,000 of yearly overhead, a $10,000 hiring cost, and a contractor at $90 an hour for 120 hours a month over 12 months. The employee costs ($100,000 x 1.3 + $6,000) + $10,000 = $146,000 for the year. The contractor costs $90 x 120 x 12 = $129,600. The contractor is $16,400 cheaper.\n\nThe break-even rate is $146,000 divided by the 1,440 hours, about $101 an hour: below that, the contractor costs less for this amount of work. Shorten the need to 6 months and the employee costs $78,000 against $64,800, because the hiring cost is spread over fewer hours, and the break-even rate rises to about $108.',
+  },
+  '/tools/saas-metrics-calculator': {
+    steps: [
+      'Enter the average monthly revenue per customer.',
+      'Enter your gross margin: revenue minus hosting, support and other costs of serving customers, as a percentage.',
+      'Enter monthly customer churn: the share of customers who cancel in a typical month.',
+      'Enter the cost to acquire one customer: sales and marketing spend in a period divided by the new customers it brought.',
+      'Read lifetime value, the LTV to CAC ratio and the months to recover acquisition cost, and check each against the guideline shown.',
+    ],
+    example:
+      'The calculator opens with $500 a month per customer, an 80% gross margin, 2% monthly churn and a $6,000 cost to acquire a customer. Each customer brings $400 of gross profit a month. At 2% churn, the average customer stays 50 months, so lifetime value is $400 x 50 = $20,000. Lifetime value is 3.3 times acquisition cost, which clears the common guideline of 3.\n\nRecovering the $6,000 takes $6,000 / $400 = 15 months, which misses the guideline of 12. The same business looks healthy on one metric and slow on the other, which is why the calculator shows both. Note that 2% a month is about 21.5% of customers lost over a year.',
+  },
+  '/resources/roi-payback-calculator': {
+    steps: [
+      'Enter what the project costs to build, including your own team time if you would count it.',
+      'Enter the hours of work it saves each month, measured before the project starts.',
+      'Enter the fully loaded cost of one hour: pay plus on-costs, not pay alone.',
+      'Add any extra revenue or other monthly savings, and the monthly running cost such as hosting, licences and support.',
+      'Read the payback period and the one year and three year return.',
+    ],
+    example:
+      'The calculator opens with a $60,000 build that saves 120 hours a month at $45 an hour, with $1,000 a month to run. The saved time is worth $5,400 a month, so the net benefit is $4,400 a month after running costs.\n\nThe build pays for itself in $60,000 / $4,400, about 13.6 months. Over one year the return is negative, about minus 12%, because the project has not yet paid back. Over three years the project saves $158,400 after running costs, against the $60,000 it cost, a return of about 164%. If a project only works over three years, check that the saved hours will still exist that long.',
+  },
+  '/resources/software-development-cost-calculator': {
+    steps: [
+      'Choose what you want to build, such as an internal tool, a customer-facing web app or a mobile app.',
+      'Choose the complexity that fits best: simple or MVP, medium, or complex. Each option lists what it usually includes.',
+      'Tick the regulated data option if the software handles health, payment or financial data.',
+      'Read the published market range for the build, the yearly maintenance and the three year total.',
+      'If you want a range for your own project, send the prefilled summary and we reply by email.',
+    ],
+    example:
+      'The calculator opens on a medium internal tool. Published benchmarks put that at $120,000 to $300,000 to build over 4 to 8 months. Maintenance at 15% to 25% of the build a year adds $18,000 to $75,000 a year, so the three year total is about $174,000 to $525,000.\n\nTick regulated data and the build range becomes $144,000 to $480,000, because compliance work adds 20% to 60%. These are market figures, not our price; they show the size of the decision before anyone writes a quote.',
+  },
+  '/resources/ai-integration-cost-calculator': {
+    steps: [
+      'Choose your company size: small business, mid-market company or enterprise.',
+      'Choose what you want the AI to do, such as handle documents or answer questions.',
+      'Set how many of your systems it needs to connect to.',
+      'Read the published market range for the build, the share that is integration work and the three year total.',
+      'If you want a range for your own case, send the prefilled summary and we reply by email.',
+    ],
+    example:
+      'The calculator opens on a mid-market company. Published budgets put a first AI integration at $100,000 to $250,000 over 4 to 11 months. Integration work, the part that connects the AI to your existing systems, is 35% to 50% of that, about $35,000 to $125,000.\n\nOver three years, the total runs to two to three times the build, about $200,000 to $750,000, once running costs and improvements are counted. These are market figures, not our price. The more systems you connect, the closer you should plan to the top of each range.',
+  },
+};

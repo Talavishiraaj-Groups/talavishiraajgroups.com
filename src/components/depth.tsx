@@ -64,3 +64,32 @@ export function ProseSection({ title, text, tinted }: { title: string; text: str
     </section>
   );
 }
+
+/** Numbered steps for using a calculator, then a worked example. */
+export function HowToSection({ steps, example }: { steps: string[]; example: string }) {
+  return (
+    <section className="wrap py-16 md:py-20">
+      <div className="grid gap-12 lg:grid-cols-12">
+        <div className="lg:col-span-5">
+          <h2 className="text-h2 font-medium">How to use this calculator</h2>
+        </div>
+        <div className="lg:col-span-7">
+          <ol className="space-y-3 text-[17px] leading-relaxed text-ink/80">
+            {steps.map((s, i) => (
+              <li key={s.slice(0, 40)} className="flex gap-4">
+                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-signal/10 text-[14px] font-medium text-signal">{i + 1}</span>
+                <span>{s}</span>
+              </li>
+            ))}
+          </ol>
+          <h3 className="mt-10 text-xl font-medium tracking-tight">Worked example</h3>
+          <div className="mt-3 space-y-4 text-[17px] leading-relaxed text-ink/80">
+            {example.split('\n\n').map((p) => (
+              <p key={p.slice(0, 40)}>{p}</p>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

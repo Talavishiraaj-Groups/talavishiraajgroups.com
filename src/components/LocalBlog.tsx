@@ -19,6 +19,8 @@ const T: Record<LocalLang, {
   indexDescription: string;
   heroTitle: string;
   heroLead: string;
+  aboutTitle: string;
+  about: string[];
   soon: string;
   moreEnglish: string;
   allPosts: string;
@@ -44,6 +46,12 @@ const T: Record<LocalLang, {
     indexDescription: 'Fundierte Beiträge für Unternehmen in Deutschland, Österreich und der Schweiz: Kosten, Haftung und Entscheidungen rund um Software, KI und Technik.',
     heroTitle: 'Software, KI und Technik: was es kostet und worauf es ankommt',
     heroLead: 'Beiträge für Unternehmen in Deutschland, Österreich und der Schweiz, mit Quellen belegt. Unsere Gespräche führen wir auf Englisch.',
+    aboutTitle: 'Was Sie hier finden',
+    about: [
+      'Hier beantworten wir Fragen, die sich Unternehmen in Deutschland, Österreich und der Schweiz vor einem Software-, KI- oder Technikprojekt stellen: was es kostet, welche Pflichten gelten und wer haftet, wenn etwas schiefgeht.',
+      'Jeder Beitrag stützt sich auf Primärquellen wie Gesetzestexte, EU-Verordnungen und Veröffentlichungen von Behörden. Die Quellen stehen am Ende jedes Beitrags, damit Sie jede Aussage selbst prüfen können. Wo wir Zahlen nennen, sagen wir, woher sie stammen und für welches Jahr sie gelten.',
+      'Die Beiträge sind allgemeine Informationen und keine Rechtsberatung. Für eine verbindliche Auskunft zu Ihrem Fall wenden Sie sich an eine Anwältin oder einen Anwalt.',
+    ],
     soon: 'Die ersten Beiträge folgen in Kürze.',
     moreEnglish: 'Mehr auf Englisch:',
     allPosts: 'alle Beiträge',
@@ -69,6 +77,12 @@ const T: Record<LocalLang, {
     indexDescription: 'Artículos con fuentes para empresas en España y Latinoamérica: costes, riesgos y decisiones sobre software, inteligencia artificial e ingeniería.',
     heroTitle: 'Software, IA e ingeniería: cuánto cuesta y qué tener en cuenta',
     heroLead: 'Artículos para empresas en España y Latinoamérica, siempre con fuentes. Nuestras reuniones son en inglés.',
+    aboutTitle: 'Qué encontrará aquí',
+    about: [
+      'Aquí respondemos a las preguntas que se hacen las empresas de España y Latinoamérica antes de un proyecto de software, inteligencia artificial o ingeniería: cuánto cuesta, qué obligaciones se aplican y qué riesgos conviene prever.',
+      'Cada artículo se basa en fuentes primarias, como el BOE, la normativa europea y las publicaciones de los organismos oficiales. Las fuentes aparecen al final de cada artículo para que pueda comprobar cada dato. Cuando damos una cifra, indicamos de dónde sale y a qué año corresponde.',
+      'Los artículos son información general y no constituyen asesoramiento legal ni fiscal. Para su caso concreto, consulte a un profesional.',
+    ],
     soon: 'Los primeros artículos llegarán pronto.',
     moreEnglish: 'Más en inglés:',
     allPosts: 'todos los artículos',
@@ -127,6 +141,14 @@ export function LocalBlogIndex({ lang }: { lang: LocalLang }) {
             </li>
           ))}
         </ul>
+        <div className="mt-20 max-w-3xl border-t border-line pt-10">
+          <h2 className="text-2xl font-medium tracking-tight">{t.aboutTitle}</h2>
+          <div className="mt-4 space-y-4 text-[16px] leading-relaxed text-ink/75">
+            {t.about.map((a) => (
+              <p key={a.slice(0, 40)}>{a}</p>
+            ))}
+          </div>
+        </div>
         <p className="mt-16 text-[15px] text-muted">
           {t.moreEnglish}{' '}
           <Link href="/blog" hrefLang="en" className="inline-flex items-center gap-1 text-signal">

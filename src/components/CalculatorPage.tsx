@@ -2,8 +2,8 @@ import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { PageHero } from './PageHero';
 import { JsonLd, breadcrumbLd } from '@/lib/schema';
-import { ProseSection } from './depth';
-import { toolGuides } from '@/content/depth/tools';
+import { HowToSection, ProseSection } from './depth';
+import { toolGuides, toolHowTo } from '@/content/depth/tools';
 
 const BASE = 'https://www.talavishiraajgroups.com';
 
@@ -57,6 +57,7 @@ export function CalculatorPage({
       />
       <PageHero eyebrow={`${section.name} · Free calculator`} title={name} lead={lead} />
       <section className="wrap pb-16">{children}</section>
+      {toolHowTo[path] && <HowToSection {...toolHowTo[path]} />}
       {(toolGuides[path] ?? []).map((g, i) => (
         <ProseSection key={g.title} title={g.title} text={g.text} tinted={i % 2 === 0} />
       ))}

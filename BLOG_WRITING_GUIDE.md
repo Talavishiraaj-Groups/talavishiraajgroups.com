@@ -12,6 +12,16 @@ This is the brief for every post on /blog, including the ones written by the dai
 6. **Natural wording.** Use the keyword where it reads naturally. If a sentence sounds odd read aloud, drop the keyword.
 7. **One date only.** A post shows the day it was published and nothing else, also after it is improved (owner decision 21 Dec 2026). Never add `updated:` (the checker refuses it) and never change `date:`. Improve a post only with real changes a returning reader would notice: new or corrected facts, a new section, table or worked example.
 
+8. **AdSense review points (owner's videos and Google's own policy text, 23 December 2026).** Google sets no minimum number of posts or visitors; what the reviewers check is in Google's AdSense and publisher policies. Keep all of these true at every comeback:
+   - Every page has enough unique content that Google can tell what the site is about, and each post adds something the top results do not (our angle, our numbers, a worked example, a chart we built). A post that only repeats the steps every other site lists is low value, however long it is.
+   - No page is empty, "coming soon" or under construction. A list page with only one or two posts (for example a new language) carries a short paragraph saying what the section covers. No category or tag list is ever empty.
+   - Every calculator page has: numbered steps on how to use it, a worked example using the numbers it opens with, a written guide with common mistakes, and an FAQ (`toolHowTo` and `toolGuides` in `src/content/depth/tools.ts`). A new calculator does not go live without all four.
+   - Ads never go on screens without our own content: contact, booking, thank you and error pages stay ad free.
+   - Automatically generated content needs manual review or curation before ads run on it (Google publisher policy). Who does that review is the owner's decision (asked 23 December 2026, answer pending); until it is recorded here, ads are not switched on for posts no person has read.
+   - Scaled content abuse is many pages made to rank rather than to help. Volume never decides publishing: one useful post a day at most, each passing the value test, the originality check and blog:check.
+   - No broken links, no fake download or play buttons, every menu link works, pages work on phone, tablet and laptop and in every common browser. About, Contact, Privacy policy and Disclaimer pages exist and stay linked in the footer.
+   - Pages must not look alike: sector, service and case study pages are checked for shared text at the monthly audit (23 December 2026: at most 21% shared, mostly the shared call to action).
+
 ## How to use these rules (owner, 23 December 2026)
 
 The goal is to rank first for our buyer questions in the United States, United Kingdom, UAE, Europe and India, and to turn those readers into enquiries, without ever giving anyone a reason to report the site. Nobody can promise first place; we earn it with the most useful, most honest page on each question, improved week by week from our own Search Console data.
