@@ -282,3 +282,7 @@ From Google People also ask and related searches (4 topic searches), Search Cons
 - SerpApi: 21 calls. Serpapi (first account) refused 3 with "Your account has run out of searches"; Serpapi1 answered all 18: trending now US, GB (technology) and AE (technology), 5 google_news, 6 google_trends (US and GB pairs for 10 phrases, Germany, Spain), 4 Google searches for People also ask on topic phrases (not our rankings).
 - Exa: 8 visibility questions, 4 searches and 1 fetch for sources. Hacker News Algolia and CISA's catalog by direct download.
 - Not measured: Google AI Overview and top 10 for visibility questions (policy); our Google and Bing positions (policy and no Bing tool); UK and US top 10 for backlog items 4 to 7; Mexico Trends; Reddit (not tried).
+
+## Changes made between reviews
+
+- 24 Dec (owner session, Search Console 28 days to 22 Dec): /blog/gpt-6-2-astra-vs-sol had 3,356 impressions and 7 clicks at 9.7, with searchers typing "sol vs astra" more often than "astra vs sol". Title now "GPT-6.2 Sol vs Astra: which to use, and when Astra pays off"; the Astra section heading now asks "Is GPT-6.2 Astra better than Sol" (query at 7.3) and answers it in its first sentence. /blog/prebuilt-ai-agents-vs-custom ranked 2.5 for "custom agent builder vs pre-built ai assistants" with 0 clicks on 53 impressions; title now "Prebuilt AI agents vs custom: when to build your own agent", and the decision heading now matches the question "when do I need my own AI versus a prebuilt assistant" (4.8). Dates unchanged. Judge both CTRs on the 10 January reading.

@@ -1,5 +1,5 @@
 ---
-title: "GPT-6.2 Astra vs Sol: use Sol, except for these jobs"
+title: "GPT-6.2 Sol vs Astra: which to use, and when Astra pays off"
 description: "GPT-6.2 Astra vs Sol, the short verdict: Sol for most work, Astra for hard documents, legal and finance analysis and multistep coding, at 4x the price."
 date: 2026-11-18
 author: Dhiraj T H
@@ -64,9 +64,9 @@ That "if" matters. Artificial Analysis, as reported by OrcaRouter, measured GPT-
 
 If you want a full budget for an AI feature, not only the model line, our [guide to what software and AI projects cost](/what-it-costs) breaks out the other pieces.
 
-## When is GPT-6.2 Astra worth four times the price?
+## Is GPT-6.2 Astra better than Sol, and when is it worth 4x?
 
-Astra earns its price on long, complex jobs where a better first draft saves hours of expert time. Think of it like hiring a senior specialist by the hour: worth it for the contract dispute, wasteful for sorting the inbox.
+Not for everyday work, where Sol does the job at a quarter of the price. Astra earns its price on long, complex jobs where a better first draft saves hours of expert time. Think of it like hiring a senior specialist by the hour: worth it for the contract dispute, wasteful for sorting the inbox.
 
 OpenAI's own numbers point at the same kinds of jobs.
 

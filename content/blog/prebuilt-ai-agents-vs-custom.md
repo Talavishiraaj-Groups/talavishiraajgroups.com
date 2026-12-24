@@ -1,5 +1,5 @@
 ---
-title: "Prebuilt AI agents vs custom builds: costs and when to build"
+title: "Prebuilt AI agents vs custom: when to build your own agent"
 description: "Prebuilt AI agents vs custom builds: buy when the work is common and lives in one tool, build when it runs on your own data or crosses systems. How to decide."
 keyword: prebuilt ai agents vs custom
 date: 2026-11-14
@@ -51,7 +51,7 @@ Zendesk's employee service agents are the opposite end of the market. They answe
 
 Island's product is about control. Agents running in its browser inherit the user's identity and permissions, and a policy decides whether an agent may write to a system or only read from it. Island suggests read only access for systems of record like an ERP.
 
-## Should you buy a prebuilt agent or build your own?
+## When do you need your own AI agent instead of a prebuilt one?
 
 Buy when three things are true. The job looks much the same at every company (password resets, leave policy questions, invoice status lookups). It lives mostly inside one product you already pay for. And the vendor prices it in a unit you can forecast.
 
