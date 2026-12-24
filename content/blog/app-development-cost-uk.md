@@ -1,5 +1,5 @@
 ---
-title: "App development cost in the UK: 2026 prices from day rates"
+title: "App development cost UK 2026: £12K to £250K+ and day rates"
 description: "App development cost in the UK for 2026: £12,000 to £250,000+ by scope, UK developer day rates of £400 to £450, a worked example, VAT and R&D relief rules."
 date: 2026-12-11
 author: Dhiraj T H
@@ -14,9 +14,13 @@ faq:
     a: "A UK contract mobile developer at the December 2026 median of £400 to £450 a day costs roughly £8,000 to £9,000 for a month of 20 working days, on our arithmetic. Clutch's global data puts the average app project at $8,188 a month over about 11 months. Add design, testing and backend time if your quote is for a whole team."
   - q: "Is it expensive to build your own app?"
     a: "It depends on what it has to connect to. An app that shows information and takes a form can be built for the low end of the ranges above. Logins for several user types, payments between users, offline use and links to older business systems are what push a build past £60,000."
+  - q: "What do UK web developers charge per day?"
+    a: "A UK contract web developer charged a median £425 a day in the six months to 24 December 2026, on IT Jobs Watch figures, with the middle half of rates between £313 and £513. That sample was only 13 quoted rates. An agency charges more per day because the rate also covers design, testing and project management."
   - q: "Can a UK company claim R&D tax relief on app development?"
     a: "Only for work that seeks an advance in science or technology by resolving a technological uncertainty, which HMRC defines narrowly; a standard booking or content app usually does not qualify. Where it does, the merged RDEC scheme gives a 20% taxable credit for accounting periods from 1 April 2024. Work contracted to a team outside the UK is generally excluded, and lower cost abroad is not an accepted reason."
 sources:
+  - title: "IT Jobs Watch: Web Developer contract rates UK, 6 months to 24 December 2026"
+    url: "https://www.itjobswatch.co.uk/contracts/uk/web%20developer.do"
   - title: "IT Jobs Watch: iOS Developer contract rates UK, 6 months to 11 December 2026"
     url: "https://www.itjobswatch.co.uk/contracts/uk/ios%20developer.do"
   - title: "IT Jobs Watch: Android Developer contract rates UK, 6 months to 10 December 2026"
@@ -44,7 +48,7 @@ App development cost in the UK starts at about £12,000 for a simple app from an
 
 This guide is for a UK business buying an app for its customers or staff: a booking app, a field service app, a customer portal on the phone. It gives the published ranges, the day rates behind them, a worked example, and the two UK tax rules that change the sum.
 
-## How much does an app cost in the UK in 2026?
+## How much does it cost to build an app in the UK in 2026?
 
 Most business apps land between £20,000 and £100,000. The lower half covers an MVP with one type of user; the upper half covers apps that connect to the systems you already run.
 
@@ -72,6 +76,14 @@ These are rates paid to contractors. An agency rate is higher because it also pa
 
 If you hire UK contractors directly through their own limited companies, the off-payroll rules (IR35) may make you responsible for deciding their tax status. Our post on [freelance developers versus agencies](/blog/freelance-developer-vs-agency) covers who carries that duty.
 
+## What do UK web application developers charge?
+
+A UK contract web developer charges a median £425 a day, the same as an iOS developer, according to [IT Jobs Watch](https://www.itjobswatch.co.uk/contracts/uk/web%20developer.do) for the six months to 24 December 2026. The middle half of quoted rates ran from £313 to £513, and the median outside London was £438. Only 13 rates were quoted in that period, so read it as a guide, not a market price.
+
+App14 gives wider hourly bands: £40 to £85 an hour for a UK freelancer and £90 to £120 an hour for a senior London contractor.
+
+For a tool your staff use at a desk, a web application is often the cheaper build: one codebase, no store review and no store fees. A phone app earns its extra cost when the job needs the phone itself, such as scanning with the camera, working offline in the field, or being found in the app stores. Our [web application development](/services/web-application-development) team builds the first kind.
+
 ## Worked example: a booking app for a UK service firm
 
 Here is how a quote is built. Take a UK company that wants one app for iOS and Android where customers log in, book a visit, get reminders and see past jobs, linked to the booking system it already uses.
@@ -89,7 +101,7 @@ Our planning assumption, not a quote, is about 100 working days of effort:
 
 At the £450 Android median for every role, the team costs £45,000. At App14's quoted agency average of about £1,000 a day, the same 100 days come to £100,000. Both sit inside the published MVP and mid-level ranges, which shows why quotes for the "same" app can differ by more than double.
 
-Then add the running costs. Apple charges $99 a year for its [developer program](https://developer.apple.com/help/account/membership/program-enrollment/), billed in local currency, and Google charges a one-time $25 to register. If the supplier is VAT registered, expect 20% value added tax (VAT) on the invoice, which a VAT registered buyer can usually reclaim.
+Then add the running costs. Apple charges $99 a year for its [developer program](https://developer.apple.com/help/account/membership/program-enrollment/), billed in local currency, and Google charges a one-time $25 to register. If the supplier is VAT registered, expect 20% value added tax (VAT) on the invoice, which a VAT registered buyer can usually reclaim. If the app takes card payments, App14 estimates processing at roughly 1.5% to 3% of each sale.
 
 ## Which kind of team should build it?
 

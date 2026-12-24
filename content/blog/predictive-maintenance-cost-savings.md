@@ -1,6 +1,6 @@
 ---
-title: "Predictive maintenance: costs, savings and how to start"
-description: "What predictive maintenance costs and saves, from US Department of Energy, NIST and Siemens data, and a five step plan to start on your most critical machines."
+title: "Predictive maintenance cost and savings: how to start"
+description: "What predictive maintenance costs to implement and saves, from US Department of Energy, NIST and Siemens data, and a five step plan for a limited budget."
 date: 2026-12-07
 catchup: true
 author: Dhiraj T H
@@ -71,7 +71,7 @@ The NIST comparison is the useful part. The plants that leaned hardest on reacti
 
 Siemens adds the cost of a stopped line. Its [True Cost of Downtime 2024](https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024%5Foriginal.pdf) report puts an hour of downtime in a large automotive plant at $2.3 million. It estimates the world's 500 biggest companies lose about $1.4 trillion a year, 11% of revenue. Siemens sells predictive maintenance software, so read its totals with that in mind. Its survey also found that almost half of firms now have predictive maintenance teams, twice the share in 2019.
 
-## What it costs to start
+## How much does predictive maintenance cost to implement?
 
 The Department of Energy guide is blunt here: starting is not cheap. It says much of the diagnostic equipment costs more than $50,000, and that training plant staff to use it well needs real funding. It lists the downsides plainly: investment in equipment, investment in training, and savings that management may not easily see.
 
@@ -84,7 +84,7 @@ That last point is where many programs die. A breakdown that did not happen leav
 
 With those, a pilot becomes a simple payback question. Our free [ROI and payback calculator](/resources/roi-payback-calculator) does the arithmetic if you want to test a few scenarios.
 
-## How to start predictive maintenance in five steps
+## How to implement predictive maintenance on a limited budget
 
 Start narrow. One line or a handful of machines will teach you more than a plant wide rollout, and it is far cheaper to get wrong.
 

@@ -121,6 +121,8 @@ In the UK the bigger issue is tax status. HMRC's [off-payroll working rules (IR3
 
 If your business is medium or large, you must decide the contractor's employment status for tax and give them a status determination statement with your reasons. If you are a small business outside the public sector, that decision falls to the contractor's own company instead. HMRC says the rules are unlikely to apply when the worker is employed by an umbrella company. Many UK firms prefer an agency or a fixed scope project for exactly this reason, because it takes the question off their desk.
 
+For what UK day rates add up to on a full build, see our [UK app development cost guide](/blog/app-development-cost-uk).
+
 ## Questions to ask before you sign
 
 Put these to both, and compare what comes back with their portfolios:
