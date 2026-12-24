@@ -295,3 +295,10 @@ From Google People also ask and related searches (4 topic searches), Search Cons
 - App development cost UK (page 5): 205 impressions at 43.8, 0 clicks. Queries: app development cost uk 41 at 45.6, web application development rates 6 at 37.3, mobile app development cost uk 6 at 53.3. A title change alone will not move page 5, so: new section on UK web developer day rates (IT Jobs Watch, £425 median to 24 December 2026), card fee line, one FAQ, first H2 reworded, and inbound links from the healthcare and freelance posts (only one page linked to it before).
 
 Judge all four on the 10 January reading: CTR for the first three, position for the UK post. Dates unchanged.
+
+### 24 December 2026, third batch
+
+- AI chatbot cost post: 1,170 impressions at 13.7, 0 clicks, but 636 of those are the automated-looking "chatbot software quote". Real targets: ai chatbot cost 172 at 25.9, chatbot software pricing 21 at 11.7, ai chatbot pricing 11 at 28.2, smb vs enterprise 10 at 3.8, maintenance cost 2 to 4 at about 22 to 28. Title "AI chatbot cost and pricing in 2026: 4 business options"; H2 "What chatbot software pricing looks like in 2026"; new FAQ on maintenance cost from the post's own model.
+- Software development cost calculator (page 8): 44 impressions at 74.6. Queries: software development cost calculator 22 at 78.5, estimation calculator 8 at 81.9, developer cost calculator 3 at 70.3, software maintenance cost calculator 2 at 61.5. Title "Software development cost calculator: free 2026 estimator"; two new guide sections with checkable figures (960 hours priced at published regional rates, UK day rates, BLS wage; maintenance at 15% to 25% worked on a $100,000 build); link to the UK app cost post.
+
+Judge on 10 January: position for both (page 3 and page 8 move slowly; a few places is progress). Dates unchanged.
