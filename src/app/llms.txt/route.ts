@@ -17,5 +17,12 @@ export function GET() {
     ? `\n\n## Latest blog posts\n\nEach post is also available as plain Markdown at the same URL with .md added, and all of them, with the full text of every service and sector page, at ${BASE}/llms-full.txt.\n\n` +
       posts.map((p) => `- [${p.title}](${BASE}/blog/${p.slug}.md): ${p.answer || p.description}`).join('\n')
     : '';
-  return new Response(base + blog + '\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+  const local = (['de', 'es'] as const)
+    .map((lang) => {
+      const lp = getPosts(lang);
+      const label = lang === 'de' ? 'German' : 'Spanish';
+      return lp.length ? `\n\n## ${label} blog posts\n\n` + lp.map((p) => `- [${p.title}](${BASE}/${lang}/blog/${p.slug}): ${p.answer || p.description}`).join('\n') : '';
+    })
+    .join('');
+  return new Response(base + blog + local + '\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }

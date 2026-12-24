@@ -104,6 +104,7 @@ The firm writes a blog and free calculators under its own name, with sources on 
 
 ## Sectors
 
+- [All nineteen sectors](https://www.talavishiraajgroups.com/sectors): Nineteen sectors where the same shapes of problem recur: systems that disagree, data nobody trusts, and decisions waiting on a technical answer.
 - [Logistics Software Development Company](https://www.talavishiraajgroups.com/sectors/supply-chain-logistics): Movements tracked in three systems that disagree, and a planner reconciling them by hand before anyone can act. We build and integrate the systems behind it.
 - [Manufacturing Automation Company](https://www.talavishiraajgroups.com/sectors/manufacturing): Line and quality data that exists but never reaches the people deciding what to run next, or arrives a shift too late. We build and integrate the systems behind it.
 - [Healthcare Software Development Company](https://www.talavishiraajgroups.com/sectors/healthcare): Clinical and administrative systems that were bought separately, where the integration work is the project and the interface is the easy part. We build and integrate the systems behind it.
@@ -133,7 +134,7 @@ The firm writes a blog and free calculators under its own name, with sources on 
 - [Automating Decision-Heavy Workflows](https://www.talavishiraajgroups.com/case-studies/decision-heavy-workflow-automation): Manual expert decisions were mapped, codified and selectively automated without losing human control. Shorter cycle times and less variability on routine decisions.
 - [AI-Assisted Live Operations Layer](https://www.talavishiraajgroups.com/case-studies/live-operations-visibility-layer): Static reports were replaced with a live view of key events, anomalies and next-action cues. Faster response to issues and shared situational awareness across locations.
 - [Structured Sales Hiring Engine](https://www.talavishiraajgroups.com/case-studies/structured-sales-hiring-engine): High-volume, commission-based hiring was treated as a measurable funnel with explicit stages and rubrics. Higher-quality shortlists with less coordination overhead.
-- [Building Our Own Website for Search and AI Answers](https://www.talavishiraajgroups.com/case-studies/own-website-search-and-ai-visibility): The one named case study, about the firm's own site: a Next.js build with a daily sourced blog, five calculators and llms.txt; Google impressions grew from 514 to 6,350 over 28 day windows between 19 November and 4 December 2026.
+- [Building Our Own Website for Search and AI Answers](https://www.talavishiraajgroups.com/case-studies/own-website-search-and-ai-visibility): The one named case study, about the firm's own site: a Next.js build with a daily sourced blog, free calculators and llms.txt; Google impressions grew from 514 to 6,350 over 28 day windows between 19 November and 4 December 2026.
 
 ## Writing and reference
 
@@ -180,6 +181,7 @@ Each runs in the browser, shows its formula and sources, and needs no sign up. C
 - [About Talavishiraaj Groups | Technology and Engineering](https://www.talavishiraajgroups.com/about): Talavishiraaj Groups works across research, technology, AI, engineering, and product development. Learn how we work, what we build, and who leads our team.
 - [Dhiraj T H, Founder](https://www.talavishiraajgroups.com/authors/dhiraj-t-h): The founder and author of the blog, with a short bio and a link to the founder's LinkedIn profile.
 - [Partnerships and Collaboration](https://www.talavishiraajgroups.com/partnerships): How Talavishiraaj Groups works with other organizations: technology partnerships, delivery and implementation collaboration, joint product development, research programmes and market expansion.
+- [Careers](https://www.talavishiraajgroups.com/careers): Commission only lead generation and sales roles. Fully remote, open across India and internationally.
 - [Contact Talavishiraaj Groups | Talk to Our Team](https://www.talavishiraajgroups.com/contact): Talk to us about your technology, engineering, AI, or business challenges. Tell us what you are working on, and our team will provide a thoughtful response.
 
 ## Policies
