@@ -1,6 +1,6 @@
 ---
-title: "AI chatbot cost for business in 2026: pricing for 4 options"
-description: "AI chatbot cost for business, modeled from Intercom, Zendesk and Salesforce price lists and a custom build: $300 to $40,000 a month by volume."
+title: "AI chatbot cost and pricing in 2026: 4 business options"
+description: "AI chatbot cost for business in 2026, modeled from Intercom, Zendesk and Salesforce pricing and a custom build: $300 to $40,000 a month by chat volume."
 date: 2026-11-29
 author: Dhiraj T H
 keyword: ai chatbot cost for business
@@ -14,6 +14,8 @@ faq:
     a: "It depends on whether you rent or build. Renting a support chatbot is a monthly bill that grows with volume. Building one costs $30,000 to $120,000 upfront for a bot that answers from your own content, according to Tidio's November 2026 survey of prices, plus 15% to 20% of that a year to maintain."
   - q: "Is it cheaper to build your own AI chatbot?"
     a: "Only at high volume. In our model a $75,000 build costs about $3,450 a month at 5,000 chats and $4,600 at 20,000, while Intercom Fin rises from $2,900 to $11,175. The build wins somewhere above 5,000 chats a month, as long as the bot resolves as many chats as the vendor's would."
+  - q: "What does an AI chatbot cost to maintain?"
+    a: "On a bought chatbot, upkeep is mostly inside the monthly fees. For a custom build, our model takes $75,000 and maintenance at 15% a year, the bottom of Tidio's range: $11,250 a year, or about $938 a month. Model fees add roughly $0.066 a chat, about $330 a month at 5,000 chats. Hosting, monitoring and logging come on top."
   - q: "What counts as a resolution or outcome?"
     a: "Each vendor defines it differently. Intercom charges $0.99 only when Fin resolves the chat and the customer does not ask for a human. Zendesk bills verified resolutions checked by a language model after the conversation ends. Salesforce's $2 conversation meter bills every conversation the agent handles, resolved or not."
 sources:
@@ -54,7 +56,7 @@ Start small. A customer types "where is my order?" and the bot answers it withou
 
 The right-hand column is where the options split. Intercom and Zendesk only bill when the bot succeeds. Salesforce and your own build bill for the attempt. Three actions per chat is our guess for an order lookup (read the question, fetch the order, reply), and the custom figure is explained in the model section below.
 
-## What the vendors publish
+## What chatbot software pricing looks like in 2026
 
 The full price lists, as each vendor showed them to a US buyer on 29 November 2026:
 

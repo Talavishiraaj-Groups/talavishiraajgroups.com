@@ -88,6 +88,14 @@ export const toolGuides: Record<string, { title: string; text: string }[]> = {
       text: 'The calculator gives a range because the inputs are broad. To narrow it, write down the users and what each must do, the systems it must connect to, and what must be true on launch day versus later. A short scoping phase that produces this is usually the best value in the whole project.\n\nWhen comparing quotes, ask each supplier what is included: design, testing, project management, deployment, documentation and support after launch. Quotes that look far apart often cover different things.',
     },
     {
+      title: 'How to calculate developer cost from hours and day rates',
+      text: 'Most quotes are hours multiplied by a rate, so you can check one yourself. A team of four working six weeks full time is about 960 hours. At hourly rates published by agencies in 2026, those 960 hours cost $24,000 to $48,000 at $25 to $50 an hour (South Asia), $38,400 to $76,800 at $40 to $80 (Eastern Europe), $76,800 to $172,800 at $80 to $180 (Western Europe) and $96,000 to $240,000 at $100 to $250 (US and Canada).\n\nIn the UK, the median contract day rate in the six months to December 2026 was £425 for a web developer and £450 for an Android developer, according to IT Jobs Watch. Hiring has its own sum: the US Bureau of Labor Statistics puts the median software developer wage at $135,980 a year in May 2025, before benefits and recruiting.',
+    },
+    {
+      title: 'Software maintenance cost: what to budget each year',
+      text: 'Published 2026 sources put yearly maintenance at 15% to 25% of the original build, the range this calculator uses. On a $100,000 build that is $15,000 to $25,000 a year, so three years of upkeep adds $45,000 to $75,000, close to the price of a second small build.\n\nOur reading: the low end fits software that is stable and rarely changed. Plan for the high end when it connects to outside systems that change their APIs, holds regulated data that needs regular security reviews, or is still gaining features.',
+    },
+    {
       title: 'Costs after launch',
       text: 'Building the software is the start of its cost, not the end. Hosting, monitoring, security updates, bug fixes and small improvements continue every year. The calculator shows a yearly maintenance estimate from published sources for that reason.\n\nPlan who will own the software after launch: your own team, the original supplier or a new partner. Software without an owner becomes harder and more expensive to change with every year it is left alone.',
     },

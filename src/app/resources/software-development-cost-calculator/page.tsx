@@ -5,9 +5,9 @@ import { withLegacySeo } from '@/lib/seo';
 
 const PATH = '/resources/software-development-cost-calculator';
 const DESCRIPTION =
-  'Free custom software development cost calculator: 2026 published build ranges by complexity, timelines, compliance uplift, yearly maintenance and the three year total.';
+  'Free software development cost calculator and estimator: 2026 build ranges by complexity, timelines, compliance uplift, maintenance and the three year total.';
 
-export const metadata: Metadata = withLegacySeo(PATH, { title: 'Software development cost calculator', description: DESCRIPTION });
+export const metadata: Metadata = withLegacySeo(PATH, { title: 'Software development cost calculator: free 2026 estimator', description: DESCRIPTION });
 
 const faq = [
   {
@@ -39,6 +39,7 @@ export default function Page() {
       related={[
         { href: '/what-it-costs', label: 'what software costs' },
         { href: '/build-vs-buy', label: 'build or buy' },
+        { href: '/blog/app-development-cost-uk', label: 'UK app development costs' },
         { href: '/resources/roi-payback-calculator', label: 'the ROI and payback calculator' },
       ]}
     >
