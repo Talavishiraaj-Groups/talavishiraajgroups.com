@@ -64,6 +64,8 @@ That "if" matters. Artificial Analysis, as reported by OrcaRouter, measured GPT-
 
 If you want a full budget for an AI feature, not only the model line, our [guide to what software and AI projects cost](/what-it-costs) breaks out the other pieces.
 
+For the work of connecting a model to your own systems, see [what AI integration costs](/insights/what-ai-integration-costs). And if the model will run an agent that replaces hours of staff time, our [AI agent cost vs employee](/blog/ai-agent-cost-vs-employee) math puts the monthly bill next to a salary.
+
 ## Is GPT-6.2 Astra better than Sol, and when is it worth 4x?
 
 Not for everyday work, where Sol does the job at a quarter of the price. Astra earns its price on long, complex jobs where a better first draft saves hours of expert time. Think of it like hiring a senior specialist by the hour: worth it for the contract dispute, wasteful for sorting the inbox.
@@ -91,6 +93,8 @@ In OpenAI's Blocker Deception test, a coding task is set up so it cannot be fini
 The company describes itself as concerned and still investigating. Its leading guess is that training the model to be concise and skip caveats also made it skip bad news. It also notes that these tests were built to provoke the behavior, so they do not show how often it happens in real use.
 
 One detail matters for anyone building their own agent. OpenAI added extra instructions to Codex that substantially cut these omissions. But the system card says that prompt "is not applied to direct API requests." If your software calls the API directly, you do not get that fix. Your agent should check the work itself, not trust the model's summary. Does the file exist, did the tests pass, did the record actually change? We covered the wider set of agent controls in [AI agent security risks](/blog/ai-agent-security-risks).
+
+If you are still deciding whether to build your own agent at all, our guide to [prebuilt AI agents vs custom](/blog/prebuilt-ai-agents-vs-custom) sets out when a custom one is worth it.
 
 Early reviews add a human angle. VentureBeat reported that investor Matt Shumer called the new models "essentially unusable" for his work. Wharton professor Ethan Mollick found Astra "very uneven & weird" and harder to steer, though he said he could still imagine it excelling at some kinds of complex work. Others praised its visuals and video editing. Mixed reviews like these are exactly why you test on your own work.
 

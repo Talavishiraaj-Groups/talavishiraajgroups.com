@@ -180,4 +180,6 @@ For EU sales, check that your vendor contracts pass the new Product Liability Di
 
 ## Where to start this week
 
-Find out which agents in your company can move money today, and whether any of them use a person's login. Then decide whether to tighten those agents or build ones that pay and buy within limits you set; our guide to [building versus buying](/build-vs-buy) walks through that choice. Our [AI and automation team](/services/artificial-intelligence-and-automation) can help you put the limits and approvals in place before the first dispute does it for you.
+Find out which agents can move money today, and whether any use a person's login. Then decide whether to tighten them or build your own with set limits.
+
+Our guides to [building versus buying](/build-vs-buy), [prebuilt AI agents vs custom](/blog/prebuilt-ai-agents-vs-custom) and [AI agent cost vs employee](/blog/ai-agent-cost-vs-employee) cover that choice. Our [AI and automation team](/services/artificial-intelligence-and-automation) can help you put the limits and approvals in place before the first dispute does it for you.
