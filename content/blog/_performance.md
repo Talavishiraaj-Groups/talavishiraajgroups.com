@@ -300,6 +300,11 @@ From Google People also ask and related searches (4 topic searches), Search Cons
 - Sources: 1Password root cause report and The Register replace The Verge and Cybrsec Media; the Cloud Security Alliance research note linked in the text.
 - Originality check: "Original" (two warnings of 8 and 9 words on older passages, under the 10 word limit). blog:check passes (1,896 words).
 
+Also on 28 December, by the owner's assistant (dates unchanged, no `updated:`):
+- Snippet: /blog/fireworks-ai-breach-ai-vendor-security had 540 impressions at 7.5 and 0 clicks (28 days to 26 Dec). Its real queries are vendor checks, not the breach story ("does firepass retain any of my code or prompts", "fireworks subprocessors", "is fireworks ai gdpr compliant for enterprise"). Title "Fireworks AI breach: what leaked, who was hit, what to ask" became "Fireworks AI breach: data retention, GDPR, 5 vendor checks"; the description now names stored features, GDPR and the 5 questions. Judge the click rate from 11 January; no other title change before then.
+- Internal links: /blog/gpt-6-2-astra-vs-sol now links /insights/what-ai-integration-costs, /blog/ai-agent-cost-vs-employee and /blog/prebuilt-ai-agents-vs-custom; /blog/ai-agent-liability links the last two. Judge the three targets on the 10 January reading.
+- Guide: new section "The snippet test" under Search, trends and what is working; the daily writer applies it to every new post.
+
 ## Tool notes
 
 - SerpApi: 14 calls. Serpapi (first connector) answered "Your account has run out of searches" on the first call; Serpapi1 answered all 13 that followed: trending now US, GB and AE (technology), 2 google_news (UK law firm breaches, PointClickCare), 4 google_trends (two sets of five phrases, US and GB), 4 Google searches for People also ask on topic phrases (not our rankings).

@@ -1,6 +1,6 @@
 ---
-title: "Fireworks AI breach: what leaked, who was hit, what to ask"
-description: "The Fireworks AI breach reached Notion, Uber and Cursor customers through one AI vendor. What happened, and the questions to ask your own AI vendors this week."
+title: "Fireworks AI breach: data retention, GDPR, 5 vendor checks"
+description: "Fireworks AI breach: which features still store your data despite zero retention, its GDPR position, and 5 questions for any AI vendor."
 date: 2026-11-15
 author: Dhiraj T H
 keyword: fireworks ai breach

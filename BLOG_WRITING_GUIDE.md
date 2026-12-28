@@ -413,6 +413,17 @@ Every post targets one search phrase (`keyword` in the frontmatter) that a buyer
 
 Good post titles promise a specific answer: "What an AI chatbot costs a 50 person company in 2026", not "The future of AI chatbots".
 
+### The snippet test (owner, 28 December 2026)
+
+A searcher sees ten links that promise the same thing and picks one in about a second, from the title, the address and the description. Our posts usually hold something the others do not; the snippet must show it. Before publishing, the title and description together must pass all four:
+
+1. **Their words.** The keyword phrase as people type it, near the start of the title.
+2. **One specific number** from the post: a range, a count, a deadline or a share ("$40K to $180K", "814 entries", "3 days").
+3. **What only we have.** Name the thing the top results lack, from the angle line you wrote while reading them: our own count, a worked example, a table, a checklist, a country.
+4. **Who it is for or what they take away.** "for a 50 person company", "UK", "5 questions to ask your vendor".
+
+Never promise more than the post gives; a title that wins the click and loses the reader hurts rankings and the AdSense review. Use Search Console's real queries for the page when they exist: if people search a post for a side question (Fireworks: data retention, GDPR, subprocessors), say in the snippet that the post answers it. For an existing post, change the title and description only when Search Console shows many impressions with a click rate under 1%, never twice inside 14 days, and never the date.
+
 ### Demand-led priorities (set 10 December 2026, from real data)
 
 Search Console, 28 days to 7 December 2026: 53 clicks and 7,470 impressions, and only 75 of 145 pages earned any impressions. The blog carries the site. News posts spike and fade within about a week: the GPT-6.2 comparison had 3,165 impressions and 14 clicks, then interest moved on. Buyer posts hold steady impressions week after week: AI chatbot cost 237, healthcare cost 259, logistics cost 117. Daily visitors fall whenever a spike ends and nothing steady replaces it, so the mix leans toward steady demand:
