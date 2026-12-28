@@ -196,6 +196,28 @@ for (const file of files) {
   }
   for (const [w, n] of Object.entries(openers)) if (n / sentences.length > 0.12 && n > 4 && !['the', 'a', 'we'].includes(w)) warn.push(`${n} sentences start with "${w}"`);
 
+  // Newsroom habits (measured 28 Dec 2026 against BBC, Reuters, Times of India and Hindustan Times articles, and fameweb.in's blog).
+  if (!local) {
+    // Placeholder "case studies" read as invented, and they are: we never invent clients or results.
+    const fake = lower.match(/\b(xyz|abc) (company|corp|corporation|ltd|inc|group)\b|\bcompany [xyz]\b|\bclient [abc]\b|\bacme (corp|inc|ltd)\b/);
+    if (fake) errors.push(`placeholder case "${fake[0]}"; use a real, sourced example or none`);
+    // Phrases from the marketing posts in the sample that the main list did not catch yet.
+    for (const b of ['next level', 'unveil', 'unveiling', 'unveils', 'unprecedented pace', 'driving force', 'one-stop', 'no longer just an option', 'in this blog post', 'in this blog', 'we will be talking about', 'golden nugget', 'game-changing', 'game changing', 'in the digital age', 'digital age', 'trusted partner', 'take your business'])
+      if (new RegExp(`(^|[^a-z])${b.replace(/[-]/g, '\\-')}([^a-z]|$)`).test(lower)) errors.push(`banned phrase: "${b}"`);
+    // A closing paragraph that only restates the post ("Overall, ...") was the commonest machine ending in the sample.
+    const lastPara = paras[paras.length - 1] || '';
+    if (/^(overall|in short|all in all|to conclude|to wrap up)\b/i.test(lastPara)) warn.push('the last paragraph opens with a summary word; end on the next step or the fact that matters most instead');
+    // Every newsroom article in the sample named who said or found each claim; ours average 3 per post.
+    const attributions = (prose.match(/\b(said|says|told|according to|reported|reports|found|finds|wrote|writes|estimates?|published|shows?|showed)\b/gi) || []).length;
+    if (attributions < 3) warn.push(`only ${attributions} attributed claims ("according to", "said", "found"); name who found or said each fact`);
+    // News sites mix in short sentences (11 to 14 percent at 8 words or fewer on the BBC) after a big number or turn.
+    const shortShare = sw.filter((n) => n <= 8).length / (sw.length || 1);
+    if (shortShare < 0.05) warn.push(`only ${Math.round(shortShare * 100)}% of sentences are 8 words or fewer; let a short one land after a key fact`);
+    // Sales-page tone: the marketing posts in the sample used "you" 20 to 49 times per 1,000 words, the newsrooms almost never.
+    const youRate = ((prose.match(/\byou(r|rs)?\b/gi) || []).length / (allWords.length || 1)) * 1000;
+    if (youRate > 30) warn.push(`"you" ${youRate.toFixed(0)} times per 1,000 words reads like a sales page; describe the facts more and the reader less`);
+  }
+
   console.log(`\n${file}: ${words} words, ${h2.length} sections, ${links.length} internal links, ${(data.sources || []).length} sources`);
   for (const e of errors) console.log('  ERROR ' + e);
   for (const w of warn) console.log('  warn  ' + w);

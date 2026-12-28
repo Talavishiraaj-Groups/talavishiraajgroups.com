@@ -591,6 +591,31 @@ Apply the humanizer rules (github.com/blader/humanizer, based on Wikipedia's "Si
 
 Then read it aloud in your head. Vary sentence length: some short, some long. Keep the odd specific detail, aside or mild opinion that makes it sound like a person. Spelling: US English, "organization".
 
+### What newsrooms do that we copy (measured 28 December 2026)
+
+The owner asked us to learn from large newsrooms and from fameweb.in. We measured articles from December 2026: the BBC (2), Reuters, the Times of India (2), Hindustan Times (3) and fameweb's blog (5), and compared them with our 43 English posts. No tool can prove a text was written by a person, so we copy habits, not a label.
+
+| Habit | Newsrooms | fameweb blog | Our posts (median) |
+| --- | --- | --- | --- |
+| Sentence length varies (spread against the average) | 0.37 to 0.68 | 0.34 to 0.51 | 0.48 |
+| Sentences of 8 words or fewer | 0 to 14% | 6 to 27% | 15% |
+| Named sources ("said", "according to") per article | 0 to 14 (BBC 7 and 14) | 0 | 3 |
+| "You" per 1,000 words | 0 to 16 | 14 to 49 | 15 |
+| Numbers per 100 words | 0.2 to 7.2 | 0 to 0.5 | 3.4 |
+| Words per paragraph (web layout) | 21 to 24 on the BBC | 19 to 75 | 48 |
+
+Our rhythm already matches the newsrooms. The gap is attribution: BBC and Reuters reports name who said or found almost every fact, and ours often state a figure with only a link. So:
+
+1. **Lead with the news.** The first sentence says who did what, when, and the number that matters. The Times of India and Reuters open with a place or date and the actor; the BBC opens with the human effect.
+2. **Name the source in the sentence.** "CISA added 22 entries on Wednesday, according to its catalog", not a bare figure with a link. A link proves it; the name in the sentence tells the reader why to trust it. The checker warns below 3.
+3. **Quote people only from what they said in a source we opened**, word for word, short, with their name and role. Never invent or tidy a quote.
+4. **Let a short sentence land after a big number or a turn.** The BBC does it often. The checker warns when under 5% of sentences are 8 words or fewer.
+5. **Give the other side.** Hindustan Times and the Times of India add the company's response or the limit of the data ("Meta did not respond", "those percentages track capacity, not revenue"). Our version: say what a figure does not show.
+6. **Describe the facts more than the reader.** Sales pages say "you" constantly; news says it almost never. Buyer guides may use "you", but over 30 per 1,000 words the checker warns.
+7. **End on what happens next**, not a summary. Newsrooms end on the next date, ruling or step.
+
+What fameweb shows, honestly: its newer posts open with a quick answer, admit when a figure is only a planning range and tell readers to mention a contact's post only if they read it. Copy those. Its older posts use "In today's digital age", "game changer" and "Unveiling", and one has a case study about an "XYZ Company". The checker now blocks placeholder cases and those phrases.
+
 ## Cover image
 
 Every post gets a unique, animated cover automatically. It is drawn from the post's slug, title and first tag in the brand colors, and the same artwork is used on the blog cards, at the top of the post and as the social share image. There is nothing to design or upload.
