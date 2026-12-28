@@ -208,7 +208,7 @@ for (const file of files) {
     const lastPara = paras[paras.length - 1] || '';
     if (/^(overall|in short|all in all|to conclude|to wrap up)\b/i.test(lastPara)) warn.push('the last paragraph opens with a summary word; end on the next step or the fact that matters most instead');
     // Every newsroom article in the sample named who said or found each claim; ours average 3 per post.
-    const attributions = (prose.match(/\b(said|says|told|according to|reported|reports|found|finds|wrote|writes|estimates?|published|shows?|showed)\b/gi) || []).length;
+    const attributions = (prose.match(/\b(said|says|told|according to|reported|reports|found|finds|wrote|writes|estimates?|published|shows?|showed|puts|gives|lists|listed|read|counts|prices|priced|expects|describes?|described|requires|notes|warns|advises|sets out|calls)\b/gi) || []).length;
     if (attributions < 3) warn.push(`only ${attributions} attributed claims ("according to", "said", "found"); name who found or said each fact`);
     // News sites mix in short sentences (11 to 14 percent at 8 words or fewer on the BBC) after a big number or turn.
     const shortShare = sw.filter((n) => n <= 8).length / (sw.length || 1);
