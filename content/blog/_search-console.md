@@ -54,6 +54,14 @@ Traffic goal: 71 Google clicks in 28 days, 0.14% of the 50,000 monthly goal, aga
 
 The other countries had under 100 impressions each. United States 4,442 to 5,272 impressions, UK 727 to 964 with a weaker position (13.7 to 17.7), UAE 425 to 405.
 
+## Long and short queries
+
+Added 29 December 2026, first reading on Sunday 3 January 2027. Searches of 4 or more words against shorter ones, because the November 2026 core update hit long queries on small B2B sites hardest (Search Engine Land, 21 December 2026) and Google says its December 2026 and January 2027 core updates focus on longer, more complex questions. Not measured yet.
+
+## AI clicks
+
+Added 29 December 2026, first reading on Sunday 3 January 2027. Clicks and impressions from Google's AI Overviews and AI Mode, which Search Console started showing on 1 December 2026. Not measured yet.
+
 ## Top queries
 
 | Query | Clicks | Impressions | Click rate | Position | Notes |
