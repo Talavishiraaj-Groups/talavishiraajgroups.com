@@ -60,7 +60,27 @@ Added 29 December 2026, first reading on Sunday 3 January 2027. Searches of 4 or
 
 ## AI clicks
 
-Added 29 December 2026, first reading on Sunday 3 January 2027. Clicks and impressions from Google's AI Overviews and AI Mode, which Search Console started showing on 1 December 2026. Not measured yet.
+Clicks and impressions from Google's AI Overviews and AI Mode (Search Console, Performance, Generative AI features report). First reading 29 December 2026, last 28 days (30 November to 27 December): 15 clicks, 2,140 impressions, click rate 0.7%, about one in six of all our impressions.
+
+| Page | AI clicks | AI impressions |
+| --- | --- | --- |
+| /blog/gpt-6-2-astra-vs-sol | 0 | 840 |
+| /blog/ai-agent-liability | 1 | 410 |
+| /blog/logistics-software-development-cost | 0 | 94 |
+| /de/blog/produkthaftung-ki-software | 1 | 84 |
+| /blog/prebuilt-ai-agents-vs-custom | 1 | 76 |
+| / | 3 | 60 |
+| /blog/qwen4-max-for-business | 0 | 55 |
+| /careers/sales-closer | 4 | 54 |
+| /insights/what-ai-integration-costs | 0 | 54 |
+| /blog/ai-chatbot-cost-for-business | 0 | 52 |
+| /blog/anthropic-encryption-post-quantum | 1 | 49 |
+| /blog/predictive-maintenance-cost-savings | 0 | 44 |
+| /blog/technical-debt-statistics | 2 | 19 |
+
+35 pages in all. Long, conversational questions reach us here (for the logistics post, for example, "what companies offer custom software development for logistics in texas that can build something around how our team actually works?", position 1).
+
+Search Console recommendations seen on 29 December: /blog/ai-chatbot-cost-for-business impressions down 94% (the single query "chatbot software quote" gave 636 of its 1,190 impressions in three months, then stopped; its real queries "ai chatbot cost" 172 and "chatbot software pricing" 21 remain), and /blog/logistics-software-development-cost up 1,075% (395 impressions in 28 days at position 6.3, 0 clicks; "logistics software development cost" at 4.1, "logistics software development cost in uae" at 2.5).
 
 ## Top queries
 
