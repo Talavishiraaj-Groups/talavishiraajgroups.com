@@ -130,7 +130,7 @@ Set on 1 December 2026 from the supply and demand check in `outreach/market-anal
 
 ### The week since 22 December 2026: a new post every day
 
-The owner decided on 21 December 2026: a new post every day, at least until the AdSense resubmission on 11 January 2027; the owner then decides whether daily stays. Google has no rule against posting daily; its spam policy is about many pages that add nothing. So every post must still pass the value test, and on a day when nothing clears the bar the routine improves an existing post instead of publishing a weak one. **This table overrides any other day plan in this guide.**
+The owner decided on 21 December 2026: a new post every day, at least until the AdSense resubmission on 21 January 2027 (moved from 11 January by the owner on 29 December); the owner then decides whether daily stays. Google has no rule against posting daily; its spam policy is about many pages that add nothing. So every post must still pass the value test, and on a day when nothing clears the bar the routine improves an existing post instead of publishing a weak one. **This table overrides any other day plan in this guide.**
 
 | Day (India time) | Job |
 | --- | --- |

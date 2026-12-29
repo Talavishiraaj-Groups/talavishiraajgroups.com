@@ -63,7 +63,7 @@ Four adjustments, all taken from CIRG's recommendations. The plan stays; the set
 
 | Decision | Before 30 November | After the Anthropic findings |
 | --- | --- | --- |
-| Whether to migrate | Yes, on NIST and NCSC timelines | Still yes. CIRG: "We recommend continuing the transition" |
+| Whether to migrate | Yes, on the timelines from NIST and the UK National Cyber Security Centre (NCSC) | Still yes. CIRG: "We recommend continuing the transition" |
 | Which ML-KEM or ML-DSA level | Whatever your policy required | "the highest security level each application can support" |
 | Pure post-quantum or hybrid | Either, by vendor default | Prefer hybrids that mix schemes "based on different mathematical foundations" |
 | Ability to swap algorithms | Nice to have | Design so "individual schemes can be replaced quickly" |
@@ -74,7 +74,7 @@ Backups for lattices already exist. NIST's [August 2024 standards](https://www.n
 
 ## Is RSA still used today, and should you stay on it?
 
-RSA is still everywhere, and this research does not touch it. That is no reason to stay on it.
+RSA, the older public-key method that came long before the post-quantum standards, is still everywhere, and this research does not touch it. That is no reason to stay on it.
 
 The danger to RSA and elliptic curve keys has always been a large enough quantum computer, and CIRG notes that today's systems can be broken with far fewer quantum resources than Anthropic's attack needs. A team that pauses its migration "until the lattice question settles" stays on the weaker option for longer. Cloudflare reports that 73% of human traffic to its network is already post-quantum encrypted, so the browsers and edge networks your customers use have moved.
 
