@@ -41,6 +41,8 @@ Often enough to plan for it, though the numbers depend on who you ask and when. 
 
 Its [2026 report](https://hs.panorama-consulting.com/hubfs/Reports/ERP%20Report/2026-erp-report-panorama-consulting-group.pdf) looks better: more than a quarter of respondents were over budget and almost a quarter were over schedule. The two surveys used different samples (the 2026 group had a median annual revenue of $200.5 million and 56.5% were multinational), so read them as two snapshots and not as a trend. Panorama also sells ERP consulting, which is worth remembering when you read its findings. For every figure in one place, see our [ERP implementation statistics](/blog/erp-implementation-statistics).
 
+A realistic budget is the first guard against the mistakes below. The [software development cost calculator](/resources/software-development-cost-calculator) gives published ranges and the three year total for custom work around an ERP.
+
 ## What are the most common ERP implementation mistakes?
 
 There are eight that show up again and again across Prosci's research and Panorama's surveys. The table pairs each with a fix you can act on this month.

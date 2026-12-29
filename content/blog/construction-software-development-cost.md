@@ -61,6 +61,8 @@ Source: Avenva's 2026 guide. Treat these as planning ranges, because nobody can 
 
 The other guides land in the same area. [GMTA](https://www.gmtasoftware.com/blog/cost-to-develop-construction-software/) steps up by depth: field operations at $40,000 to $70,000, project administration with RFIs and document control at $70,000 to $120,000, project management with scheduling and change orders at $120,000 to $200,000, and project controls with job costing and forecasting at $200,000 to $300,000. YuSMP gives $50,000 to $100,000 for an MVP and $250,000 to $500,000 or more for an enterprise platform. Digital Heroes says that below $80,000 you get little more than a document store with a schedule view.
 
+To set these bands against your own scope, the [software development cost calculator](/resources/software-development-cost-calculator) prices a build by complexity and adds yearly maintenance and the three year total.
+
 ## Build custom or buy Procore?
 
 For most contractors, buy the core platform and build only what is yours. RFIs, submittals, drawings and daily logs are well served by packaged software, and paying to rebuild them rarely makes sense.

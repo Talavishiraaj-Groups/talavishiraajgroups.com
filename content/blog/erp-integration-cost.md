@@ -55,6 +55,8 @@ Three costs sit on top of the per connection price, also from Atwix. Poor data q
 
 The one that catches most budgets is the connection nobody listed. DualEntry says each integration found halfway through a project adds $5,000 to $50,000 and pushes the timeline out.
 
+A rough total for the connections you already know about comes from the [software development cost calculator](/resources/software-development-cost-calculator); add a line for the ones found halfway.
+
 ## Connector, platform or custom: which route costs least?
 
 The cheapest route is the simplest one that handles your volume and your rules. For a standard order and stock sync that is a prebuilt connector; once the logic spans several systems or needs approvals, a custom layer usually costs less than the workarounds. CodeLeap, a UK integration firm, makes the same case in its [November 2026 guide](https://codeleap.co.uk/insights/erp-integration/).

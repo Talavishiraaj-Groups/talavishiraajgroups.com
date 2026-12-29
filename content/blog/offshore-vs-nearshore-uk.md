@@ -50,6 +50,8 @@ Treat these as asking prices.
 
 [Offshore.dev](https://offshore.dev/reports/offshore-development-rates-2026) read the advertised rates of 6,661 development firms and found 61.9% of them pick the same $25 to $49 band, the stock option on most directory forms. What really separates the countries is how many firms choose to sit above $50 an hour: 59% of the 1,324 Polish firms do, half of the 402 in Romania, and 16% of the 1,777 in India. So a cheap Polish quote and an expensive Indian one can land close together, and you should compare the quotes in front of you rather than country averages.
 
+Rates matter only against hours. The [software development cost calculator](/resources/software-development-cost-calculator) gives a build range for your scope, which each country's rate can then be set against.
+
 ## How many working hours does a UK team share with India, Poland and Romania?
 
 India gives you 3 hours of shared office time in winter and 4 in summer; Poland 7.5 hours all year; Romania 6.5. That is our arithmetic, assuming everyone works 9:00 to 17:30 local time.

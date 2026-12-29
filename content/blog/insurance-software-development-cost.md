@@ -60,6 +60,8 @@ Hours, the $35 column and timelines are UpBusiness's. The $120 column is ours, h
 
 The other published ranges land in the same area. Hyperlink puts an auto insurance app at $60,000 to $250,000, health at $70,000 to $250,000 and commercial at $80,000 to $250,000. [Deorwine](https://deorwine.com/blog/insurance-software-development-cost/) gives $25,000 to $50,000 for a basic policy portal and $120,000 to $300,000 or more for an advanced platform, and says plainly that its figures are planning estimates, not verified averages.
 
+For a figure that includes compliance work and three years of upkeep, the [software development cost calculator](/resources/software-development-cost-calculator) adds both to the published build ranges.
+
 ## Build the core or buy it?
 
 For most insurers, buy the core and build around it. Policy, billing and claims platforms already exist and are widely used, and UpBusiness makes the same point: building your own core from scratch is rarely the cheapest path.

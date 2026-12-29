@@ -61,6 +61,8 @@ McKinsey's numbers matter most to budget holders. In its [2020 survey](https://w
 ]
 ```
 
+The case for paying debt down is a payback case. The [ROI and payback calculator](/resources/roi-payback-calculator) turns hours saved and the cost of the work into payback months.
+
 ## How to put a dollar figure on your technical debt
 
 You do not need a consultant for a first estimate. You need your team's honest time split and one cost per person.

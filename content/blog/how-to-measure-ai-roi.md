@@ -47,6 +47,8 @@ AI ROI is the value the system adds, minus what it costs, divided by what it cos
 
 IBM also reports that only about 25% of AI initiatives deliver the ROI that was expected. That gap usually comes from the measurement plan, or the lack of one, more than from the model.
 
+The arithmetic itself is simple once the inputs exist. The [ROI and payback calculator](/resources/roi-payback-calculator) takes the cost, hours saved and running costs and returns payback months and 1 and 3 year ROI.
+
 ## How do you measure AI ROI, step by step?
 
 Decide what success looks like in money before anyone writes code, then measure the same thing the same way after launch. This is the method we recommend:

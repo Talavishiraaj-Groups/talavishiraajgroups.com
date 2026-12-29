@@ -56,6 +56,8 @@ Licensed software works differently. You pay the vendor a fixed share of the lic
 | Enterprise licenses in general | Share of license price | 15% to 18%, with vendors quoting 20%+ | [Computer Economics via Avasant](https://avasant.com/report/high-software-maintenance-fees-and-what-to-do-about-them/), 2005 |
 | Agency maintenance contracts | Monthly fee | $5,000 to $50,000+ a month | [ScienceSoft samples](https://www.scnsoft.com/software-development/maintenance-and-support/costs) |
 
+To see maintenance next to the build cost over three years, the [software development cost calculator](/resources/software-development-cost-calculator) shows both in one total.
+
 ## What is included in software maintenance?
 
 Four kinds of work, and quotes rarely cover all four. Corrective work fixes bugs. Adaptive work keeps the system running as the world around it changes: new operating systems, framework versions, browser changes, tax rules. Preventive work tidies code before it fails. Perfective work adds the improvements users ask for.

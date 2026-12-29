@@ -41,6 +41,8 @@ It needs to say six things in a form someone could check later: what is delivere
 
 The Klever document covers most of this on paper. Its scope points to a requirements file, "Klever Mobile Application Requirements" version 1.0. Seven tasks are split between the two companies, and the schedule runs through 17 milestones from signing to deployment. Appendix A sets out a change procedure, and Appendix C holds the warranty. That is a better start than many SOWs a small company receives. The trouble sits in the details, and each detail has a price.
 
+Before checking the SOW itself, a sanity check on the price helps: the [software development cost calculator](/resources/software-development-cost-calculator) gives the published range for a build of the same complexity.
+
 ## Six gaps in a real SOW, and what each one can cost
 
 The table below is our reading of the filed exhibit, section by section. The right-hand column is what a buyer would carry if the gap went wrong.

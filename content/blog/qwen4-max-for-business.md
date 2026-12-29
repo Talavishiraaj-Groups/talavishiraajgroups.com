@@ -50,6 +50,8 @@ According to [InfoWorld's report](https://www.infoworld.com/article/4248996/alib
 
 Alibaba's headline claim is cost. It says the average cost of a professional task fell 62%, from $4.43 on Qwen3.8-Max to $1.67, partly because the new model uses fewer tokens. Note the comparison: that is Alibaba's new model against its own old one, on its own benchmark. The launch post names no competing model.
 
+Model price is one line of the bill. The [AI integration cost calculator](/resources/ai-integration-cost-calculator) shows the larger share, the work of connecting a model to company systems, over three years.
+
 ## Is Qwen4-Max as good as GPT or Claude?
 
 Not on the independent numbers we have. Artificial Analysis, which runs the same test suite on every model, scores Qwen4-Max at 43. That is a little above the median of 41 across 81 models, but 16 points behind Claude Opus 5.5 and 12 behind GPT-6.1 Sol.

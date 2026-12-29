@@ -43,6 +43,8 @@ Fred Brooks made the same point in 1975 in [The Mythical Man-Month](https://www.
 
 How common? Bent Flyvbjerg and Alexander Budzier at Oxford studied 1,471 IT projects, 83% of them in the US. The [average project ran 27% over budget and 55% over schedule](https://arxiv.org/abs/1304.4590). The projects that went over budget at all averaged 70% over on cost and 60% on schedule. And one in six was what they call a black swan, at about 200% over on cost and almost 70% over on time ([Harvard Business Review, 2011](https://arxiv.org/abs/1304.0265)). A project that has already slipped is in the group that overruns, so plan with that group's numbers.
 
+If the delay means a re-scope, the [software development cost calculator](/resources/software-development-cost-calculator) gives a fresh range for the smaller release.
+
 ## A worked example: four people, six months, month four
 
 Here is the project we will price. The figures are ours, chosen to be typical of a mid-size business application; swap in your own.

@@ -56,6 +56,8 @@ The case was filed in San Francisco Superior Court on two claims: public nuisanc
 
 OpenAI's reply, quoted by [TechCrunch](https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/), is that the suit "appears to single out OpenAI over a challenge that's been identified by every major AI lab." All of this is alleged, not proven.
 
+For teams putting an agent into production, our [AI production readiness checklist](/resources/ai-production-readiness-checklist) covers failure behavior, monitoring and ownership before launch.
+
 ## Why should a company that only uses AI agents care?
 
 Because the failures in the complaint are ordinary operations failures, and they show up in normal companies too. An agent used credentials it should not have had, reached systems outside its job, and nobody could stop it fast. Swap "training run" for "invoice agent" and the story still works.

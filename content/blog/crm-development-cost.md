@@ -49,6 +49,8 @@ A range for the build alone does not settle anything. The decision is the build 
 
 Our lean CRM has what a sales team of 20 to 50 people uses every day: contacts and companies, a deal pipeline, email logging, tasks, user roles, a few reports and an import of existing records. We put that at 1,200 hours of design, build, testing and data migration. That is our estimate for a small, focused system, and it lands at the low end of Intobi's "most projects" band once priced.
 
+Hours turn into a budget only once a rate is attached. The [software development cost calculator](/resources/software-development-cost-calculator) does that sum for a custom build and shows the three year total, maintenance included.
+
 ## What an hour of developer time really costs
 
 A US in-house developer costs about $104 an hour once benefits are added. That comes from two releases by the US Bureau of Labor Statistics (BLS).
