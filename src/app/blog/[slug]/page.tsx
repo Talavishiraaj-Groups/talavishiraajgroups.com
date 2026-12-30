@@ -103,7 +103,7 @@ const toolFor = (html: string, tags: string[]) => {
   if (svc === 'artificial-intelligence-and-automation')
     return { href: '/resources/ai-integration-cost-calculator', label: 'AI integration cost calculator', line: 'Three questions: the build range for a company your size, the integration share and the three year total.' };
   if (svc === 'technology-and-engineering' || svc === 'business-and-operating-systems' || svc === 'implementation-and-delivery' || t.includes('cost'))
-    return { href: '/resources/software-development-cost-calculator', label: 'Software development cost calculator', line: 'Three questions: the 2026 build range for your project, yearly maintenance and the three year total.' };
+    return { href: '/resources/software-development-cost-calculator', label: 'Software development cost calculator', line: 'Three questions: the build range for your project, yearly maintenance and the three year total.' };
   return undefined;
 };
 

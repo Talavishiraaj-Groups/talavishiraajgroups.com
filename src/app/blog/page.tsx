@@ -61,7 +61,7 @@ export default function BlogPage() {
         {/* The topic tags here were not links, so they were a dead end; this strip gives budget-minded readers a next step instead. */}
         <div className="mt-12 grid gap-3 md:grid-cols-3">
           {[
-            { h: '/resources/software-development-cost-calculator', t: 'Software development cost calculator', d: 'Your 2026 build range, maintenance and three year total.' },
+            { h: '/resources/software-development-cost-calculator', t: 'Software development cost calculator', d: 'Your build range, maintenance and three year total.' },
             { h: '/resources/ai-integration-cost-calculator', t: 'AI integration cost calculator', d: 'What an AI project costs for a company your size.' },
             { h: '/resources/roi-payback-calculator', t: 'ROI and payback calculator', d: 'How many months until a project pays for itself.' },
           ].map((c) => (

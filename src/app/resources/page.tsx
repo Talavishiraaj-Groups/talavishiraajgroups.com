@@ -49,7 +49,7 @@ export default function ResourcesPage() {
           <div className="grid gap-6">
             {[
               { h: '/tools', t: 'Free business calculators', d: 'Break-even, ROI and payback, and more every week.' },
-              { h: '/resources/software-development-cost-calculator', t: 'Software development cost calculator', d: '2026 ranges by complexity, maintenance and three year total.' },
+              { h: '/resources/software-development-cost-calculator', t: 'Software development cost calculator', d: 'Build ranges by complexity, maintenance and three year total.' },
               { h: '/resources/roi-payback-calculator', t: 'ROI and payback calculator', d: 'Payback months and 1 and 3 year ROI from your own numbers.' },
               { h: '/resources/ai-integration-cost-calculator', t: 'AI integration cost calculator', d: 'Three questions: build range, integration share, three year total.' },
               { h: '/tools/break-even-calculator', t: 'Break-even calculator', d: 'Units and revenue needed to cover fixed costs.' },
