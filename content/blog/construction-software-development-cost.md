@@ -1,5 +1,5 @@
 ---
-title: "Construction software development cost 2026: $40K to $500K+"
+title: "Construction software development cost 2027: $40K to $500K+"
 description: "Construction software development cost runs $40,000 for a field app to $500,000+ for a full platform. Ranges by build, accounting sync and a worked example."
 date: 2026-12-14
 author: Dhiraj T H

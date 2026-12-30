@@ -1,5 +1,5 @@
 ---
-title: "How to choose a product development firm: a 2026 scorecard"
+title: "How to choose a product development firm: a 2027 scorecard"
 description: "How to choose a product development firm: a weighted scorecard, US rates of $100 to $200 an hour, red flags, IP terms and the questions to ask before you sign."
 date: 2026-11-23
 author: Dhiraj T H

@@ -1,5 +1,5 @@
 ---
-title: "Insurance software development cost in 2026: $40K to $500K+"
+title: "Insurance software development cost in 2027: $40K to $500K+"
 description: "Insurance software development cost runs $40,000 to $500,000+ by system type. Costs for claims, policy admin and portals, a worked example and vendor questions."
 date: 2026-12-07
 author: Dhiraj T H

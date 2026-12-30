@@ -1,5 +1,5 @@
 ---
-title: "ERP integration cost in 2026: $3K to $15K per connection"
+title: "ERP integration cost in 2027: $3K to $15K per connection"
 description: "ERP integration cost runs $3,000 to $15,000 per connection, more for ecommerce and warehouse links. See costs by route, a worked budget and vendor questions."
 date: 2026-12-02
 author: Dhiraj T H
