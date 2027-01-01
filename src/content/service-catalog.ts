@@ -835,8 +835,8 @@ export const services: Service[] = [
     slug: 'dedicated-engineering-team',
     name: 'Dedicated engineering team',
     area: 'implementation-and-delivery',
-    title: 'Dedicated engineering team alongside your own',
-    description: 'Embedded engineering and delivery capacity that works alongside your internal team on your roadmap, with documentation and handover built in from the start.',
+    title: 'Dedicated engineering team: how it works, when it fits',
+    description: 'A dedicated engineering team embedded in your roadmap: engineers and a delivery lead matched to your stack, working in your tools, with documentation and a planned handover.',
     short: 'Engineers embedded alongside your team',
     answer: 'We provide engineering and delivery capacity that works inside your roadmap and alongside your own team, with documentation and handover planned from the start so the knowledge stays with you.',
     includes: [
