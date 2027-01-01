@@ -5,6 +5,8 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+# Next.js page data requests (?_rsc=) repeat pages that are already crawled as HTML.
+Disallow: /*?_rsc=
 
 # AI search and answer engines, named explicitly so there is no doubt they are welcome.
 User-agent: OAI-SearchBot
@@ -26,6 +28,8 @@ User-agent: Amazonbot
 User-agent: CCBot
 Allow: /
 Disallow: /api/
+# Next.js page data requests (?_rsc=) repeat pages that are already crawled as HTML.
+Disallow: /*?_rsc=
 
 # Google's ad crawlers ignore the "*" group above, so they are named here.
 # Mediapartners-Google reads pages to match ads, Google-Display-Ads-Bot checks the site for AdSense,
