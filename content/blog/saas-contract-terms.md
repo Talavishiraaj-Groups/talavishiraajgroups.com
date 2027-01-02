@@ -114,7 +114,7 @@ These questions are fair to ask any supplier, including us. A vendor that answer
 5. In what format do we get our data at exit, how long do we have, and what does it cost?
 6. If you retire or rebundle our product, which price applies to the replacement?
 
-If the honest answer is that a renewal could cost far more than year one, it may be time to ask whether you should keep renting this tool at all. Our [build versus buy guide](/build-vs-buy) sets out how to weigh that, and the [business and operating systems](/services/business-and-operating-systems) team can run the comparison for CRM and ERP platforms.
+If the honest answer is that a renewal could cost far more than year one, it may be time to ask whether you should keep renting this tool at all. Our [CRM build versus buy model](/blog/crm-development-cost) prices one case over three years, the [build versus buy guide](/build-vs-buy) sets out how to weigh any other, and the [business and operating systems](/services/business-and-operating-systems) team can run the comparison for CRM and ERP platforms.
 
 ## Price your renewal at list before you negotiate
 

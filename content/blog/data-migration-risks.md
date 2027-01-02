@@ -70,7 +70,7 @@ Long enough to pass tested go-live criteria, and no longer. There is no standard
 
 The more useful question is what has to be true before you switch. For a system that serves customers or employees, we would want three things proven. A full trial migration of real data, reconciled record by record. A period where old and new systems run side by side on the same cases. And a rollback plan someone has actually rehearsed.
 
-If a vendor cannot show you those, the date is a guess. Our earlier post on [ERP implementation mistakes](/blog/erp-implementation-mistakes) covers the same pattern for back office systems, where dirty data and rushed timelines are among the most common causes of overruns.
+If a vendor cannot show you those, the date is a guess. Our earlier post on [ERP implementation mistakes](/blog/erp-implementation-mistakes) covers the same pattern for back office systems, where dirty data and rushed timelines are among the most common causes of overruns. For how often large public projects slip, see our count of [189 UK government projects](/blog/why-government-it-projects-fail).
 
 ## How do you know a vendor is ready to go live?
 

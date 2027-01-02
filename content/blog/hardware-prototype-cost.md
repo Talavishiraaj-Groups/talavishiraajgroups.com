@@ -67,7 +67,7 @@ Most of the bill is design time spread over five or six kinds of work. Cad Crowd
 
 The two biggest lines are the firmware that makes the board do its job and the phone app. Cad Crowd says the gap between $7,500 and $50,000 for integration depends almost entirely on how complex the firmware is. Interface RnD makes the same point: a demo on a development kit is a small fraction of what a product needs once power management, fault handling and updates are added.
 
-Parts are the cheap bit. [OSH Park](https://docs.oshpark.com/services/), which makes boards in the United States, charges $5 per square inch for a set of three two-layer boards and $10 for four-layer boards. A 2 by 3 inch board is 6 square inches, so three copies cost $30 in two layers or $60 in four. Even three board revisions leave you under $200 in bare boards.
+Parts are the cheap bit. [OSH Park](https://docs.oshpark.com/services/), which makes boards in the United States, charges $5 per square inch for a set of three two-layer boards and $10 for four-layer boards. A 2 by 3 inch board is 6 square inches, so three copies cost $30 in two layers or $60 in four. Even three board revisions leave you under $200 in bare boards. The design work is the expensive part, and our post on [PCB design cost](/blog/pcb-design-cost) breaks it down by board type.
 
 ## A worked example: a Bluetooth sensor
 

@@ -68,7 +68,7 @@ Our rule of thumb, from the arithmetic rather than any law: the last payment sho
 
 Ask for it to start on acceptance. In Appendix C the one year runs from delivery, while the project only counts as complete after a beta trial and written approval. Suppose acceptance takes three months after the release candidate arrives. That is our illustration, not a figure from the filing. The buyer would then sign off with nine months of warranty left, having lost a quarter of it to testing the supplier's own defects.
 
-The same appendix does add a second "performance warranty" from acceptance for as long as the buyer pays for maintenance. That helps only buyers who keep a maintenance contract running.
+The same appendix does add a second "performance warranty" from acceptance for as long as the buyer pays for maintenance. That helps only buyers who keep a maintenance contract running. Our post on [software maintenance cost](/blog/software-maintenance-cost) shows what to budget for one each year.
 
 ## How should a change request be priced?
 

@@ -66,7 +66,7 @@ Certification breaks down further. Elite's guide, written in 2015, allows 7 to 1
 
 ## A worked timeline for a Bluetooth sensor
 
-Take the device from our prototype cost post: a battery-powered sensor on one circuit board that reports to a phone. We give it a two-part plastic case and assume three board builds (engineering, design and production validation), one bridge mold with one change, FCC certification of the finished product, and a production mold. Those assumptions are ours; every duration comes from the table above.
+Take the device from our prototype cost post: a battery-powered sensor on one circuit board that reports to a phone. We give it a two-part plastic case and assume three board builds (engineering, design and production validation), one bridge mold with one change, FCC certification of the finished product, and a production mold. Those assumptions are ours; every duration comes from the table above. What the board itself costs to draw is a separate question, covered in our post on [PCB design cost](/blog/pcb-design-cost).
 
 The FCC runs two approval routes: full certification and a lighter supplier's declaration. A product built on an already certified radio module may need less than full certification. A lab will say which route applies, and here we plan for the longer one.
 

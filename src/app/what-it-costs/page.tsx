@@ -33,6 +33,19 @@ const timelines = [
   { l: 'Enterprise work', a: 26, b: 78, u: 'weeks', max: 78 },
 ];
 
+// Cost posts by project type. This page is one click from the homepage, so a link here is how readers and search engines reach them.
+// Left out while the title test runs (add after 11 January 2027): healthcare, logistics, UK app and AI chatbot cost posts.
+const byProject = [
+  { h: '/blog/construction-software-development-cost', t: 'Construction software', d: '$40,000 to $140,000 for a field app, $160,000 to $525,000 or more for a full platform.' },
+  { h: '/blog/insurance-software-development-cost', t: 'Insurance software', d: '$40,000 to $90,000 for a policyholder app, $200,000 to $500,000 or more for a multi-line platform.' },
+  { h: '/blog/crm-development-cost', t: 'Custom CRM', d: 'About $202,000 over three years for a lean build. Below 30 users, buying is usually cheaper.' },
+  { h: '/blog/erp-integration-cost', t: 'ERP integration', d: '$3,000 to $15,000 per connection, more for ecommerce and warehouse links.' },
+  { h: '/blog/software-maintenance-cost', t: 'Software maintenance', d: 'Plan for 15% to 20% of the original build each year, split into upkeep and change.' },
+  { h: '/insights/what-ai-integration-costs', t: 'AI integration', d: 'Published ranges for a first AI project, and how much of it is integration work.' },
+  { h: '/blog/hardware-prototype-cost', t: 'Hardware prototype', d: '$30,000 to $80,000 for a simple device, $80,000 to $250,000 for a connected one with an app.' },
+  { h: '/blog/pcb-design-cost', t: 'PCB design', d: '$500 to $1,500 for a simple board, $3,000 to $10,000 for a standard four-layer one.' },
+];
+
 export default function CostsPage() {
   return (
     <>
@@ -158,6 +171,21 @@ export default function CostsPage() {
             <p className="mt-6 text-[11px] text-muted">Source: Mobisoft Infotech, from its own project data</p>
           </div>
         </div>
+      </section>
+
+      <section className="wrap pt-20 md:pt-28">
+        <h2 className="text-h2 max-w-3xl font-medium">What it costs by type of project</h2>
+        <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-ink/70">Each range comes from sources named in the linked article, which also shows what moves the number. They are market figures, not our prices.</p>
+        <ul className="mt-10 grid gap-x-12 border-b border-line md:grid-cols-2">
+          {byProject.map((c) => (
+            <li key={c.h} className="border-t border-line">
+              <Link href={c.h} className="group block py-6">
+                <span className="block text-xl font-medium tracking-tight group-hover:text-signal">{c.t}</span>
+                <span className="mt-2 block text-[16px] leading-relaxed text-ink/70">{c.d}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="wrap py-20 md:py-28">
