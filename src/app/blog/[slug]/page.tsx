@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { INCIDENT_GUIDE, inIncidentGuide } from '@/content/incidents';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowUpRight } from 'lucide-react';
@@ -319,6 +320,14 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     <nav aria-label="Read next" className="mb-14">
                   <p className="text-[13px] text-muted">Read next</p>
                   <ul className="mt-3 divide-y divide-line border-y border-line">
+                    {inIncidentGuide(p.slug) && (
+                      <li>
+                        <Link href={INCIDENT_GUIDE.path} className="group flex items-start justify-between gap-4 py-4">
+                          <span className="text-[17px] font-medium leading-snug tracking-tight group-hover:text-signal">Vendor outage or data breach: what to do first</span>
+                          <ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-ink/40 group-hover:text-signal" />
+                        </Link>
+                      </li>
+                    )}
                     {related.map((m) => (
                       <li key={m.slug}>
                         <Link href={`/blog/${m.slug}`} className="group flex items-start justify-between gap-4 py-4">

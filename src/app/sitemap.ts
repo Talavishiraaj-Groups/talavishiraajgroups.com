@@ -10,7 +10,7 @@ import pageDates from '@/content/generated/page-dates.json';
 const BASE = 'https://www.talavishiraajgroups.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const top = ['', '/about', '/services', '/products', '/build-vs-buy', '/what-it-costs', '/in-house-vs-agency', '/case-studies', '/insights', '/sectors', '/resources', '/resources/ai-production-readiness-checklist', '/resources/ai-integration-cost-calculator', '/resources/software-development-cost-calculator', '/resources/roi-payback-calculator', '/tools', '/tools/break-even-calculator', '/tools/saas-metrics-calculator', '/tools/contractor-vs-employee-cost-calculator', '/tools/hourly-to-salary-calculator', '/authors/dhiraj-t-h', '/partnerships', '/careers', '/contact'];
+  const top = ['', '/about', '/services', '/products', '/build-vs-buy', '/what-it-costs', '/in-house-vs-agency', '/case-studies', '/insights', '/sectors', '/resources', '/resources/ai-production-readiness-checklist', '/resources/vendor-outage-and-breach-response', '/resources/ai-integration-cost-calculator', '/resources/software-development-cost-calculator', '/resources/roi-payback-calculator', '/tools', '/tools/break-even-calculator', '/tools/saas-metrics-calculator', '/tools/contractor-vs-employee-cost-calculator', '/tools/hourly-to-salary-calculator', '/authors/dhiraj-t-h', '/partnerships', '/careers', '/contact'];
   const urls = [
     ...top,
     ...capabilities.map((c) => `/services/${c.slug}`),

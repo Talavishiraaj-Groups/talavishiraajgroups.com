@@ -48,6 +48,7 @@ export default function ResourcesPage() {
           </Link>
           <div className="grid gap-6">
             {[
+              { h: '/resources/vendor-outage-and-breach-response', t: 'Vendor outage and breach response', d: 'First steps, notice deadlines and recent cases.' },
               { h: '/tools', t: 'Free business calculators', d: 'Break-even, ROI and payback, and more every week.' },
               { h: '/resources/software-development-cost-calculator', t: 'Software development cost calculator', d: 'Build ranges by complexity, maintenance and three year total.' },
               { h: '/resources/roi-payback-calculator', t: 'ROI and payback calculator', d: 'Payback months and 1 and 3 year ROI from your own numbers.' },

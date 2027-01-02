@@ -233,6 +233,7 @@ The weekly rhythm above repeats every week. On top of it, each month carries a f
 | Every week | One new business calculator under /tools | Owner's assistant at comeback |
 | Once a month | One cost calculator under /resources that leads to an enquiry | Owner's assistant at comeback |
 | Once a month | One trade outlet pitch built from the month's best signature post, sent only by Dhiraj | Drafted on request; Dhiraj sends |
+| After each post about a vendor outage, breach or critical flaw | Add one line to `src/content/incidents.ts` in the same commit. The guide at /resources/vendor-outage-and-breach-response then lists the post, and the post links back to it | Daily routine |
 | Every Monday | Weekly review: rankings by market (now including German posts in Germany, Austria and Switzerland), backlogs, one post improved | Weekly routine |
 
 ## Local-language posts
